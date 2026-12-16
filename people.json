@@ -1,0 +1,466 @@
+{
+  "scraped": "2026-12-16",
+  "source": "https://www.saskatoon.ca/city-hall/mayor-city-councillors",
+  "council_term": "2024-2028",
+  "elected": "2024-11-13",
+  "salary": {
+    "effective_date": "2026-04-01",
+    "mayor_cad": 171200,
+    "councillor_cad": 78752,
+    "councillor_pct_of_mayor": 0.46,
+    "policy": "C01-032",
+    "note": "Mayor salary tied to Saskatchewan Cabinet Minister; Councillor = 46% of Mayor"
+  },
+  "integrity_commissioner": {
+    "name": "Patricia Farnese",
+    "appointed": "2025-10-29",
+    "term": "2026-01-01 to 2029-12-31",
+    "address": "21 Main Street, Zealandia, SK  S0L 3N0",
+    "phone": "306-491-2317",
+    "also_serves": "City of Regina"
+  },
+  "strategic_plan": {
+    "period": "2026-2029",
+    "adopted": "approx 2025",
+    "paramount_priority": "Community Safety and Well-being",
+    "priorities": [
+      {
+        "area": "Community Safety & Well-being — Housing & Homelessness",
+        "lead": "Mayor Block"
+      },
+      {
+        "area": "Community Safety & Well-being — Community Safety",
+        "lead": "Councillor Ford"
+      },
+      {
+        "area": "Reconciliation, Equity, Diversity and Inclusion (REDI)",
+        "lead": "Councillor Timon"
+      },
+      {
+        "area": "Parks, Recreation and Culture",
+        "lead": "Councillor Kelleher"
+      },
+      {
+        "area": "Growth: Urban and Regional",
+        "lead": "Councillor Donauer"
+      },
+      {
+        "area": "Downtown",
+        "lead": "Councillor Davies"
+      },
+      {
+        "area": "Environment",
+        "lead": "Councillor Parker"
+      },
+      {
+        "area": "Transportation",
+        "lead": "Councillor MacDonald"
+      },
+      {
+        "area": "Core Services",
+        "lead": "Councillor Dubois"
+      },
+      {
+        "area": "Economic Development / Business Friendly Initiatives",
+        "lead": "Councillor Jeffries"
+      }
+    ]
+  },
+  "members": [
+    {
+      "role": "Mayor",
+      "name": "Cynthia Block",
+      "ward": null,
+      "elected_first": "2024",
+      "terms": 1,
+      "prior_role": "City Councillor (8 years)",
+      "background": "Journalist, communications specialist. Former CTV News anchor, owner of Block Communications.",
+      "education": "University of Saskatchewan graduate",
+      "commitments": [
+        "Addressing homelessness",
+        "Community safety",
+        "Affordability",
+        "Strong basic infrastructure and services",
+        "Welcoming, inclusive, vibrant and future-ready city"
+      ],
+      "strategic_leads": [
+        "Community Safety & Well-being — Housing & Homelessness"
+      ],
+      "city_committees": [],
+      "external_boards": [],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/mayors-office"
+    },
+    {
+      "role": "Councillor",
+      "name": "Kathryn MacDonald",
+      "ward": 1,
+      "ward_neighbourhoods": [
+        "Central Industrial", "City Park", "Forest Grove", "Hudson Bay Park",
+        "Kelsey-Woodlawn", "Mayfair", "North Park", "Richmond Heights",
+        "Sutherland", "Sutherland Industrial",
+        "University of Saskatchewan Management Area",
+        "U of S Lands South Management Area"
+      ],
+      "elected_first": "2024",
+      "terms": 1,
+      "background": "Trades and non-profit sectors. Owns and operates a local business in Saskatoon. Active in 33rd Street Business Improvement District. Family lives in North Park.",
+      "education": null,
+      "commitments": [
+        "Building strong relationships",
+        "Supporting workers, families, and residents",
+        "Enhancing quality of life in Ward 1",
+        "East Coast motto: 'A rising tide lifts all boats'"
+      ],
+      "strategic_leads": ["Transportation"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Environment, Utilities and Corporate Services (Vice Chair)",
+        "Standing Policy Committee on Transportation",
+        "Public Art Advisory Committee",
+        "Saskatoon Environmental Advisory Committee"
+      ],
+      "external_boards": [
+        "South Saskatchewan River Watershed Stewards Inc.",
+        "ICLEI – Local Governments for Sustainability"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-1"
+    },
+    {
+      "role": "Councillor",
+      "name": "Senos Timon",
+      "ward": 2,
+      "ward_neighbourhoods": [
+        "AgPro Industrial", "Caswell Hill", "Confederation Urban Centre",
+        "CN Yards Management Area", "Gordie Howe Management Area",
+        "Holiday Park", "King George", "Meadowgreen", "Montgomery Place",
+        "Pleasant Hill", "Riversdale", "SaskPower Management Area",
+        "South West Industrial", "West Industrial", "Westmount"
+      ],
+      "elected_first": "2024",
+      "terms": 1,
+      "background": "Emigrated from South Sudan in 2000. Founder and Executive Director of The People Bridge Advocacy. 20+ years championing inclusivity, social justice, cross-cultural understanding. Home: Meadowgreen.",
+      "education": "Master's Certificate in Social Economy, Co-operatives, and the Nonprofit Sector — Johnson Shoyama Graduate School of Public Policy (U of R / U of S)",
+      "awards": [
+        "City of Saskatoon Living in Harmony Award",
+        "Queen Elizabeth II Platinum Jubilee Medal"
+      ],
+      "commitments": [
+        "Inclusivity and meaningful engagement",
+        "Social justice and empowering marginalized groups",
+        "Fostering cross-cultural understanding",
+        "Addressing systemic barriers"
+      ],
+      "strategic_leads": ["Reconciliation, Equity, Diversity and Inclusion (REDI)"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Environment, Utilities and Corporate Services",
+        "Standing Policy Committee on Planning, Development and Community Services (Vice Chair)",
+        "Saskatoon Board of Police Commissioners",
+        "Civic Naming Committee",
+        "City Agency Recruitment and Evaluation Committee (CARE)"
+      ],
+      "external_boards": [
+        "33rd Street Business Improvement District",
+        "Riversdale Business Improvement District",
+        "Saskatoon North Partnership for Growth (P4G) District Planning Commission"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-2"
+    },
+    {
+      "role": "Councillor",
+      "name": "Robert Pearce",
+      "ward": 3,
+      "ward_neighbourhoods": [
+        "Blairmore Development Area", "Blairmore Urban Centre",
+        "Confederation Park", "Fairhaven", "Kensington", "Pacific Heights",
+        "Parkridge", "South West Development Area"
+      ],
+      "elected_first": "2024",
+      "terms": 1,
+      "background": "First term. Limited biography published on city site.",
+      "education": null,
+      "commitments": [],
+      "strategic_leads": [],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Finance (Vice Chair)",
+        "Standing Policy Committee on Transportation"
+      ],
+      "external_boards": [
+        "Saskatoon Airport Authority"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-3"
+    },
+    {
+      "role": "Councillor",
+      "name": "Troy Davies",
+      "ward": 4,
+      "ward_neighbourhoods": [
+        "Dundonald", "Elk Point", "Hampton Village", "Massey Place",
+        "Mount Royal", "Westview"
+      ],
+      "elected_first": "2012",
+      "terms": 4,
+      "background": "Grew up in Saskatoon's west side. 30+ years as Advanced Care Paramedic; Director of Public Affairs, Medavie Health Services West. Retired 2025 to become CEO of Jim Pattison Children's Hospital Foundation. Responded to 30,000+ ward inquiries. Founded Synergy 8 Community Builders (non-profit) in 2009 — raised $13.04M for sick children's charities.",
+      "education": "Mount Royal Collegiate (grad 1992)",
+      "awards": [
+        "STARS OF LIFE Award",
+        "Governor General's EMS Exemplary Service Medal",
+        "Saskatchewan Protective Services Award for 25 years as Advanced Care Paramedic",
+        "Saskatchewan Premier's Service Club Award",
+        "Queen Elizabeth Platinum Jubilee Medal"
+      ],
+      "commitments": [],
+      "strategic_leads": ["Downtown"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Environment, Utilities & Corporate Services",
+        "Standing Policy Committee on Planning, Development & Community Services (Chair)",
+        "Civic Naming Committee",
+        "Downtown Event and Entertainment District (DEED) Advisory Group (Co-Chair)",
+        "Personnel Selection Committee",
+        "SaskTel Centre Board of Directors"
+      ],
+      "external_boards": [],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-4"
+    },
+    {
+      "role": "Councillor",
+      "name": "Randy Donauer",
+      "ward": 5,
+      "ward_neighbourhoods": [
+        "Agriplace", "Airport Business Area", "Airport Management Area",
+        "Hudson Bay Industrial", "Lawson Heights", "Lawson Heights Urban Centre",
+        "Marquis Industrial", "North Industrial", "River Heights",
+        "Silverspring", "Silverwood Heights",
+        "University Heights Development Area",
+        "U of S Lands North Management Area"
+      ],
+      "elected_first": "2010",
+      "terms": 5,
+      "background": "Saskatoon resident since 1989. Chairs Saskatoon North Partnership for Growth (P4G), a partnership of 5 regional municipalities.",
+      "education": "Professional Director Certification (Pro. Dir), Johnson Shoyama Graduate School of Public Policy (2012)",
+      "commitments": [],
+      "strategic_leads": ["Growth: Urban and Regional"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Finance",
+        "Standing Policy Committee on Transportation",
+        "Personnel Selection Committee"
+      ],
+      "external_boards": [
+        "Freeway Steering Committee",
+        "SUMA Board of Directors",
+        "SUMA Human Resources Committee",
+        "SUMA Convention Planning Committee",
+        "SUMA Executive Committee",
+        "Saskatchewan Association for Resource Recovery Corporation (SARRC)",
+        "Saskatoon North Partnership for Growth (P4G)",
+        "Regional Oversight Committee",
+        "Firefighters' Pension Fund Trustees (Original)"
+      ],
+      "past_boards": [
+        "Board of Police Commissioners",
+        "Physician Recruitment Agency of Saskatchewan",
+        "SaskTel Centre Board of Directors",
+        "Saskatoon North P4G District Planning Commission",
+        "SREDA",
+        "South Saskatchewan River Watershed Stewards Inc."
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-5"
+    },
+    {
+      "role": "Councillor",
+      "name": "Jasmin Parker",
+      "ward": 6,
+      "ward_neighbourhoods": [
+        "Brevoort Park", "Buena Vista", "Downtown Core", "Grosvenor Park",
+        "Haultain", "Holliston", "Nutana", "Varsity View"
+      ],
+      "elected_first": "2024",
+      "terms": 1,
+      "background": "Resident of Nutana. Environmental project manager. Worked with WSP/Golder, Saskatchewan Waste Reduction Council, U of S Environmental Programs Office, Environment Canada.",
+      "education": "Geography degree (Environment and Society), University of Saskatchewan — focus on climate change, urban planning, sustainability",
+      "commitments": [
+        "Build a city that reflects community values",
+        "Provide opportunities for all residents",
+        "Environmental sustainability"
+      ],
+      "strategic_leads": ["Environment"],
+      "city_committees": [
+        "City Agency Recruitment and Evaluation Committee (CARE)",
+        "Civic Naming Committee",
+        "Diversity, Equity & Inclusion Advisory Committee",
+        "Governance and Priorities Committee",
+        "SaskTel Centre Board of Directors",
+        "Standing Policy Committee on Environment, Utilities and Corporate Services (Chair)",
+        "Standing Policy Committee on Planning, Development and Community Services"
+      ],
+      "external_boards": [
+        "Broadway Business Improvement District",
+        "FCM Standing Committee on Anti-Racism, Equity, and Inclusion",
+        "FCM Standing Committee on Environmental Issues and Sustainable Development"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-6"
+    },
+    {
+      "role": "Councillor",
+      "name": "Holly Kelleher",
+      "ward": 7,
+      "ward_neighbourhoods": [
+        "Adelaide/Churchill", "Avalon", "CN Industrial",
+        "CN Yards Management Area", "Diefenbaker Management Area",
+        "Exhibition", "Queen Elizabeth", "South Development Area",
+        "South East Development Area", "Stonebridge", "The Willows"
+      ],
+      "elected_first": "2024",
+      "terms": 1,
+      "background": "Grew up in Aberdeen, SK. 20+ years across non-profit, private, and government sectors — resource, technology, environmental, tourism. Consulted 90+ Saskatchewan businesses. School board trustee 11 years (Saskatoon Public). Currently leads governance and community economic development at Medicine Rope Strategies.",
+      "education": "Commerce degree + MBA, University of Saskatchewan",
+      "commitments": [],
+      "strategic_leads": ["Parks, Recreation and Culture"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Saskatoon Public Library Board",
+        "Standing Policy Committee on Environment, Utilities and Corporate Services",
+        "Standing Policy Committee on Planning, Development and Community Services",
+        "TCU Place Board of Directors"
+      ],
+      "external_boards": [
+        "Downtown Business Improvement District",
+        "Leadership in Brownfield Renewal Program (LiBRe)",
+        "Meewasin Valley Authority"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-7"
+    },
+    {
+      "role": "Councillor",
+      "name": "Scott Ford",
+      "ward": 8,
+      "ward_neighbourhoods": [
+        "Briarwood", "Brighton", "College Park", "College Park East",
+        "Greystone Heights", "Hillcrest Management Area",
+        "Holmwood Development Area", "Wildwood"
+      ],
+      "elected_first": "2024",
+      "terms": 1,
+      "background": "Ward 8 resident for 25+ years. 30 years in facility management at SaskTel Centre — strategic planning, budgeting, contract negotiations, business development. Helped establish SaskTel Centre as a premier North American venue. Major events volunteer leader (World Juniors, Memorial Cups, JUNOs, etc.).",
+      "education": null,
+      "awards": [
+        "Multiple Tourism Saskatoon Leadership Awards",
+        "Saskatchewan Tourism Builder Award of Excellence",
+        "Discover Saskatoon Legacy Builder Award",
+        "Platinum Jubilee Medal for Business"
+      ],
+      "commitments": [],
+      "strategic_leads": ["Community Safety & Well-being — Community Safety"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Finance",
+        "Standing Policy Committee on Transportation (Vice Chair)",
+        "Remai Modern Board Member",
+        "Municipal Heritage Advisory Committee"
+      ],
+      "external_boards": [
+        "Saskatchewan Urban Municipalities Association (SUMA)",
+        "Saskatchewan Regional Economic Development Association (SREDA)"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-8"
+    },
+    {
+      "role": "Councillor",
+      "name": "Bev Dubois",
+      "ward": 9,
+      "ward_neighbourhoods": [
+        "Eastview", "Lakeridge", "Lakeview", "Lakewood Urban Centre",
+        "Nutana Park", "Nutana Urban Centre", "Rosewood"
+      ],
+      "elected_first": "2003",
+      "terms": 6,
+      "note": "Represented Ward 10 (2003-2012), Ward 9 (2016, 2020, 2024). Acclaimed in 2024.",
+      "background": "Former CEO of Meewasin Foundation. VP Sales & Operations, Canadian Digital Network Ltd. Manager of Investor Relations, SREDA. Business & Marketing Manager, Ernst & Young. Served on FCM and CUTA national boards.",
+      "education": "University of Saskatchewan graduate",
+      "awards": [
+        "Governor General's Canada 125 Medal",
+        "Lieutenant Governor's Saskatchewan Centennial Medal",
+        "Queen Elizabeth II Diamond Jubilee Medal",
+        "Queen Elizabeth II Platinum Jubilee Medal for Community Service"
+      ],
+      "commitments": [],
+      "strategic_leads": ["Core Services"],
+      "city_committees": [
+        "Active Transportation Advisory Group (ATAG)",
+        "City Agency Recruitment and Evaluation Committee (CARE)",
+        "Civic Naming Committee (Chair)",
+        "Governance and Priorities Committee",
+        "Internal Auditor Hiring Subcommittee",
+        "Personnel Subcommittee (Chair)",
+        "Remai Modern / Mendel Art Gallery Board of Trustees",
+        "Saskatoon Accessibility Advisory Committee",
+        "Saskatoon North Partnership for Growth (P4G) District Planning Commission",
+        "Standing Policy Committee on Finance",
+        "Standing Policy Committee on Transportation (Chair)",
+        "TCU Place Board of Directors"
+      ],
+      "external_boards": [
+        "CUTA Transit Board Members Committee (Chair)",
+        "CUTA Board Member",
+        "Meewasin Valley Authority (City Representative)",
+        "Saskatchewan Assessment Management Agency (SAMA) City Advisory Committee",
+        "SUMA Board of Directors",
+        "SUMA Audit and Finance Committee",
+        "SUMA Convention Planning Committee (Past-Chair; Chair of 2025 Convention)",
+        "SUMA Intergovernmental Affairs Committee",
+        "SUMA Resolutions Committee",
+        "SREDA",
+        "U of S College of Medicine Admissions Committee",
+        "University of Saskatchewan Senate"
+      ],
+      "pension_boards": [
+        "Defined Contribution Plan for Seasonal and Non-Permanent Part-Time Employees Board of Trustees",
+        "Saskatoon Fire Fighters' Pension Plan Trustees (Joint and New Plan)"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-9"
+    },
+    {
+      "role": "Councillor",
+      "name": "Zach Jeffries",
+      "ward": 10,
+      "ward_neighbourhoods": [
+        "Arbor Creek", "Aspen Ridge", "Erindale", "Evergreen",
+        "University Heights Urban Centre",
+        "U of S Lands East Management Area",
+        "U of S Lands Management Area",
+        "Willowgrove"
+      ],
+      "elected_first": "2012",
+      "terms": 4,
+      "background": "Born and raised in Saskatoon, Ward 10 resident. Owner of a local business in communications and event coordination. Technology and internet consultant. Former host/producer of 'Saskatoon In Focus' local affairs program. Long-time volunteer, 10 years of Community Association experience.",
+      "education": "Sutherland School → Evan Hardy Collegiate → University of Saskatchewan. Alumnus of Leadership Saskatoon.",
+      "awards": [
+        "Saskatchewan Centennial Medal for community service"
+      ],
+      "commitments": [],
+      "strategic_leads": ["Economic Development / Business Friendly Initiatives"],
+      "city_committees": [
+        "Governance and Priorities Committee",
+        "Standing Policy Committee on Finance (Chair)",
+        "Standing Policy Committee on Planning, Development and Community Services",
+        "Saskatoon Board of Police Commissioners",
+        "City Agency Recruitment and Evaluation Committee (CARE)",
+        "Diversity, Equity and Inclusion Advisory Committee",
+        "Municipal Planning Commission"
+      ],
+      "external_boards": [
+        "Federation of Canadian Municipalities (FCM) National Board of Directors",
+        "General Superannuation Plan — Board of Trustees",
+        "Regional Oversight Committee (P4G ROC)",
+        "Saskatoon Police Pension Plan — Board of Trustees",
+        "Saskatoon Regional Economic Development Authority (SREDA) Board",
+        "Sutherland Business Improvement District Board",
+        "Wanuskewin Heritage Park Board"
+      ],
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-10"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:04:23.726553+00:00",
+  "generated_at": "2026-12-16T05:59:32.207538+00:00",
   "total": 1546,
   "by_category": {
     "roads": 270,
@@ -48,5 +48,24 @@
   "total_dollars_mentioned": 28871935453.74,
   "source_types": {
     "minutes": 1546
+  },
+  "by_person": {
+    "Council": 991,
+    "Administration": 464,
+    "Cynthia Block": 22,
+    "Troy Davies": 21,
+    "Jasmin Parker": 10,
+    "Zach Jeffries": 7,
+    "Scott Ford": 6,
+    "Randy Donauer": 5,
+    "Councillor Loewen": 4,
+    "Senos Timon": 4,
+    "Kathryn MacDonald": 4,
+    "Bev Dubois": 2,
+    "Holly Kelleher": 2,
+    "Councillor Gersher \nCARRIED": 1,
+    "Councillor Hill \n\nAbsent": 1,
+    "Councillor Loewen \nSeconded": 1,
+    "Robert Pearce": 1
   }
 }

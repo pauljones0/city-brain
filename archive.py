@@ -74,6 +74,60 @@ CATEGORIES = {
     "environment": r"climate|environment|tree|green|waste|recycl|landfill|emission|solar|energy",
 }
 
+PEOPLE_PATH = Path(__file__).parent / "people.json"
+
+
+def load_people() -> dict:
+    """Load people.json and build lookup structures."""
+    if not PEOPLE_PATH.exists():
+        return {"members": [], "by_surname": {}, "by_fullname": {}}
+    data = json.loads(PEOPLE_PATH.read_text())
+    members = data.get("members", [])
+    by_surname: dict[str, dict] = {}
+    by_fullname: dict[str, dict] = {}
+    for m in members:
+        name = m["name"]
+        # e.g. "Cynthia Block" → surname "Block"
+        parts = name.split()
+        surname = parts[-1].lower()
+        by_surname[surname] = m
+        by_fullname[name.lower()] = m
+    return {"members": members, "by_surname": by_surname,
+            "by_fullname": by_fullname, "raw": data}
+
+
+def resolve_who(raw_who: str, people: dict) -> dict:
+    """Try to match a raw 'who' string to a known council member.
+
+    Returns enriched fields: canonical_name, ward, role, strategic_lead.
+    """
+    if not people.get("by_surname"):
+        return {}
+    text = raw_who.lower()
+    # Try full name first
+    for full, m in people["by_fullname"].items():
+        if full in text:
+            return _person_fields(m)
+    # Try surname
+    for surname, m in people["by_surname"].items():
+        if re.search(r"\b" + re.escape(surname) + r"\b", text, re.I):
+            return _person_fields(m)
+    # "Mayor" → Block
+    if re.search(r"\bmayor\b", text, re.I):
+        m = people["by_fullname"].get("cynthia block")
+        if m:
+            return _person_fields(m)
+    return {}
+
+
+def _person_fields(m: dict) -> dict:
+    return {
+        "canonical_name": m.get("name", ""),
+        "role": m.get("role", ""),
+        "ward": m.get("ward"),
+        "strategic_leads": m.get("strategic_leads", []),
+    }
+
 
 def classify(text: str) -> str:
     t = text.lower()
@@ -196,13 +250,16 @@ def _extract_deadline(text: str) -> str:
     return ""
 
 
-def regex_extract(text: str, meta: dict) -> list[dict]:
+def regex_extract(text: str, meta: dict,
+                  people: dict | None = None) -> list[dict]:
     """Extract promises from meeting text using deterministic patterns."""
     promises = []
     source_id = meta.get("id", "")
     source_url = meta.get("minutes_html_url", "")
     meeting_name = meta.get("name", "")
     date = meta.get("date", "")
+    if people is None:
+        people = {}
 
     def _add(who: str, what: str, quote: str,
              capital_ref: str = "", motion_ref: str = "",
@@ -210,6 +267,7 @@ def regex_extract(text: str, meta: dict) -> list[dict]:
         quote = quote.strip()[:600]
         if len(quote) < 30:
             return  # too short to be meaningful
+        person = resolve_who(who, people) if people else {}
         p = {
             "id": _promise_id(source_id, quote),
             "source_id": source_id,
@@ -217,6 +275,10 @@ def regex_extract(text: str, meta: dict) -> list[dict]:
             "meeting_name": meeting_name,
             "date": date,
             "who": who.strip(),
+            "canonical_name": person.get("canonical_name", ""),
+            "role": person.get("role", ""),
+            "ward": person.get("ward"),
+            "strategic_leads": person.get("strategic_leads", []),
             "what": what.strip()[:300],
             "quote": quote,
             "category": classify(what + " " + quote),
@@ -458,6 +520,9 @@ def build_index(promises: dict[str, dict]) -> dict:
     dollar_total = sum(
         p["dollar_amount"] for p in promises.values()
         if p.get("dollar_amount"))
+    by_person: dict[str, int] = Counter(
+        p.get("canonical_name") or p.get("who", "unknown")
+        for p in promises.values())
     return {
         "generated_at": _now(),
         "total": len(promises),
@@ -466,6 +531,7 @@ def build_index(promises: dict[str, dict]) -> dict:
         "total_dollars_mentioned": round(dollar_total, 2),
         "source_types": dict(Counter(
             p.get("source_type", "?") for p in promises.values())),
+        "by_person": dict(sorted(by_person.items(), key=lambda x: -x[1])),
     }
 
 
@@ -483,28 +549,39 @@ def build_html(promises: dict[str, dict], index: dict) -> str:
         motion = p.get("motion_ref", "")
         vote = p.get("vote", "")
         url = p.get("source_url", "")
-        who = html.escape(p.get("who", ""))
+        who = p.get("canonical_name") or p.get("who", "")
+        ward = p.get("ward")
+        ward_str = f"W{ward}" if ward else ""
         what = html.escape(p.get("what", ""))
         quote = html.escape(p.get("quote", ""))
         cat = html.escape(p.get("category", "other"))
         date = html.escape(p.get("date", ""))
+        name_disp = html.escape(who)
         deadline_str = (f" <span class='deadline'>deadline {html.escape(p['deadline'])}</span>"
                         if p.get("deadline") else "")
         link = (f"<a href='{html.escape(url)}' target='_blank'>source</a>"
                 if url else "")
+        leads = ", ".join(p.get("strategic_leads") or [])
+        leads_str = f" <span class='lead' title='Strategic lead'>{html.escape(leads)}</span>" if leads else ""
         rows_html += f"""
-<tr class='cat-{cat}' data-cat='{cat}' data-date='{date}'>
+<tr class='cat-{cat}' data-cat='{cat}' data-date='{date}' data-name='{html.escape(who.lower())}'>
   <td class='date'>{date}</td>
-  <td class='who'>{who}</td>
+  <td class='who'>{name_disp}{leads_str} <small class='ward'>{ward_str}</small></td>
   <td class='what'>{what}{deadline_str}</td>
-  <td class='meta'>{amt} {html.escape(cap)} {html.escape(motion)} {html.escape(vote)}</td>
+  <td class='meta'>{html.escape(amt)} {html.escape(cap)} {html.escape(motion)} {html.escape(vote)}</td>
   <td class='src'>{link}</td>
   <td class='quote-cell'><details><summary>quote</summary><blockquote>{quote}</blockquote></details></td>
 </tr>"""
 
     cat_buttons = "".join(
-        f"<button onclick=\"filter('{c}')\">{c} ({n})</button> "
+        f"<button onclick=\"filter('cat','{c}',this)\">{c} ({n})</button> "
         for c, n in sorted(index["by_category"].items(), key=lambda x: -x[1]))
+
+    # Per-person buttons (top 15 by count)
+    person_buttons = "".join(
+        f"<button onclick=\"filter('name','{n.lower()}',this)\">{n} ({cnt})</button> "
+        for n, cnt in list(index.get("by_person", {}).items())[:15]
+        if n and n not in ("unknown", "Council", "Administration"))
 
     return f"""<!doctype html>
 <html lang="en">
@@ -516,14 +593,15 @@ def build_html(promises: dict[str, dict], index: dict) -> str:
 body{{font-family:system-ui,sans-serif;margin:0;padding:1rem 2rem;background:#f8f9fa}}
 h1{{margin-bottom:.25rem}}
 .meta-line{{color:#666;font-size:.9rem;margin-bottom:1rem}}
-.filters{{margin-bottom:1rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}}
+.filters{{margin-bottom:.5rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}}
 .filters button{{padding:.3rem .7rem;border:1px solid #ccc;border-radius:4px;
-  background:#fff;cursor:pointer;font-size:.85rem}}
+  background:#fff;cursor:pointer;font-size:.82rem}}
 .filters button:hover{{background:#e9ecef}}
 .filters button.active{{background:#0d6efd;color:#fff;border-color:#0d6efd}}
+.filter-label{{font-weight:600;font-size:.85rem;color:#444;white-space:nowrap}}
 input[type=search]{{padding:.35rem .6rem;border:1px solid #ccc;border-radius:4px;
   font-size:.9rem;width:280px}}
-table{{width:100%;border-collapse:collapse;font-size:.85rem}}
+table{{width:100%;border-collapse:collapse;font-size:.84rem}}
 th{{background:#343a40;color:#fff;padding:.5rem .6rem;text-align:left;
   position:sticky;top:0;z-index:10}}
 td{{padding:.4rem .6rem;border-bottom:1px solid #dee2e6;vertical-align:top}}
@@ -535,15 +613,18 @@ tr:hover td{{background:#f1f3f5}}
 .cat-finance td:first-child{{border-left:3px solid #6f42c1}}
 .cat-environment td:first-child{{border-left:3px solid #20c997}}
 .cat-other td:first-child{{border-left:3px solid #adb5bd}}
-.date{{white-space:nowrap;width:100px}}
-.who{{width:140px}}
-.meta{{width:160px;color:#555;font-size:.8rem}}
-.src{{width:60px}}
+.date{{white-space:nowrap;width:95px}}
+.who{{width:150px}}
+.ward{{color:#999;font-size:.75rem}}
+.lead{{background:#ffc;border-radius:3px;padding:.1rem .3rem;font-size:.74rem;color:#555}}
+.meta{{width:150px;color:#555;font-size:.8rem}}
+.src{{width:55px}}
 .deadline{{background:#fff3cd;padding:.1rem .3rem;border-radius:3px;font-size:.8rem}}
 blockquote{{font-size:.82rem;color:#333;border-left:3px solid #dee2e6;
   padding-left:.6rem;margin:.4rem 0;white-space:pre-wrap;word-break:break-word}}
 details summary{{cursor:pointer;color:#0d6efd;font-size:.8rem}}
 .hidden{{display:none}}
+#count{{color:#666;font-size:.85rem;margin-bottom:.5rem}}
 </style>
 </head>
 <body>
@@ -555,19 +636,28 @@ details summary{{cursor:pointer;color:#0d6efd;font-size:.8rem}}
 </p>
 
 <div class="filters">
-  <strong>Filter:</strong>
-  <button class="active" onclick="filter('all')">all ({index['total']})</button>
+  <span class="filter-label">Category:</span>
+  <button class="active" onclick="filter('cat','all',this)">all ({index['total']})</button>
   {cat_buttons}
-  &nbsp;&nbsp;
-  <input type="search" id="q" placeholder="Search who / what / quote…" oninput="search(this.value)">
-  &nbsp;
-  <label><input type="checkbox" id="dollarsOnly" onchange="search(document.getElementById('q').value)"> $ only</label>
 </div>
+<div class="filters">
+  <span class="filter-label">Person:</span>
+  <button onclick="filter('name','all',this)">all</button>
+  {person_buttons}
+</div>
+<div class="filters">
+  <input type="search" id="q" placeholder="Search who / what / quote…" oninput="applyFilters()">
+  &nbsp;
+  <label><input type="checkbox" id="dollarsOnly" onchange="applyFilters()"> $ only</label>
+  &nbsp;
+  <label><input type="checkbox" id="deadlineOnly" onchange="applyFilters()"> deadline only</label>
+</div>
+<div id="count"></div>
 
 <table id="tbl">
 <thead>
 <tr>
-  <th>Date</th><th>Who</th><th>What</th><th>Amount / Ref</th><th>Source</th><th>Verbatim</th>
+  <th>Date</th><th>Who / Ward</th><th>What</th><th>Amount / Ref</th><th>Source</th><th>Verbatim</th>
 </tr>
 </thead>
 <tbody>
@@ -576,24 +666,33 @@ details summary{{cursor:pointer;color:#0d6efd;font-size:.8rem}}
 </table>
 
 <script>
-var activeCat='all';
-function filter(cat){{
-  activeCat=cat;
+var activeCat='all', activeName='all';
+function filter(type, val, btn){{
+  if(type==='cat') activeCat=val;
+  else activeName=val;
   document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
-  event.target.classList.add('active');
-  search(document.getElementById('q').value);
+  if(btn) btn.classList.add('active');
+  applyFilters();
 }}
-function search(q){{
-  q=q.toLowerCase();
+function applyFilters(){{
+  var q=document.getElementById('q').value.toLowerCase();
   var dollarsOnly=document.getElementById('dollarsOnly').checked;
+  var deadlineOnly=document.getElementById('deadlineOnly').checked;
+  var n=0;
   document.querySelectorAll('#tbl tbody tr').forEach(function(r){{
     var catOk=activeCat==='all'||r.dataset.cat===activeCat;
+    var nameOk=activeName==='all'||r.dataset.name.includes(activeName);
     var txt=r.textContent.toLowerCase();
     var qOk=!q||txt.includes(q);
     var dOk=!dollarsOnly||r.querySelector('.meta').textContent.includes('$');
-    r.classList.toggle('hidden',!(catOk&&qOk&&dOk));
+    var dlOk=!deadlineOnly||r.querySelector('.deadline');
+    var show=catOk&&nameOk&&qOk&&dOk&&dlOk;
+    r.classList.toggle('hidden',!show);
+    if(show) n++;
   }});
+  document.getElementById('count').textContent='Showing '+n+' of {index['total']:,} promises';
 }}
+applyFilters();
 </script>
 </body>
 </html>"""
@@ -641,11 +740,14 @@ def main():
     docs = load_corpus(since=args.since)
     print(f"  {len(docs)} meeting documents loaded", flush=True)
 
+    people = load_people()
+    print(f"  {len(people['members'])} council members loaded from people.json",
+          flush=True)
     new_count = 0
 
     if args.mode == "regex":
         for text, meta in docs:
-            extracted = regex_extract(text, meta)
+            extracted = regex_extract(text, meta, people)
             for p in extracted:
                 if p["id"] not in existing:
                     existing[p["id"]] = p
