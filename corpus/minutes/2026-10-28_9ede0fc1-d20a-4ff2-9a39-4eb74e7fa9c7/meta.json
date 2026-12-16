@@ -1,0 +1,23 @@
+{
+  "id": "9ede0fc1-d20a-4ff2-9a39-4eb74e7fa9c7",
+  "date": "2026-10-28",
+  "name": "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=9ede0fc1-d20a-4ff2-9a39-4eb74e7fa9c7",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=9ede0fc1-d20a-4ff2-9a39-4eb74e7fa9c7&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=271804",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=9ede0fc1-d20a-4ff2-9a39-4eb74e7fa9c7&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=271384",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 45377,
+  "chars_agenda": 21666,
+  "tokens": 16762,
+  "token_method": "estimate-chars/4"
+}

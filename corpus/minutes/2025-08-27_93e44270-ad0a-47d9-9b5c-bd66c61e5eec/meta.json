@@ -1,0 +1,23 @@
+{
+  "id": "93e44270-ad0a-47d9-9b5c-bd66c61e5eec",
+  "date": "2025-08-27",
+  "name": "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=93e44270-ad0a-47d9-9b5c-bd66c61e5eec",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=93e44270-ad0a-47d9-9b5c-bd66c61e5eec&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=242730",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=93e44270-ad0a-47d9-9b5c-bd66c61e5eec&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=242429",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 37610,
+  "chars_agenda": 17977,
+  "tokens": 13898,
+  "token_method": "estimate-chars/4"
+}

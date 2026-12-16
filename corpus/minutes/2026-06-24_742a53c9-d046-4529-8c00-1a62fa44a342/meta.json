@@ -1,0 +1,23 @@
+{
+  "id": "742a53c9-d046-4529-8c00-1a62fa44a342",
+  "date": "2026-06-24",
+  "name": "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=742a53c9-d046-4529-8c00-1a62fa44a342",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=742a53c9-d046-4529-8c00-1a62fa44a342&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=263658",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=742a53c9-d046-4529-8c00-1a62fa44a342&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=263408",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 20059,
+  "chars_agenda": 8605,
+  "tokens": 7167,
+  "token_method": "estimate-chars/4"
+}

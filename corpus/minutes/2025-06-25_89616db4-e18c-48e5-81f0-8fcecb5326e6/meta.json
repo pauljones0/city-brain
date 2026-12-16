@@ -1,0 +1,23 @@
+{
+  "id": "89616db4-e18c-48e5-81f0-8fcecb5326e6",
+  "date": "2025-06-25",
+  "name": "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=89616db4-e18c-48e5-81f0-8fcecb5326e6",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=89616db4-e18c-48e5-81f0-8fcecb5326e6&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=239993",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=89616db4-e18c-48e5-81f0-8fcecb5326e6&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=239403",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 58414,
+  "chars_agenda": 36255,
+  "tokens": 23668,
+  "token_method": "estimate-chars/4"
+}

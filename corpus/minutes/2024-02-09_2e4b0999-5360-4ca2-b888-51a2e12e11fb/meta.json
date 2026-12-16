@@ -1,0 +1,23 @@
+{
+  "id": "2e4b0999-5360-4ca2-b888-51a2e12e11fb",
+  "date": "2024-02-09",
+  "name": "BOARD OF POLICE COMMISSIONERS - SPECIAL",
+  "meeting_type": "BOARD OF POLICE COMMISSIONERS - SPECIAL",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=2e4b0999-5360-4ca2-b888-51a2e12e11fb",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=2e4b0999-5360-4ca2-b888-51a2e12e11fb&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=205466",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=2e4b0999-5360-4ca2-b888-51a2e12e11fb&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=204149",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 2898,
+  "chars_agenda": 1446,
+  "tokens": 1087,
+  "token_method": "estimate-chars/4"
+}

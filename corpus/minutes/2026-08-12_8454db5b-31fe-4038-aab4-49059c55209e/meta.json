@@ -1,0 +1,21 @@
+{
+  "id": "8454db5b-31fe-4038-aab4-49059c55209e",
+  "date": "2026-08-12",
+  "name": "SASKATOON APPEAL BOARD",
+  "meeting_type": "SASKATOON APPEAL BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=8454db5b-31fe-4038-aab4-49059c55209e",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=8454db5b-31fe-4038-aab4-49059c55209e&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=264713",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 976,
+  "tokens": 244,
+  "token_method": "estimate-chars/4"
+}

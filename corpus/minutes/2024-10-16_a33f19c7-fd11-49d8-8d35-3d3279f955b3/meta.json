@@ -1,0 +1,21 @@
+{
+  "id": "a33f19c7-fd11-49d8-8d35-3d3279f955b3",
+  "date": "2024-10-16",
+  "name": "SASKATOON APPEAL BOARD",
+  "meeting_type": "SASKATOON APPEAL BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a33f19c7-fd11-49d8-8d35-3d3279f955b3",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=a33f19c7-fd11-49d8-8d35-3d3279f955b3&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=225939",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 963,
+  "tokens": 241,
+  "token_method": "estimate-chars/4"
+}

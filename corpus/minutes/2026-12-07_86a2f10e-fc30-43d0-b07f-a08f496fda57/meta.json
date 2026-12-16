@@ -1,0 +1,23 @@
+{
+  "id": "86a2f10e-fc30-43d0-b07f-a08f496fda57",
+  "date": "2026-12-07",
+  "name": "PUBLIC ART ADVISORY COMMITTEE - SPECIAL MEETING",
+  "meeting_type": "PUBLIC ART ADVISORY COMMITTEE - SPECIAL MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=86a2f10e-fc30-43d0-b07f-a08f496fda57",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=86a2f10e-fc30-43d0-b07f-a08f496fda57&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=274426",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=86a2f10e-fc30-43d0-b07f-a08f496fda57&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=274274",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 3848,
+  "chars_agenda": 3548,
+  "tokens": 1850,
+  "token_method": "estimate-chars/4"
+}

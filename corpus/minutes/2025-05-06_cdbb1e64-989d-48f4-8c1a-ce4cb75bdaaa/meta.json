@@ -1,0 +1,21 @@
+{
+  "id": "cdbb1e64-989d-48f4-8c1a-ce4cb75bdaaa",
+  "date": "2025-05-06",
+  "name": "SPC-ENVIRONMENT, UTILITIES AND CORPORATE SERVICES - PUBLIC",
+  "meeting_type": "SPC-ENVIRONMENT, UTILITIES AND CORPORATE SERVICES - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=cdbb1e64-989d-48f4-8c1a-ce4cb75bdaaa",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=cdbb1e64-989d-48f4-8c1a-ce4cb75bdaaa&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=256819",
+  "agenda_html_url": "",
+  "agenda_pdf_url": "",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt"
+  },
+  "chars_minutes": 15995,
+  "chars_agenda": 0,
+  "tokens": 3999,
+  "token_method": "estimate-chars/4"
+}

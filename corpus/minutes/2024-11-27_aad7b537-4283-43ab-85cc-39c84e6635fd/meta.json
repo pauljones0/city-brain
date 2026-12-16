@@ -1,0 +1,23 @@
+{
+  "id": "aad7b537-4283-43ab-85cc-39c84e6635fd",
+  "date": "2024-11-27",
+  "name": "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=aad7b537-4283-43ab-85cc-39c84e6635fd",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=aad7b537-4283-43ab-85cc-39c84e6635fd&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=227747",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=aad7b537-4283-43ab-85cc-39c84e6635fd&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=226462",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 42105,
+  "chars_agenda": 27535,
+  "tokens": 17411,
+  "token_method": "estimate-chars/4"
+}

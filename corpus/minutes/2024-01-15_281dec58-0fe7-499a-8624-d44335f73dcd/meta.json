@@ -1,0 +1,23 @@
+{
+  "id": "281dec58-0fe7-499a-8624-d44335f73dcd",
+  "date": "2024-01-15",
+  "name": "BOARD OF REVISION - ORGANIZATIONAL MEETING",
+  "meeting_type": "BOARD OF REVISION - ORGANIZATIONAL MEETING",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=281dec58-0fe7-499a-8624-d44335f73dcd",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=281dec58-0fe7-499a-8624-d44335f73dcd&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=204327",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=281dec58-0fe7-499a-8624-d44335f73dcd&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=202375",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 8499,
+  "chars_agenda": 4507,
+  "tokens": 3252,
+  "token_method": "estimate-chars/4"
+}

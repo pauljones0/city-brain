@@ -1,0 +1,23 @@
+{
+  "id": "f5315275-06bd-4b1f-a1e9-3ca804997360",
+  "date": "2025-09-16",
+  "name": "MUNICIPAL HERITAGE ADVISORY COMMITTEE",
+  "meeting_type": "MUNICIPAL HERITAGE ADVISORY COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=f5315275-06bd-4b1f-a1e9-3ca804997360",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=f5315275-06bd-4b1f-a1e9-3ca804997360&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=243522",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=f5315275-06bd-4b1f-a1e9-3ca804997360&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=243146",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 10095,
+  "chars_agenda": 7160,
+  "tokens": 4315,
+  "token_method": "estimate-chars/4"
+}

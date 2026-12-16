@@ -1,0 +1,21 @@
+{
+  "id": "466c3f30-cd6f-4562-9936-9bd3fdf9c44a",
+  "date": "2026-03-18",
+  "name": "CITY COUNCIL STRATEGIC PLANNING SESSION",
+  "meeting_type": "CITY COUNCIL STRATEGIC PLANNING SESSION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=466c3f30-cd6f-4562-9936-9bd3fdf9c44a",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=466c3f30-cd6f-4562-9936-9bd3fdf9c44a&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=255910",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 944,
+  "tokens": 236,
+  "token_method": "estimate-chars/4"
+}

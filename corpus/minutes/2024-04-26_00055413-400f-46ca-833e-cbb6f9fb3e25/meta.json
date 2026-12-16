@@ -1,0 +1,21 @@
+{
+  "id": "00055413-400f-46ca-833e-cbb6f9fb3e25",
+  "date": "2024-04-26",
+  "name": "BOARD OF POLICE COMMISSIONERS - SPECIAL",
+  "meeting_type": "BOARD OF POLICE COMMISSIONERS - SPECIAL",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=00055413-400f-46ca-833e-cbb6f9fb3e25",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=00055413-400f-46ca-833e-cbb6f9fb3e25&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=211331",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1429,
+  "tokens": 358,
+  "token_method": "estimate-chars/4"
+}

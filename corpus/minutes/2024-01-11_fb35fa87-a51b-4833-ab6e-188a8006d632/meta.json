@@ -1,0 +1,23 @@
+{
+  "id": "fb35fa87-a51b-4833-ab6e-188a8006d632",
+  "date": "2024-01-11",
+  "name": "DIVERSITY, EQUITY AND INCLUSION ADVISORY COMMITTEE",
+  "meeting_type": "DIVERSITY, EQUITY AND INCLUSION ADVISORY COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fb35fa87-a51b-4833-ab6e-188a8006d632",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=fb35fa87-a51b-4833-ab6e-188a8006d632&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=203771",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=fb35fa87-a51b-4833-ab6e-188a8006d632&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=202106",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 10312,
+  "chars_agenda": 8611,
+  "tokens": 4732,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "1be4e2d4-ea66-4ce8-a188-534cfc0bdc31",
+  "date": "2025-09-12",
+  "name": "SASKATOON ACCESSIBILITY ADVISORY COMMITTEE",
+  "meeting_type": "SASKATOON ACCESSIBILITY ADVISORY COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1be4e2d4-ea66-4ce8-a188-534cfc0bdc31",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=1be4e2d4-ea66-4ce8-a188-534cfc0bdc31&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=243195",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=1be4e2d4-ea66-4ce8-a188-534cfc0bdc31&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=242837",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 7840,
+  "chars_agenda": 5188,
+  "tokens": 3258,
+  "token_method": "estimate-chars/4"
+}

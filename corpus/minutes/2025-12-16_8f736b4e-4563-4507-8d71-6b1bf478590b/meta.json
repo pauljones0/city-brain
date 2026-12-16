@@ -1,0 +1,21 @@
+{
+  "id": "8f736b4e-4563-4507-8d71-6b1bf478590b",
+  "date": "2025-12-16",
+  "name": "DEVELOPMENT APPEALS BOARD",
+  "meeting_type": "DEVELOPMENT APPEALS BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=8f736b4e-4563-4507-8d71-6b1bf478590b",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=8f736b4e-4563-4507-8d71-6b1bf478590b&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=251430",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 2705,
+  "tokens": 677,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "1c0694d8-b5d7-46ff-94ad-14739f76ffc2",
+  "date": "2024-05-15",
+  "name": "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC",
+  "meeting_type": "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1c0694d8-b5d7-46ff-94ad-14739f76ffc2",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=1c0694d8-b5d7-46ff-94ad-14739f76ffc2&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=215304",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=1c0694d8-b5d7-46ff-94ad-14739f76ffc2&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=215045",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 23553,
+  "chars_agenda": 12844,
+  "tokens": 9100,
+  "token_method": "estimate-chars/4"
+}

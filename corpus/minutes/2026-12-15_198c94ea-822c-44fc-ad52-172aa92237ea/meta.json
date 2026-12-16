@@ -1,0 +1,21 @@
+{
+  "id": "198c94ea-822c-44fc-ad52-172aa92237ea",
+  "date": "2026-12-15",
+  "name": "MUNICIPAL PLANNING COMMISSION",
+  "meeting_type": "MUNICIPAL PLANNING COMMISSION",
+  "has_video": true,
+  "meeting_passed": false,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=198c94ea-822c-44fc-ad52-172aa92237ea",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=198c94ea-822c-44fc-ad52-172aa92237ea&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=274863",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 6558,
+  "tokens": 1640,
+  "token_method": "estimate-chars/4"
+}

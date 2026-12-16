@@ -1,0 +1,23 @@
+{
+  "id": "fac56b25-8ecc-4fd1-adcf-25f034d6c80b",
+  "date": "2024-05-28",
+  "name": "MUNICIPAL PLANNING COMMISSION",
+  "meeting_type": "MUNICIPAL PLANNING COMMISSION",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fac56b25-8ecc-4fd1-adcf-25f034d6c80b",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=fac56b25-8ecc-4fd1-adcf-25f034d6c80b&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=218250",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=fac56b25-8ecc-4fd1-adcf-25f034d6c80b&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=216917",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 52310,
+  "chars_agenda": 47446,
+  "tokens": 24940,
+  "token_method": "estimate-chars/4"
+}

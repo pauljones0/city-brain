@@ -2,12 +2,14 @@
   "source": "https://pub-saskatoon.escribemeetings.com",
   "window": [
     "2024-01-01",
-    "2026-12-15"
+    "2026-12-16"
   ],
-  "meetings_with_postminutes": 0,
-  "fetched_this_run": 0,
-  "skipped_existing": 0,
-  "total_chars": 0,
-  "total_tokens": 0,
-  "token_method": ""
+  "run_at": "2026-12-16",
+  "meetings_found": 737,
+  "meetings_with_documents": 649,
+  "fetched_this_run": 614,
+  "skipped_existing": 35,
+  "total_chars": 12420045,
+  "total_tokens": 3105543,
+  "token_method": "estimate-chars/4"
 }

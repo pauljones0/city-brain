@@ -1,0 +1,23 @@
+{
+  "id": "5040bc6d-cbda-410a-a076-838296c8df7c",
+  "date": "2025-12-11",
+  "name": "CIVIC NAMING COMMITTEE",
+  "meeting_type": "CIVIC NAMING COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5040bc6d-cbda-410a-a076-838296c8df7c",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=5040bc6d-cbda-410a-a076-838296c8df7c&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=251003",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=5040bc6d-cbda-410a-a076-838296c8df7c&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=250191",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 4000,
+  "chars_agenda": 2943,
+  "tokens": 1737,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "26beddc7-d90b-4e4d-9a5b-97d13b5b9eaa",
+  "date": "2024-03-08",
+  "name": "PUBLIC ART ADVISORY COMMITTEE",
+  "meeting_type": "PUBLIC ART ADVISORY COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=26beddc7-d90b-4e4d-9a5b-97d13b5b9eaa",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=26beddc7-d90b-4e4d-9a5b-97d13b5b9eaa&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=208341",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=26beddc7-d90b-4e4d-9a5b-97d13b5b9eaa&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=206262",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 7426,
+  "chars_agenda": 5448,
+  "tokens": 3220,
+  "token_method": "estimate-chars/4"
+}

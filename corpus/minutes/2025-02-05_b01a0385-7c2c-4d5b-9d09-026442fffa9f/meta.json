@@ -1,0 +1,23 @@
+{
+  "id": "b01a0385-7c2c-4d5b-9d09-026442fffa9f",
+  "date": "2025-02-05",
+  "name": "SPC-PLANNING, DEVELOPMENT AND COMMUNITY SERVICES - PUBLIC",
+  "meeting_type": "SPC-PLANNING, DEVELOPMENT AND COMMUNITY SERVICES - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=b01a0385-7c2c-4d5b-9d09-026442fffa9f",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=b01a0385-7c2c-4d5b-9d09-026442fffa9f&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=230563",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=b01a0385-7c2c-4d5b-9d09-026442fffa9f&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=230170",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 9159,
+  "chars_agenda": 6935,
+  "tokens": 4024,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "255c0225-267c-4e3b-a048-b455e354a242",
+  "date": "2025-01-17",
+  "name": "PUBLIC ART ADVISORY COMMITTEE",
+  "meeting_type": "PUBLIC ART ADVISORY COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=255c0225-267c-4e3b-a048-b455e354a242",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=255c0225-267c-4e3b-a048-b455e354a242&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=229435",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=255c0225-267c-4e3b-a048-b455e354a242&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=228886",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 8377,
+  "chars_agenda": 7142,
+  "tokens": 3881,
+  "token_method": "estimate-chars/4"
+}

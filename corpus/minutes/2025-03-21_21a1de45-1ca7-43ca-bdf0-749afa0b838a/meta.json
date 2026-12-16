@@ -1,0 +1,21 @@
+{
+  "id": "21a1de45-1ca7-43ca-bdf0-749afa0b838a",
+  "date": "2025-03-21",
+  "name": "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC- SPECIAL",
+  "meeting_type": "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC- SPECIAL",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=21a1de45-1ca7-43ca-bdf0-749afa0b838a",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=21a1de45-1ca7-43ca-bdf0-749afa0b838a&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=232244",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1630,
+  "tokens": 408,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "252c72ea-4ab1-4460-8a57-648c0e3d8694",
+  "date": "2024-12-10",
+  "name": "SPC-TRANSPORTATION - PUBLIC",
+  "meeting_type": "SPC-TRANSPORTATION - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=252c72ea-4ab1-4460-8a57-648c0e3d8694",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=252c72ea-4ab1-4460-8a57-648c0e3d8694&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=231952",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=252c72ea-4ab1-4460-8a57-648c0e3d8694&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=227072",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 8250,
+  "chars_agenda": 6185,
+  "tokens": 3610,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5a605793-bdb5-4d3f-a0e5-e3bf836ba257",
+  "date": "2026-04-30",
+  "name": "BOARD OF REVISION",
+  "meeting_type": "BOARD OF REVISION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=5a605793-bdb5-4d3f-a0e5-e3bf836ba257",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=5a605793-bdb5-4d3f-a0e5-e3bf836ba257&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=259113",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1438,
+  "tokens": 360,
+  "token_method": "estimate-chars/4"
+}

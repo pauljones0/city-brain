@@ -1,0 +1,23 @@
+{
+  "id": "6db7dbfb-48c9-46ed-ba8a-19f7adf5e0bb",
+  "date": "2026-09-25",
+  "name": "DIVERSITY, EQUITY AND INCLUSION ADVISORY COMMITTEE - SPECIAL MEETING",
+  "meeting_type": "DIVERSITY, EQUITY AND INCLUSION ADVISORY COMMITTEE - SPECIAL MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=6db7dbfb-48c9-46ed-ba8a-19f7adf5e0bb",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=6db7dbfb-48c9-46ed-ba8a-19f7adf5e0bb&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=268360",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=6db7dbfb-48c9-46ed-ba8a-19f7adf5e0bb&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=268063",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 6763,
+  "chars_agenda": 5123,
+  "tokens": 2972,
+  "token_method": "estimate-chars/4"
+}

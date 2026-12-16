@@ -1,0 +1,23 @@
+{
+  "id": "1449b806-9d65-4289-bd1c-63b5909b7c61",
+  "date": "2025-05-15",
+  "name": "BOARD OF POLICE COMMISSIONERS - PUBLIC",
+  "meeting_type": "BOARD OF POLICE COMMISSIONERS - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=1449b806-9d65-4289-bd1c-63b5909b7c61",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=1449b806-9d65-4289-bd1c-63b5909b7c61&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=237152",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=1449b806-9d65-4289-bd1c-63b5909b7c61&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=236677",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 8343,
+  "chars_agenda": 3071,
+  "tokens": 2854,
+  "token_method": "estimate-chars/4"
+}

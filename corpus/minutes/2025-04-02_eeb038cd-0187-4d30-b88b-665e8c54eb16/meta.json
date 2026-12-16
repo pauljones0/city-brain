@@ -1,0 +1,23 @@
+{
+  "id": "eeb038cd-0187-4d30-b88b-665e8c54eb16",
+  "date": "2025-04-02",
+  "name": "SPC-FINANCE - PUBLIC",
+  "meeting_type": "SPC-FINANCE - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=eeb038cd-0187-4d30-b88b-665e8c54eb16",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=eeb038cd-0187-4d30-b88b-665e8c54eb16&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=233616",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=eeb038cd-0187-4d30-b88b-665e8c54eb16&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=232989",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 14782,
+  "chars_agenda": 10464,
+  "tokens": 6312,
+  "token_method": "estimate-chars/4"
+}

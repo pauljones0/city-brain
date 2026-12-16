@@ -1,0 +1,23 @@
+{
+  "id": "c031ce53-2aaa-42bc-923e-348a9c740b9b",
+  "date": "2026-10-07",
+  "name": "SPC-FINANCE - PUBLIC",
+  "meeting_type": "SPC-FINANCE - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=c031ce53-2aaa-42bc-923e-348a9c740b9b",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=c031ce53-2aaa-42bc-923e-348a9c740b9b&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=269231",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=c031ce53-2aaa-42bc-923e-348a9c740b9b&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=268859",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 13135,
+  "chars_agenda": 8985,
+  "tokens": 5531,
+  "token_method": "estimate-chars/4"
+}

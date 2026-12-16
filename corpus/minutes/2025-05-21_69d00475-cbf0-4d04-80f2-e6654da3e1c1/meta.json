@@ -1,0 +1,21 @@
+{
+  "id": "69d00475-cbf0-4d04-80f2-e6654da3e1c1",
+  "date": "2025-05-21",
+  "name": "CITY COUNCIL STRATEGIC PLANNING SESSION",
+  "meeting_type": "CITY COUNCIL STRATEGIC PLANNING SESSION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=69d00475-cbf0-4d04-80f2-e6654da3e1c1",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=69d00475-cbf0-4d04-80f2-e6654da3e1c1&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=236646",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 778,
+  "tokens": 195,
+  "token_method": "estimate-chars/4"
+}

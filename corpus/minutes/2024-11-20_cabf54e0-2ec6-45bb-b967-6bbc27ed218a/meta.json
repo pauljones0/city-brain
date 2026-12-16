@@ -1,0 +1,21 @@
+{
+  "id": "cabf54e0-2ec6-45bb-b967-6bbc27ed218a",
+  "date": "2024-11-20",
+  "name": "SASKATOON APPEAL BOARD",
+  "meeting_type": "SASKATOON APPEAL BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=cabf54e0-2ec6-45bb-b967-6bbc27ed218a",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=cabf54e0-2ec6-45bb-b967-6bbc27ed218a&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=226232",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1008,
+  "tokens": 252,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "86fb91af-6b65-4ffb-b96c-18e75f0a51d5",
+  "date": "2024-03-20",
+  "name": "CITY COUNCIL STRATEGIC PLANNING SESSION",
+  "meeting_type": "CITY COUNCIL STRATEGIC PLANNING SESSION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=86fb91af-6b65-4ffb-b96c-18e75f0a51d5",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=86fb91af-6b65-4ffb-b96c-18e75f0a51d5&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=208289",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 896,
+  "tokens": 224,
+  "token_method": "estimate-chars/4"
+}

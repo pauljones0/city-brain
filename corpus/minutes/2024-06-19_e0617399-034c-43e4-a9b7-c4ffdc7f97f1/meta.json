@@ -1,0 +1,21 @@
+{
+  "id": "e0617399-034c-43e4-a9b7-c4ffdc7f97f1",
+  "date": "2024-06-19",
+  "name": "DOWNTOWN EVENT AND ENTERTAINMENT DISTRICT ADVISORY GROUP",
+  "meeting_type": "DOWNTOWN EVENT AND ENTERTAINMENT DISTRICT ADVISORY GROUP",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=e0617399-034c-43e4-a9b7-c4ffdc7f97f1",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=e0617399-034c-43e4-a9b7-c4ffdc7f97f1&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=219289",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 2631,
+  "tokens": 658,
+  "token_method": "estimate-chars/4"
+}

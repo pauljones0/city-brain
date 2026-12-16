@@ -1,0 +1,21 @@
+{
+  "id": "4d8e3d25-7ec2-4cb6-b02e-cfc644848b17",
+  "date": "2024-09-17",
+  "name": "DEVELOPMENT APPEALS BOARD",
+  "meeting_type": "DEVELOPMENT APPEALS BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=4d8e3d25-7ec2-4cb6-b02e-cfc644848b17",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=4d8e3d25-7ec2-4cb6-b02e-cfc644848b17&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=224427",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1787,
+  "tokens": 447,
+  "token_method": "estimate-chars/4"
+}

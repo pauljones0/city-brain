@@ -1,0 +1,21 @@
+{
+  "id": "fef3f33c-aaf1-4757-8e85-c43b8dd1c2f3",
+  "date": "2026-12-16",
+  "name": "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING",
+  "has_video": false,
+  "meeting_passed": false,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=fef3f33c-aaf1-4757-8e85-c43b8dd1c2f3",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=fef3f33c-aaf1-4757-8e85-c43b8dd1c2f3&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=274951",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 30458,
+  "tokens": 7615,
+  "token_method": "estimate-chars/4"
+}

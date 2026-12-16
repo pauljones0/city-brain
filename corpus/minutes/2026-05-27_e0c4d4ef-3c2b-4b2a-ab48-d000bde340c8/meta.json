@@ -1,0 +1,23 @@
+{
+  "id": "e0c4d4ef-3c2b-4b2a-ab48-d000bde340c8",
+  "date": "2026-05-27",
+  "name": "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC- SPECIAL",
+  "meeting_type": "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC- SPECIAL",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=e0c4d4ef-3c2b-4b2a-ab48-d000bde340c8",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=e0c4d4ef-3c2b-4b2a-ab48-d000bde340c8&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=261821",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=e0c4d4ef-3c2b-4b2a-ab48-d000bde340c8&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=261626",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 3548,
+  "chars_agenda": 1434,
+  "tokens": 1246,
+  "token_method": "estimate-chars/4"
+}

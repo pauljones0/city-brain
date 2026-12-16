@@ -1,0 +1,21 @@
+{
+  "id": "70d65ff6-6b0a-4b87-bd7f-a46fef9c3b2d",
+  "date": "2025-12-17",
+  "name": "SASKATOON APPEAL BOARD",
+  "meeting_type": "SASKATOON APPEAL BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=70d65ff6-6b0a-4b87-bd7f-a46fef9c3b2d",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=70d65ff6-6b0a-4b87-bd7f-a46fef9c3b2d&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=250600",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1046,
+  "tokens": 262,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "43c65fe8-ff0c-47ad-8acf-6cf763ada511",
+  "date": "2026-03-31",
+  "name": "MUNICIPAL PLANNING COMMISSION",
+  "meeting_type": "MUNICIPAL PLANNING COMMISSION",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=43c65fe8-ff0c-47ad-8acf-6cf763ada511",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=43c65fe8-ff0c-47ad-8acf-6cf763ada511&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=259754",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=43c65fe8-ff0c-47ad-8acf-6cf763ada511&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=257510",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 9344,
+  "chars_agenda": 6322,
+  "tokens": 3918,
+  "token_method": "estimate-chars/4"
+}

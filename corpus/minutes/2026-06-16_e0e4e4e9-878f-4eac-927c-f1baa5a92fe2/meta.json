@@ -1,0 +1,21 @@
+{
+  "id": "e0e4e4e9-878f-4eac-927c-f1baa5a92fe2",
+  "date": "2026-06-16",
+  "name": "DEVELOPMENT APPEALS BOARD",
+  "meeting_type": "DEVELOPMENT APPEALS BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=e0e4e4e9-878f-4eac-927c-f1baa5a92fe2",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=e0e4e4e9-878f-4eac-927c-f1baa5a92fe2&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=263012",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 4297,
+  "tokens": 1075,
+  "token_method": "estimate-chars/4"
+}

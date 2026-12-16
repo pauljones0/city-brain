@@ -1,0 +1,23 @@
+{
+  "id": "2f4aae1c-ac32-4ce2-a8d5-4100e1fec4be",
+  "date": "2024-11-20",
+  "name": "CITY COUNCIL AGENDA - INAUGURAL MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - INAUGURAL MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=2f4aae1c-ac32-4ce2-a8d5-4100e1fec4be",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=2f4aae1c-ac32-4ce2-a8d5-4100e1fec4be&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=226471",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=2f4aae1c-ac32-4ce2-a8d5-4100e1fec4be&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=226180",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 5213,
+  "chars_agenda": 2075,
+  "tokens": 1823,
+  "token_method": "estimate-chars/4"
+}

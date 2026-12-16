@@ -1,0 +1,21 @@
+{
+  "id": "0716317b-0747-49e0-a963-35bd1a0c8620",
+  "date": "2025-05-28",
+  "name": "BOARD OF REVISION",
+  "meeting_type": "BOARD OF REVISION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=0716317b-0747-49e0-a963-35bd1a0c8620",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=0716317b-0747-49e0-a963-35bd1a0c8620&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=237203",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1423,
+  "tokens": 356,
+  "token_method": "estimate-chars/4"
+}

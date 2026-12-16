@@ -1,0 +1,23 @@
+{
+  "id": "705e2874-bff8-4af2-8f3f-4c02f6fd7c46",
+  "date": "2024-12-02",
+  "name": "CITY COUNCIL AGENDA - BUDGET",
+  "meeting_type": "CITY COUNCIL AGENDA - BUDGET",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=705e2874-bff8-4af2-8f3f-4c02f6fd7c46",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=705e2874-bff8-4af2-8f3f-4c02f6fd7c46&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=227116",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=705e2874-bff8-4af2-8f3f-4c02f6fd7c46&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=226596",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 40505,
+  "chars_agenda": 22741,
+  "tokens": 15812,
+  "token_method": "estimate-chars/4"
+}

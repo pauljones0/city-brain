@@ -1,0 +1,21 @@
+{
+  "id": "7ccd0521-d3cf-4510-98ba-503bae1e56ea",
+  "date": "2025-07-17",
+  "name": "BOARD OF POLICE COMMISSIONERS - SPECIAL",
+  "meeting_type": "BOARD OF POLICE COMMISSIONERS - SPECIAL",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=7ccd0521-d3cf-4510-98ba-503bae1e56ea",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=7ccd0521-d3cf-4510-98ba-503bae1e56ea&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=240266",
+  "agenda_html_url": "",
+  "agenda_pdf_url": "",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt"
+  },
+  "chars_minutes": 3176,
+  "chars_agenda": 0,
+  "tokens": 794,
+  "token_method": "estimate-chars/4"
+}

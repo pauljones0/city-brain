@@ -1,0 +1,23 @@
+{
+  "id": "4a633b06-817b-4b1b-8482-df0dc27ac118",
+  "date": "2025-11-04",
+  "name": "CITY COUNCIL AGENDA - REGULAR BUSINESS SPECIAL MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - REGULAR BUSINESS SPECIAL MEETING",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=4a633b06-817b-4b1b-8482-df0dc27ac118",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=4a633b06-817b-4b1b-8482-df0dc27ac118&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=246444",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=4a633b06-817b-4b1b-8482-df0dc27ac118&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=245505",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 3142,
+  "chars_agenda": 2056,
+  "tokens": 1300,
+  "token_method": "estimate-chars/4"
+}

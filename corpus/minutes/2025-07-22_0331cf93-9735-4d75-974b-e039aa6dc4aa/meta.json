@@ -1,0 +1,21 @@
+{
+  "id": "0331cf93-9735-4d75-974b-e039aa6dc4aa",
+  "date": "2025-07-22",
+  "name": "DEVELOPMENT APPEALS BOARD",
+  "meeting_type": "DEVELOPMENT APPEALS BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=0331cf93-9735-4d75-974b-e039aa6dc4aa",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=0331cf93-9735-4d75-974b-e039aa6dc4aa&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=240229",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1594,
+  "tokens": 399,
+  "token_method": "estimate-chars/4"
+}

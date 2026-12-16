@@ -1,0 +1,23 @@
+{
+  "id": "e768c66d-79be-42e5-80d3-7941dec571e6",
+  "date": "2024-06-19",
+  "name": "STREET ACTIVITY SUBCOMMITTEE",
+  "meeting_type": "STREET ACTIVITY SUBCOMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=e768c66d-79be-42e5-80d3-7941dec571e6",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=e768c66d-79be-42e5-80d3-7941dec571e6&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=218886",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=e768c66d-79be-42e5-80d3-7941dec571e6&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=218784",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 3477,
+  "chars_agenda": 2506,
+  "tokens": 1497,
+  "token_method": "estimate-chars/4"
+}

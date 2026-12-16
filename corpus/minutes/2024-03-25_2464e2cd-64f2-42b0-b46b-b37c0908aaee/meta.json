@@ -1,0 +1,21 @@
+{
+  "id": "2464e2cd-64f2-42b0-b46b-b37c0908aaee",
+  "date": "2024-03-25",
+  "name": "BOARD OF REVISION",
+  "meeting_type": "BOARD OF REVISION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=2464e2cd-64f2-42b0-b46b-b37c0908aaee",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=2464e2cd-64f2-42b0-b46b-b37c0908aaee&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=208367",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 1383,
+  "tokens": 346,
+  "token_method": "estimate-chars/4"
+}

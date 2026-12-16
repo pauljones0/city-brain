@@ -1,0 +1,23 @@
+{
+  "id": "a4fa41b1-b1ed-47d7-a4f2-e77fe834a742",
+  "date": "2024-03-15",
+  "name": "SASKATOON ENVIRONMENTAL ADVISORY COMMITTEE",
+  "meeting_type": "SASKATOON ENVIRONMENTAL ADVISORY COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=a4fa41b1-b1ed-47d7-a4f2-e77fe834a742",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=a4fa41b1-b1ed-47d7-a4f2-e77fe834a742&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=208725",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=a4fa41b1-b1ed-47d7-a4f2-e77fe834a742&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=207787",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 5822,
+  "chars_agenda": 4885,
+  "tokens": 2678,
+  "token_method": "estimate-chars/4"
+}

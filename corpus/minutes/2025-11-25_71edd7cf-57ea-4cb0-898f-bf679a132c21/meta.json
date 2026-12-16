@@ -1,0 +1,23 @@
+{
+  "id": "71edd7cf-57ea-4cb0-898f-bf679a132c21",
+  "date": "2025-11-25",
+  "name": "CITY COUNCIL AGENDA - BUDGET",
+  "meeting_type": "CITY COUNCIL AGENDA - BUDGET",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=71edd7cf-57ea-4cb0-898f-bf679a132c21",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=71edd7cf-57ea-4cb0-898f-bf679a132c21&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=250192",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=71edd7cf-57ea-4cb0-898f-bf679a132c21&Agenda=Merged&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=249788",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 185006,
+  "chars_agenda": 82813,
+  "tokens": 66956,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bc99af10-d068-4f84-9d93-00eb6a0116af",
+  "date": "2025-08-20",
+  "name": "BOARD OF REVISION",
+  "meeting_type": "BOARD OF REVISION",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=bc99af10-d068-4f84-9d93-00eb6a0116af",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=bc99af10-d068-4f84-9d93-00eb6a0116af&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=241195",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 2243,
+  "tokens": 561,
+  "token_method": "estimate-chars/4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "b0c5971b-76b1-4665-b9b9-6411ed423130",
+  "date": "2026-09-14",
+  "name": "CIVIC NAMING COMMITTEE",
+  "meeting_type": "CIVIC NAMING COMMITTEE",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=b0c5971b-76b1-4665-b9b9-6411ed423130",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=b0c5971b-76b1-4665-b9b9-6411ed423130&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=267933",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=b0c5971b-76b1-4665-b9b9-6411ed423130&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=267865",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 6638,
+  "chars_agenda": 5126,
+  "tokens": 2942,
+  "token_method": "estimate-chars/4"
+}

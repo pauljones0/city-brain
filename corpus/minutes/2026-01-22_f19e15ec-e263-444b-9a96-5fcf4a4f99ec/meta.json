@@ -1,0 +1,21 @@
+{
+  "id": "f19e15ec-e263-444b-9a96-5fcf4a4f99ec",
+  "date": "2026-01-22",
+  "name": "BOARD OF POLICE COMMISSIONERS - PUBLIC",
+  "meeting_type": "BOARD OF POLICE COMMISSIONERS - PUBLIC",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=f19e15ec-e263-444b-9a96-5fcf4a4f99ec",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=254351",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=f19e15ec-e263-444b-9a96-5fcf4a4f99ec&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=252423",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 4755,
+  "tokens": 1189,
+  "token_method": "estimate-chars/4"
+}

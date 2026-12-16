@@ -1,0 +1,23 @@
+{
+  "id": "ce0b20a2-68d8-4e62-899e-efd5fd1c5274",
+  "date": "2024-12-12",
+  "name": "CITY COUNCIL AGENDA - REGULAR BUSINESS SPECIAL MEETING",
+  "meeting_type": "CITY COUNCIL AGENDA - REGULAR BUSINESS SPECIAL MEETING",
+  "has_video": true,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ce0b20a2-68d8-4e62-899e-efd5fd1c5274",
+  "minutes_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=ce0b20a2-68d8-4e62-899e-efd5fd1c5274&Agenda=PostMinutes&lang=English",
+  "minutes_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=227956",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=ce0b20a2-68d8-4e62-899e-efd5fd1c5274&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "https://pub-saskatoon.escribemeetings.com/FileStream.ashx?DocumentId=227310",
+  "files": {
+    "minutes_html": "minutes.html",
+    "minutes_txt": "minutes.txt",
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 5708,
+  "chars_agenda": 4030,
+  "tokens": 2436,
+  "token_method": "estimate-chars/4"
+}

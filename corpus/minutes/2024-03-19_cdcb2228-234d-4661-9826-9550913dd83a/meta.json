@@ -1,0 +1,21 @@
+{
+  "id": "cdcb2228-234d-4661-9826-9550913dd83a",
+  "date": "2024-03-19",
+  "name": "DEVELOPMENT APPEALS BOARD",
+  "meeting_type": "DEVELOPMENT APPEALS BOARD",
+  "has_video": false,
+  "meeting_passed": true,
+  "source_url": "https://pub-saskatoon.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=cdcb2228-234d-4661-9826-9550913dd83a",
+  "minutes_html_url": "",
+  "minutes_pdf_url": "",
+  "agenda_html_url": "https://pub-saskatoon.escribemeetings.com/Meeting.aspx?Id=cdcb2228-234d-4661-9826-9550913dd83a&Agenda=Agenda&lang=English",
+  "agenda_pdf_url": "",
+  "files": {
+    "agenda_html": "agenda.html",
+    "agenda_txt": "agenda.txt"
+  },
+  "chars_minutes": 0,
+  "chars_agenda": 852,
+  "tokens": 214,
+  "token_method": "estimate-chars/4"
+}
