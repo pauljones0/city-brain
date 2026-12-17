@@ -143,3 +143,13 @@ either. Would require a separate LAFOIP.
 
 The contract documents (specs, drawings) are there for active bids, but they're
 procurement planning documents, not financial accountability records.
+
+---
+
+## Update 2026-12-16 evening — datasets collected
+
+- **Votes**: `corpus/votes.jsonl` 5,839 motion votes (2024-01-09–2026-12-08), 4,038 named (69%) / 1,801 voice; `corpus/votes-summary.json` per-member totals, 30 members. Abstentions never recorded as named lists. Only 422/649 meetings have minutes.txt.
+- **Expenses**: `corpus/expenses.json` CCRA 2025 reconciled to the cent (11 members, 181 items, $143,523.35). CCRA finals 2015–2025 + 2026 partials and travel/training 2015–2025 fetched public (29 PDFs); large scanned PDFs >2MB are gitignored on stormtrooper disk, URLs in `corpus/expenses-sources.md`. One HTTP 500 (2026 Jan–Jun, superseded by Jan–Sep).
+- **Campaign finance**: `corpus/campaign-finance.json` 2024, 46 candidates, contributions $852,339.66 / expenses $858,730.95, donor rows absent (summary-only). 2016 + 2020 summary PDFs fetched public. Donor-level = individual Bylaw 8491 Schedule C filings, scanned/image-only per-ward PDFs; OCR job still open. See `corpus/campaign-sources.md`.
+- **Contacts**: `corpus/contacts.json` 11/11 members, all form-only for written contact (no public emails), phones published; 8 general contacts incl. City Clerk email.
+- **Bids&tenders**: `corpus/bids-tenders.jsonl` 941 tenders, 783 awarded detail pages crawled public unauthenticated, vendor named 775/783, amount parsed 709/783, parsed sum $574.8M CAD + $1.25M USD. Only plan-taker/document sections login-gated. Raw HTML cache in `corpus/bids-cache/` (gitignored). See `corpus/bids-tenders.md`; note two browser-notes examples disagreed with public pages and were corrected there.

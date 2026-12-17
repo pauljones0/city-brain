@@ -1,0 +1,431 @@
+{
+  "scraped_at": "2026-12-17T01:36:56+00:00",
+  "source": "Public HTML pages on https://www.saskatoon.ca",
+  "member_list_source": "people.json (repo root)",
+  "user_agent": "CityBrain-Contacts-Scraper/1.0 (City Brain research corpus; public saskatoon.ca pages; ~2 req/s max)",
+  "rate_limit": "Sequential requests, >=0.55s apart (~1.8 req/s max)",
+  "notes": [
+    "Member email/phone/form extracted from the main content of each member's source_url only; site-footer general numbers are in general_contacts, never attributed to a member.",
+    "form_only=true means no public email address is published and written contact is via the contact form; a phone number may still be published.",
+    "phone is normalized to NNN-NNN-NNNN; phone_as_published keeps the exact link text from the page."
+  ],
+  "members": [
+    {
+      "name": "Cynthia Block",
+      "role": "Mayor",
+      "ward": null,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3202",
+      "phones": [
+        "306-975-3202"
+      ],
+      "phone_as_published": "306-975-3202",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/1276034",
+      "contact_form_label": "Contact the Mayor",
+      "contact_page_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/mayors-office/contact-mayor",
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": "Office of the Mayor 222 Third Avenue North Saskatoon, SK S7K 0J5",
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/mayors-office",
+      "source_heading": null,
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Form link found on the linked Contact the Mayor page."
+      ]
+    },
+    {
+      "name": "Kathryn MacDonald",
+      "role": "Councillor",
+      "ward": 1,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3671",
+      "phones": [
+        "306-975-3671"
+      ],
+      "phone_as_published": "3069753671",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-1",
+      "source_heading": "Ward 1 Councillor: Kathryn MacDonald",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Senos Timon",
+      "role": "Councillor",
+      "ward": 2,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3672",
+      "phones": [
+        "306-975-3672"
+      ],
+      "phone_as_published": "3069753672",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-2",
+      "source_heading": "Ward 2 Councillor: Senos Timon",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Robert Pearce",
+      "role": "Councillor",
+      "ward": 3,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3673",
+      "phones": [
+        "306-975-3673"
+      ],
+      "phone_as_published": "3069753673",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-3",
+      "source_heading": "Ward 3 Councillor: Robert Pearce",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Troy Davies",
+      "role": "Councillor",
+      "ward": 4,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3674",
+      "phones": [
+        "306-975-3674"
+      ],
+      "phone_as_published": "3069753674",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-4",
+      "source_heading": "Ward 4 Councillor: Troy Davies",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Randy Donauer",
+      "role": "Councillor",
+      "ward": 5,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3675",
+      "phones": [
+        "306-975-3675"
+      ],
+      "phone_as_published": "3069753675",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-5",
+      "source_heading": "Ward 5 Councillor: Randy Donauer",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Jasmin Parker",
+      "role": "Councillor",
+      "ward": 6,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3676",
+      "phones": [
+        "306-975-3676"
+      ],
+      "phone_as_published": "3069753676",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-6",
+      "source_heading": "Ward 6 Councillor: Jasmin Parker",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Holly Kelleher",
+      "role": "Councillor",
+      "ward": 7,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3677",
+      "phones": [
+        "306-975-3677"
+      ],
+      "phone_as_published": "3069753677",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-7",
+      "source_heading": "Ward 7 Councillor: Holly Kelleher",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Scott Ford",
+      "role": "Councillor",
+      "ward": 8,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3678",
+      "phones": [
+        "306-975-3678"
+      ],
+      "phone_as_published": "3069753678",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-8",
+      "source_heading": "Ward 8 Councillor: Scott Ford",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Bev Dubois",
+      "role": "Councillor",
+      "ward": 9,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3679",
+      "phones": [
+        "306-975-3679"
+      ],
+      "phone_as_published": "3069753679",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-9",
+      "source_heading": "Ward 9 Councillor: Bev Dubois",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    },
+    {
+      "name": "Zach Jeffries",
+      "role": "Councillor",
+      "ward": 10,
+      "email": null,
+      "emails": [],
+      "phone": "306-975-3680",
+      "phones": [
+        "306-975-3680"
+      ],
+      "phone_as_published": "3069753680",
+      "contact_form_url": "https://www.saskatoon.ca/online-services/575859",
+      "contact_form_label": "Councillor Contact Form",
+      "contact_page_url": null,
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/city-councillors-wards/ward-10",
+      "source_heading": "Ward 10 Councillor: Zach Jeffries",
+      "name_found_on_source_page": true,
+      "notes": [
+        "No public email address published on the source page; written contact is via the contact form (phone also published).",
+        "Contact form URL is shared by all ward councillor pages."
+      ]
+    }
+  ],
+  "general_contacts": [
+    {
+      "name": "City of Saskatoon — Contact Us (general)",
+      "role": "General city contact / service requests",
+      "email": null,
+      "phone": null,
+      "contact_form_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "contact_form_label": "Contact Us Online form (embedded on this page)",
+      "form_only": true,
+      "no_public_email": true,
+      "mailing_address": "City Hall 222 - 3rd Avenue North Saskatoon SK S7K 0J5",
+      "source_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "notes": [
+        "Page states: use the Contact Us Online form for a service request, comment, or information on a City service."
+      ]
+    },
+    {
+      "name": "Service Saskatoon Customer Care Centre Available 24/7",
+      "role": "General city phone (site footer directory)",
+      "email": null,
+      "phone": "306-975-2476",
+      "contact_form_url": null,
+      "contact_form_label": null,
+      "form_only": false,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "notes": [
+        "Label and number as published in the saskatoon.ca footer."
+      ]
+    },
+    {
+      "name": "Inquiries: Utilities, Property Taxes, and Parking Mon - Fri: 8:30am - 4:30pm",
+      "role": "General city phone (site footer directory)",
+      "email": null,
+      "phone": "306-975-2400",
+      "contact_form_url": null,
+      "contact_form_label": null,
+      "form_only": false,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "notes": [
+        "Label and number as published in the saskatoon.ca footer."
+      ]
+    },
+    {
+      "name": "Saskatoon Light & Power Available 24/7",
+      "role": "General city phone (site footer directory)",
+      "email": null,
+      "phone": "306-975-2414",
+      "contact_form_url": null,
+      "contact_form_label": null,
+      "form_only": false,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "notes": [
+        "Label and number as published in the saskatoon.ca footer."
+      ]
+    },
+    {
+      "name": "Saskatoon Police",
+      "role": "General city phone (site footer directory)",
+      "email": null,
+      "phone": "306-975-8300",
+      "contact_form_url": null,
+      "contact_form_label": null,
+      "form_only": false,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "notes": [
+        "Label and number as published in the saskatoon.ca footer."
+      ]
+    },
+    {
+      "name": "Saskatoon Transit",
+      "role": "General city phone (site footer directory)",
+      "email": null,
+      "phone": "306-975-3100",
+      "contact_form_url": null,
+      "contact_form_label": null,
+      "form_only": false,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/city-hall/send-comments-concerns-city/contact-us",
+      "notes": [
+        "Label and number as published in the saskatoon.ca footer."
+      ]
+    },
+    {
+      "name": "City Clerk's Office",
+      "role": "City Clerk (Council and Committee submissions)",
+      "email": "city.clerks@saskatoon.ca",
+      "phone": "306-975-3240",
+      "contact_form_url": "https://www.saskatoon.ca/submit-letterrequest-speak-council-and-committees",
+      "contact_form_label": "Submit a Letter/Request to Speak to Council and Committees (embedded form; reviewed by the City Clerk)",
+      "form_only": false,
+      "no_public_email": false,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/submit-letterrequest-speak-council-and-committees",
+      "notes": [
+        "Page states the City Clerk reviews submissions and sends them to the correct Council or Committee."
+      ]
+    },
+    {
+      "name": "City Hall Information Line",
+      "role": "General city phone directory help",
+      "email": null,
+      "phone": "306-975-3200",
+      "contact_form_url": null,
+      "contact_form_label": null,
+      "form_only": false,
+      "no_public_email": true,
+      "mailing_address": null,
+      "source_url": "https://www.saskatoon.ca/services-residents/connect-your-city/contact-us-phone",
+      "notes": []
+    }
+  ],
+  "verification": {
+    "people_json_member_count": 11,
+    "scraped_member_count": 11,
+    "missing_members": [],
+    "unexpected_members": [],
+    "members_name_not_found_on_source_page": [],
+    "members_without_phone": [],
+    "members_without_contact_form": [],
+    "form_only_members_no_public_email": [
+      "Cynthia Block",
+      "Kathryn MacDonald",
+      "Senos Timon",
+      "Robert Pearce",
+      "Troy Davies",
+      "Randy Donauer",
+      "Jasmin Parker",
+      "Holly Kelleher",
+      "Scott Ford",
+      "Bev Dubois",
+      "Zach Jeffries"
+    ]
+  }
+}

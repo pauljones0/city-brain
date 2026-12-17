@@ -1,0 +1,415 @@
+{
+  "generated_from": "corpus/minutes/*/minutes.txt (eScribe PostMinutes text)",
+  "coverage": {
+    "meetings_in_meetings_jsonl": 649,
+    "meetings_with_minutes_txt": 422,
+    "meetings_without_minutes_txt": 227,
+    "meetings_with_votes": 421,
+    "date_range": [
+      "2024-01-09",
+      "2026-12-08"
+    ],
+    "motions_total": 5839,
+    "named_votes": 4038,
+    "unnamed_voice_or_unanimous": 1801,
+    "unanimous_result_lines": 4339,
+    "carried": 5755,
+    "defeated": 84,
+    "with_mover": 5249,
+    "no_mover_consent_or_unmoved": 590,
+    "named_with_against_list": 273,
+    "withdrawn_or_no_seconder_lines_excluded": 32,
+    "declared_count_mismatches": 0,
+    "by_year": {
+      "2024": 1885,
+      "2025": 2057,
+      "2026": 1897
+    },
+    "by_meeting_title": {
+      "CITY COUNCIL AGENDA - REGULAR BUSINESS MEETING": 1364,
+      "CITY COUNCIL AGENDA - PUBLIC HEARING MEETING": 1027,
+      "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC": 437,
+      "SPC-FINANCE - PUBLIC": 346,
+      "BOARD OF POLICE COMMISSIONERS - PUBLIC": 311,
+      "DIVERSITY, EQUITY AND INCLUSION ADVISORY COMMITTEE": 305,
+      "SPC-PLANNING, DEVELOPMENT AND COMMUNITY SERVICES - PUBLIC": 279,
+      "CITY COUNCIL AGENDA - BUDGET": 264,
+      "SPC-ENVIRONMENT, UTILITIES AND CORPORATE SERVICES - PUBLIC": 251,
+      "SPC-TRANSPORTATION - PUBLIC": 251,
+      "MUNICIPAL HERITAGE ADVISORY COMMITTEE": 191,
+      "SASKATOON ENVIRONMENTAL ADVISORY COMMITTEE": 174,
+      "MUNICIPAL PLANNING COMMISSION": 166,
+      "PUBLIC ART ADVISORY COMMITTEE": 146,
+      "SASKATOON ACCESSIBILITY ADVISORY COMMITTEE": 128,
+      "CITY COUNCIL AGENDA - PUBLIC HEARING SPECIAL MEETING": 38,
+      "BOARD OF REVISION - ORGANIZATIONAL MEETING": 34,
+      "MUNICIPAL PLANNING COMMISSION - SPECIAL MEETING": 22,
+      "CITY COUNCIL AGENDA - REGULAR BUSINESS SPECIAL MEETING": 20,
+      "CIVIC NAMING COMMITTEE - SPECIAL MEETING": 18,
+      "CIVIC NAMING COMMITTEE": 17,
+      "STREET ACTIVITY SUBCOMMITTEE": 10,
+      "SASKATOON ENVIRONMENTAL ADVISORY COMMITTEE - SPECIAL MEETING": 7,
+      "BOARD OF POLICE COMMISSIONERS - SPECIAL": 6,
+      "PUBLIC ART ADVISORY COMMITTEE - SPECIAL MEETING": 6,
+      "SPC-TRANSPORTATION - PUBLIC - SPECIAL MEETING": 5,
+      "SAAC - SPECIAL MEETING": 5,
+      "SPC-FINANCE - SPECIAL MEETING - PUBLIC": 3,
+      "GOVERNANCE AND PRIORITIES COMMITTEE - PUBLIC- SPECIAL": 3,
+      "DIVERSITY, EQUITY AND INCLUSION ADVISORY COMMITTEE - SPECIAL MEETING": 3,
+      "CITY COUNCIL AGENDA - INAUGURAL MEETING": 2
+    },
+    "notes": [
+      "One record per CARRIED/DEFEATED result line in minutes.txt.",
+      "no_mover records are mostly council consent-agenda sub-items adopted as one motion (result repeated per item, no names); filter has_mover=true for discrete moved motions.",
+      "Unnamed records are voice votes (advisory committees/boards) or consent expansions; named lists exist mainly for Council, SPC/GPC committees and Police Commission.",
+      "Abstentions are never a named header in this corpus; the one narrative abstention (2025-05-21, Councillor Pearce) is not captured as a list. Conflict declarations are captured.",
+      "Member totals key on surname (titles/initials stripped) to merge e.g. Mayor C. Clark / Mayor Clark / Commissioner Mayor Clark and Councillor Block / Mayor Block; see variants."
+    ]
+  },
+  "members": {
+    "Block": {
+      "for": 3375,
+      "against": 81,
+      "abstain": 0,
+      "absent": 341,
+      "conflict": 0,
+      "votes_cast": 3456,
+      "variants": {
+        "Mayor Block": 2698,
+        "Councillor Block": 883,
+        "Commissioner Mayor Block": 216
+      }
+    },
+    "Jeffries": {
+      "for": 3113,
+      "against": 87,
+      "abstain": 0,
+      "absent": 318,
+      "conflict": 13,
+      "votes_cast": 3200,
+      "variants": {
+        "Councillor Jeffries": 3213,
+        "Commissioner Jeffries": 317,
+        "Councillor Z. Jeffries": 1
+      }
+    },
+    "Dubois": {
+      "for": 2843,
+      "against": 124,
+      "abstain": 0,
+      "absent": 226,
+      "conflict": 4,
+      "votes_cast": 2967,
+      "variants": {
+        "Councillor Dubois": 3197
+      }
+    },
+    "Donauer": {
+      "for": 2728,
+      "against": 120,
+      "abstain": 0,
+      "absent": 349,
+      "conflict": 0,
+      "votes_cast": 2848,
+      "variants": {
+        "Councillor Donauer": 3197
+      }
+    },
+    "Davies": {
+      "for": 2516,
+      "against": 95,
+      "abstain": 0,
+      "absent": 504,
+      "conflict": 0,
+      "votes_cast": 2611,
+      "variants": {
+        "Councillor Davies": 3115
+      }
+    },
+    "Timon": {
+      "for": 2277,
+      "against": 39,
+      "abstain": 0,
+      "absent": 168,
+      "conflict": 0,
+      "votes_cast": 2316,
+      "variants": {
+        "Councillor Timon": 2266,
+        "Commissioner Timon": 216,
+        "Councillor S. Timon": 2
+      }
+    },
+    "Ford": {
+      "for": 2221,
+      "against": 62,
+      "abstain": 0,
+      "absent": 21,
+      "conflict": 3,
+      "votes_cast": 2283,
+      "variants": {
+        "Councillor Ford": 2305,
+        "Councillor S. Ford": 2
+      }
+    },
+    "Pearce": {
+      "for": 2027,
+      "against": 94,
+      "abstain": 0,
+      "absent": 184,
+      "conflict": 0,
+      "votes_cast": 2121,
+      "variants": {
+        "Councillor Pearce": 2303,
+        "Councillor R. Pearce": 2
+      }
+    },
+    "MacDonald": {
+      "for": 2004,
+      "against": 64,
+      "abstain": 0,
+      "absent": 167,
+      "conflict": 12,
+      "votes_cast": 2068,
+      "variants": {
+        "Councillor MacDonald": 2245,
+        "Councillor K. MacDonald": 2
+      }
+    },
+    "Parker": {
+      "for": 1979,
+      "against": 68,
+      "abstain": 0,
+      "absent": 207,
+      "conflict": 17,
+      "votes_cast": 2047,
+      "variants": {
+        "Councillor Parker": 2269,
+        "Councillor J. Parker": 2
+      }
+    },
+    "Kelleher": {
+      "for": 1978,
+      "against": 52,
+      "abstain": 0,
+      "absent": 236,
+      "conflict": 2,
+      "votes_cast": 2030,
+      "variants": {
+        "Councillor Kelleher": 2266,
+        "Councillor H. Kelleher": 2
+      }
+    },
+    "Clark": {
+      "for": 898,
+      "against": 9,
+      "abstain": 0,
+      "absent": 216,
+      "conflict": 0,
+      "votes_cast": 907,
+      "variants": {
+        "Mayor C. Clark": 847,
+        "Mayor Clark": 175,
+        "Commissioner Mayor Clark": 101
+      }
+    },
+    "Gough": {
+      "for": 868,
+      "against": 8,
+      "abstain": 0,
+      "absent": 72,
+      "conflict": 0,
+      "votes_cast": 876,
+      "variants": {
+        "Councillor Gough": 847,
+        "Commissioner Gough": 101
+      }
+    },
+    "Kirton": {
+      "for": 825,
+      "against": 8,
+      "abstain": 0,
+      "absent": 48,
+      "conflict": 6,
+      "votes_cast": 833,
+      "variants": {
+        "Councillor Kirton": 887
+      }
+    },
+    "Loewen": {
+      "for": 806,
+      "against": 8,
+      "abstain": 0,
+      "absent": 33,
+      "conflict": 0,
+      "votes_cast": 814,
+      "variants": {
+        "Councillor Loewen": 847
+      }
+    },
+    "Hill": {
+      "for": 710,
+      "against": 40,
+      "abstain": 0,
+      "absent": 88,
+      "conflict": 13,
+      "votes_cast": 750,
+      "variants": {
+        "Councillor Hill": 851
+      }
+    },
+    "Gersher": {
+      "for": 495,
+      "against": 6,
+      "abstain": 0,
+      "absent": 342,
+      "conflict": 8,
+      "votes_cast": 501,
+      "variants": {
+        "Councillor Gersher": 851
+      }
+    },
+    "Lagimodiere": {
+      "for": 281,
+      "against": 0,
+      "abstain": 0,
+      "absent": 36,
+      "conflict": 0,
+      "votes_cast": 281,
+      "variants": {
+        "Commissioner Lagimodiere": 317
+      }
+    },
+    "Santos Ong": {
+      "for": 260,
+      "against": 0,
+      "abstain": 0,
+      "absent": 35,
+      "conflict": 0,
+      "votes_cast": 260,
+      "variants": {
+        "Commissioner Santos Ong": 295
+      }
+    },
+    "Grier": {
+      "for": 216,
+      "against": 0,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 216,
+      "variants": {
+        "Commissioner Grier": 216
+      }
+    },
+    "Greyeyes": {
+      "for": 204,
+      "against": 0,
+      "abstain": 0,
+      "absent": 67,
+      "conflict": 0,
+      "votes_cast": 204,
+      "variants": {
+        "Commissioner Greyeyes": 271
+      }
+    },
+    "Penner": {
+      "for": 77,
+      "against": 0,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 77,
+      "variants": {
+        "Commissioner Penner": 77
+      }
+    },
+    "Laba": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "S. Laba": 1
+      }
+    },
+    "Kamal": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "M. Kamal": 1
+      }
+    },
+    "Harley": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "K. Harley": 1
+      }
+    },
+    "Anaman": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "K. Anaman": 1
+      }
+    },
+    "Martin": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "R. Martin": 1
+      }
+    },
+    "Qureshi": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "A. Qureshi": 1
+      }
+    },
+    "Delainey": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "J. Delainey": 1
+      }
+    },
+    "Cameron": {
+      "for": 0,
+      "against": 1,
+      "abstain": 0,
+      "absent": 0,
+      "conflict": 0,
+      "votes_cast": 1,
+      "variants": {
+        "D. Cameron": 1
+      }
+    }
+  }
+}

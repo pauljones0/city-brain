@@ -1,0 +1,2599 @@
+{
+  "dataset": "Saskatoon Council Communications and Constituency Relations Allowance (CCRA) expenses",
+  "year": 2025,
+  "currency": "CAD presumed; source prints $ without stating currency",
+  "policy": "C01-027",
+  "source": {
+    "report": "Council Communications and Constituency Relations Allowance - 2025",
+    "submitted_to": "Governance and Priorities Committee",
+    "submitted_date": "2026-02-11",
+    "coverage": "expenses to end of December 2025; Appendix 1 Mayor, Appendix 2 Councillors",
+    "index_page": "https://www.saskatoon.ca/city-hall/mayor-city-councillors/council-member-expenses",
+    "pdf_url": "https://www.saskatoon.ca/sites/default/files/documents/city-clerk/2025%20Communications%20Allowance.pdf",
+    "local_pdf": "corpus/ccra_expenses_2025.pdf",
+    "local_txt": "corpus/ccra_expenses_2025.txt",
+    "pdf_sha256": "8534f4a6b0881a2cb13edc9375ea5020a158cc9946410b5feb47062833cf6af2",
+    "txt_sha256": "166a573b0058c89743b256951e6f2c8c58fa979b796a74e91b7ae6eeb8adc20d",
+    "txt_is_plain_pdftotext_of_pdf": true,
+    "parser": "corpus/parse_expenses.py (pdftotext -layout on the PDF; plain .txt column order loses row alignment)"
+  },
+  "notes": [
+    "by_month uses payment date, not service period; many items post 31-Dec as year-end catch-ups.",
+    "category_derived is a keyword heuristic, not a source field; see parse_expenses.py CATEGORY_RULES.",
+    "vendor is the text before the first colon in the description, else null.",
+    "This is CCRA only; travel/training allowances are separate reports (see expenses-sources.md)."
+  ],
+  "totals": {
+    "mayor_budget": 134000.0,
+    "mayor_total": 88086.21,
+    "councillors_budget": 100000.0,
+    "councillors_total": 55437.14,
+    "councillors_budget_reported_appendix2": 100000.0,
+    "councillors_total_reported_appendix2": 55437.14,
+    "all_members_budget": 234000.0,
+    "all_members_total": 143523.35,
+    "line_item_count": 181
+  },
+  "by_month_all_members": {
+    "2025-01": 11751.77,
+    "2025-02": 8299.94,
+    "2025-03": 8842.51,
+    "2025-04": 9198.03,
+    "2025-05": 10446.24,
+    "2025-06": 14731.65,
+    "2025-07": 17012.79,
+    "2025-08": 1356.38,
+    "2025-09": 2275.43,
+    "2025-10": 13950.11,
+    "2025-11": 5293.98,
+    "2025-12": 40364.52
+  },
+  "by_category_derived_all_members": {
+    "advertising_and_promotion": 11248.34,
+    "events_tickets_and_sponsorships": 4454.9,
+    "gifts_and_community_support": 2135.95,
+    "hospitality_meetings_and_venue": 5042.99,
+    "payroll_and_staff_support": 56912.22,
+    "printing_mailouts_and_delivery": 9296.65,
+    "professional_and_contract_services": 29807.72,
+    "publications": 383.52,
+    "website_software_and_subscriptions": 24241.06
+  },
+  "vendor_totals": [
+    {
+      "vendor": "Board Dynamics",
+      "total": 23900.0,
+      "line_items": 2,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Arcana Creative",
+      "total": 8260.5,
+      "line_items": 7,
+      "members": [
+        "Bev Dubois",
+        "Cynthia Block",
+        "Kathryn MacDonald",
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Creative Outdoor",
+      "total": 7950.84,
+      "line_items": 17,
+      "members": [
+        "Bev Dubois",
+        "Senos Timon",
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Contrast Software Ltd.",
+      "total": 6466.0,
+      "line_items": 1,
+      "members": [
+        "Holly Kelleher"
+      ]
+    },
+    {
+      "vendor": "Globe Printers Ltd.",
+      "total": 5528.64,
+      "line_items": 4,
+      "members": [
+        "Bev Dubois",
+        "Randy Donauer",
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Stooners",
+      "total": 4318.0,
+      "line_items": 3,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Mail Chimp",
+      "total": 3502.05,
+      "line_items": 7,
+      "members": [
+        "Bev Dubois",
+        "Randy Donauer",
+        "Senos Timon",
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "TCU Place",
+      "total": 3462.01,
+      "line_items": 1,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Favourite Things",
+      "total": 2275.0,
+      "line_items": 3,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "Canada Post",
+      "total": 1799.71,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Cosmo Industries Ltd.",
+      "total": 1784.2,
+      "line_items": 2,
+      "members": [
+        "Bev Dubois",
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "Adobe",
+      "total": 1628.04,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Agum Mapiour",
+      "total": 1500.0,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Canva",
+      "total": 890.36,
+      "line_items": 15,
+      "members": [
+        "Cynthia Block",
+        "Scott Ford",
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Greater Saskatoon Catholic Schools",
+      "total": 800.0,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Co-op",
+      "total": 800.0,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "NSBA",
+      "total": 750.0,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "River Heights Community Association",
+      "total": 750.0,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "NationBuilder",
+      "total": 603.83,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Hampton Village Community Association",
+      "total": 600.0,
+      "line_items": 3,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Mount Royal Community Association",
+      "total": 600.0,
+      "line_items": 3,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Station 20 West",
+      "total": 598.75,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Survey Monkey",
+      "total": 572.4,
+      "line_items": 1,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Chamber Event",
+      "total": 507.95,
+      "line_items": 10,
+      "members": [
+        "Holly Kelleher",
+        "Jasmin Parker",
+        "Kathryn MacDonald",
+        "Randy Donauer",
+        "Scott Ford",
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Costco",
+      "total": 475.6,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Gmass",
+      "total": 420.0,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Squarespace",
+      "total": 406.8,
+      "line_items": 2,
+      "members": [
+        "Scott Ford"
+      ]
+    },
+    {
+      "vendor": "Globe & Mail",
+      "total": 383.52,
+      "line_items": 1,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Insight Hosting",
+      "total": 381.6,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "Royal Canadian Legion Saskatoon Branch 63",
+      "total": 360.0,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Salina Muni",
+      "total": 350.0,
+      "line_items": 2,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "SiteGround",
+      "total": 327.7,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Saskatoon & District Labour Council",
+      "total": 320.0,
+      "line_items": 7,
+      "members": [
+        "Holly Kelleher",
+        "Jasmin Parker",
+        "Kathryn MacDonald",
+        "Scott Ford",
+        "Senos Timon",
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "HBPMKW Community Association",
+      "total": 320.0,
+      "line_items": 2,
+      "members": [
+        "Kathryn MacDonald"
+      ]
+    },
+    {
+      "vendor": "YWCA Saskatoon",
+      "total": 311.4,
+      "line_items": 3,
+      "members": [
+        "Holly Kelleher",
+        "Kathryn MacDonald"
+      ]
+    },
+    {
+      "vendor": "RUH Foundation",
+      "total": 300.0,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "CalendarBridge",
+      "total": 280.89,
+      "line_items": 2,
+      "members": [
+        "Holly Kelleher",
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Cyberimpact",
+      "total": 280.48,
+      "line_items": 2,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Red Block Media",
+      "total": 279.2,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Little Shop of Flowers",
+      "total": 277.5,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "Hindu Society of Saskatchewan",
+      "total": 270.3,
+      "line_items": 3,
+      "members": [
+        "Holly Kelleher",
+        "Senos Timon",
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Tommy Douglas Collegiate",
+      "total": 250.0,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Erindale Arbor Creek Community Association",
+      "total": 250.0,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "The People Bridge Advocacy",
+      "total": 235.07,
+      "line_items": 2,
+      "members": [
+        "Scott Ford",
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Saskatoon Public Schools Foundation",
+      "total": 225.0,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Go Daddy",
+      "total": 220.92,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Westview Heights Community Association",
+      "total": 200.0,
+      "line_items": 2,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Dropbox Plus",
+      "total": 165.23,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Saskatoon & Region Home Builders' Association",
+      "total": 157.94,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "NSBA Luncheon",
+      "total": 149.46,
+      "line_items": 3,
+      "members": [
+        "Holly Kelleher",
+        "Jasmin Parker",
+        "Scott Ford"
+      ]
+    },
+    {
+      "vendor": "Freschco",
+      "total": 148.29,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Zoom",
+      "total": 142.16,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Google Workspace",
+      "total": 133.3,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "USask",
+      "total": 126.05,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "Safeway",
+      "total": 110.16,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Sponsorship",
+      "total": 100.0,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Pritesh Lad Photography",
+      "total": 100.0,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "CapCut",
+      "total": 94.93,
+      "line_items": 4,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Nancy Sindani",
+      "total": 75.0,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Saskatchewan Chamber of Commerce",
+      "total": 74.2,
+      "line_items": 1,
+      "members": [
+        "Troy Davies"
+      ]
+    },
+    {
+      "vendor": "Rebel.com",
+      "total": 70.99,
+      "line_items": 1,
+      "members": [
+        "Zach Jeffries"
+      ]
+    },
+    {
+      "vendor": "Holiday Park Community Association",
+      "total": 70.0,
+      "line_items": 2,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Rusty Macdonald Library",
+      "total": 68.94,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "Alice Turner Library",
+      "total": 68.94,
+      "line_items": 1,
+      "members": [
+        "Randy Donauer"
+      ]
+    },
+    {
+      "vendor": "East College Park Community Association",
+      "total": 65.0,
+      "line_items": 1,
+      "members": [
+        "Scott Ford"
+      ]
+    },
+    {
+      "vendor": "Eastview Community Association",
+      "total": 50.0,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Mandarin Restaurant",
+      "total": 50.0,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Tim Hortons",
+      "total": 45.66,
+      "line_items": 2,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Wildwood Community Association",
+      "total": 30.0,
+      "line_items": 2,
+      "members": [
+        "Scott Ford"
+      ]
+    },
+    {
+      "vendor": "King George Community Association",
+      "total": 30.0,
+      "line_items": 1,
+      "members": [
+        "Senos Timon"
+      ]
+    },
+    {
+      "vendor": "Dollarama",
+      "total": 23.85,
+      "line_items": 1,
+      "members": [
+        "Cynthia Block"
+      ]
+    },
+    {
+      "vendor": "Saskatoon Pride",
+      "total": 15.9,
+      "line_items": 1,
+      "members": [
+        "Kathryn MacDonald"
+      ]
+    },
+    {
+      "vendor": "College Park Recreation Association",
+      "total": 15.0,
+      "line_items": 1,
+      "members": [
+        "Scott Ford"
+      ]
+    },
+    {
+      "vendor": "Independent Grocer",
+      "total": 14.84,
+      "line_items": 1,
+      "members": [
+        "Bev Dubois"
+      ]
+    },
+    {
+      "vendor": "Greystone Community Association",
+      "total": 10.0,
+      "line_items": 1,
+      "members": [
+        "Scott Ford"
+      ]
+    },
+    {
+      "vendor": "Meta",
+      "total": 3.0,
+      "line_items": 1,
+      "members": [
+        "Cynthia Block"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "all_member_line_items_sum_to_reported_totals": true,
+    "councillor_totals_sum_to_appendix2_actual": true,
+    "councillor_budgets_sum_to_appendix2_budget": true,
+    "every_description_and_amount_found_in_txt": true,
+    "per_member": [
+      {
+        "member": "Cynthia Block",
+        "line_items": 37,
+        "total_reported": 88086.21,
+        "total_computed": 88086.21,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Troy Davies",
+        "line_items": 28,
+        "total_reported": 8252.65,
+        "total_computed": 8252.65,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Randy Donauer",
+        "line_items": 17,
+        "total_reported": 8783.29,
+        "total_computed": 8783.29,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Bev Dubois",
+        "line_items": 18,
+        "total_reported": 9604.64,
+        "total_computed": 9604.64,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Scott Ford",
+        "line_items": 13,
+        "total_reported": 1048.03,
+        "total_computed": 1048.03,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Zach Jeffries",
+        "line_items": 16,
+        "total_reported": 6653.97,
+        "total_computed": 6653.97,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Holly Kelleher",
+        "line_items": 11,
+        "total_reported": 7278.54,
+        "total_computed": 7278.54,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Kathryn MacDonald",
+        "line_items": 8,
+        "total_reported": 4425.35,
+        "total_computed": 4425.35,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Jasmin Parker",
+        "line_items": 4,
+        "total_reported": 199.02,
+        "total_computed": 199.02,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Robert Pearce",
+        "line_items": 2,
+        "total_reported": 327.94,
+        "total_computed": 327.94,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      },
+      {
+        "member": "Senos Timon",
+        "line_items": 27,
+        "total_reported": 8863.71,
+        "total_computed": 8863.71,
+        "difference": 0.0,
+        "by_month_sums_to_total": true,
+        "by_category_sums_to_total": true
+      }
+    ]
+  },
+  "members": [
+    {
+      "name": "Cynthia Block",
+      "role": "mayor",
+      "budget": 134000.0,
+      "total_reported": 88086.21,
+      "total_computed": 88086.21,
+      "budget_used_pct": 65.74,
+      "line_item_count": 37,
+      "by_month": {
+        "2025-01": 7592.45,
+        "2025-02": 7513.92,
+        "2025-03": 7516.26,
+        "2025-04": 7679.73,
+        "2025-05": 7675.74,
+        "2025-06": 7681.4,
+        "2025-07": 11675.46,
+        "2025-08": 753.98,
+        "2025-09": 187.5,
+        "2025-10": 9680.37,
+        "2025-11": 3851.02,
+        "2025-12": 16278.38
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 3.0,
+        "hospitality_meetings_and_venue": 3485.86,
+        "payroll_and_staff_support": 53062.22,
+        "professional_and_contract_services": 29707.72,
+        "publications": 383.52,
+        "website_software_and_subscriptions": 1443.89
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (January)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7553.45
+        },
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "Canva: Monthly Software Subscription (January)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 39.0
+        },
+        {
+          "payment_date": "2025-02-28",
+          "payment_date_raw": "28-Feb",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (February)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7474.92
+        },
+        {
+          "payment_date": "2025-02-28",
+          "payment_date_raw": "28-Feb",
+          "description": "Canva: Monthly Software Subscription (February)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 39.0
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (March)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7474.92
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "Canva: Monthly Software Subscription (March)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-04-30",
+          "payment_date_raw": "30-Apr",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (April)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7640.73
+        },
+        {
+          "payment_date": "2025-04-30",
+          "payment_date_raw": "30-Apr",
+          "description": "Canva: Monthly Software Subscription (April)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 39.0
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (May)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7634.4
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Canva: Monthly Software Subscription (May)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (June)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7639.4
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Canva: Monthly Software Subscription (June)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 39.0
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Meta: Facebook Advertising Campaign",
+          "vendor": "Meta",
+          "category_derived": "advertising_and_promotion",
+          "amount": 3.0
+        },
+        {
+          "payment_date": "2025-07-02",
+          "payment_date_raw": "2-Jul",
+          "description": "Stooners: State of the City Video Production",
+          "vendor": "Stooners",
+          "category_derived": "professional_and_contract_services",
+          "amount": 2500.0
+        },
+        {
+          "payment_date": "2025-07-02",
+          "payment_date_raw": "2-Jul",
+          "description": "Arcana Creative: Direction and Production of State of the City Video",
+          "vendor": "Arcana Creative",
+          "category_derived": "professional_and_contract_services",
+          "amount": 1489.72
+        },
+        {
+          "payment_date": "2025-07-31",
+          "payment_date_raw": "31-Jul",
+          "description": "Payroll & Payroll Related Expenses for Communications Director (July)",
+          "vendor": null,
+          "category_derived": "payroll_and_staff_support",
+          "amount": 7644.4
+        },
+        {
+          "payment_date": "2025-07-31",
+          "payment_date_raw": "31-Jul",
+          "description": "Canva: Monthly Software Subscription (July)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-08-31",
+          "payment_date_raw": "31-Aug",
+          "description": "Cyberimpact: Monthly Software Subscription (August)",
+          "vendor": "Cyberimpact",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 140.24
+        },
+        {
+          "payment_date": "2025-08-31",
+          "payment_date_raw": "31-Aug",
+          "description": "Survey Monkey: Annual Software Subscription",
+          "vendor": "Survey Monkey",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 572.4
+        },
+        {
+          "payment_date": "2025-08-31",
+          "payment_date_raw": "31-Aug",
+          "description": "Canva: Monthly Software Subscription (August)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "CapCut: Monthly Software Subscription (September)",
+          "vendor": "CapCut",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 5.92
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Canva: Monthly Software Subscription (September)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Cyberimpact: Monthly Software Subscription (September)",
+          "vendor": "Cyberimpact",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 140.24
+        },
+        {
+          "payment_date": "2025-10-08",
+          "payment_date_raw": "8-Oct",
+          "description": "Stooners: Video Production Services",
+          "vendor": "Stooners",
+          "category_derived": "professional_and_contract_services",
+          "amount": 1500.0
+        },
+        {
+          "payment_date": "2025-10-14",
+          "payment_date_raw": "14-Oct",
+          "description": "Board Dynamics: Consulting Services (May to September)",
+          "vendor": "Board Dynamics",
+          "category_derived": "professional_and_contract_services",
+          "amount": 8100.0
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "Canva: Tax Adjustments for January, February, April and June",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 9.36
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "Canva: Monthly Subscription (October)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "CapCut: Monthly Subscription (October)",
+          "vendor": "CapCut",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 29.67
+        },
+        {
+          "payment_date": "2025-11-06",
+          "payment_date_raw": "6-Nov",
+          "description": "Stooners: Video Production Services",
+          "vendor": "Stooners",
+          "category_derived": "professional_and_contract_services",
+          "amount": 318.0
+        },
+        {
+          "payment_date": "2025-11-13",
+          "payment_date_raw": "13-Nov",
+          "description": "TCU Place: Venue Rental and Catering Services for Business Forum (Nov 3)",
+          "vendor": "TCU Place",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 3462.01
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "CapCut: Monthly Subscription (November)",
+          "vendor": "CapCut",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 29.67
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "Canva: Monthly Subscription (November)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        },
+        {
+          "payment_date": "2025-12-16",
+          "payment_date_raw": "16-Dec",
+          "description": "Dollarama: Supplies for Santa Claus Parade (Nov 16)",
+          "vendor": "Dollarama",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 23.85
+        },
+        {
+          "payment_date": "2025-12-16",
+          "payment_date_raw": "16-Dec",
+          "description": "Globe & Mail: Annual Subscription",
+          "vendor": "Globe & Mail",
+          "category_derived": "publications",
+          "amount": 383.52
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Board Dynamics: Consulting Services (September to December)",
+          "vendor": "Board Dynamics",
+          "category_derived": "professional_and_contract_services",
+          "amount": 15800.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "CapCut: Monthly Subscription (December)",
+          "vendor": "CapCut",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 29.67
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Canva: Monthly Subscription (December)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 41.34
+        }
+      ]
+    },
+    {
+      "name": "Troy Davies",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 8252.65,
+      "total_computed": 8252.65,
+      "budget_used_pct": 82.53,
+      "line_item_count": 28,
+      "by_month": {
+        "2025-01": 302.4,
+        "2025-02": 523.32,
+        "2025-03": 602.4,
+        "2025-04": 1502.4,
+        "2025-05": 302.4,
+        "2025-06": 801.6,
+        "2025-07": 302.4,
+        "2025-08": 602.4,
+        "2025-09": 502.4,
+        "2025-10": 302.4,
+        "2025-11": 302.4,
+        "2025-12": 2206.13
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 5028.7,
+        "events_tickets_and_sponsorships": 1599.2,
+        "gifts_and_community_support": 800.0,
+        "website_software_and_subscriptions": 824.75
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "Creative Outdoor: Advertising at two locations (Jan 15-Feb 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-02-07",
+          "payment_date_raw": "7-Feb",
+          "description": "Go Daddy: Domain Name Renewal",
+          "vendor": "Go Daddy",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 220.92
+        },
+        {
+          "payment_date": "2025-02-28",
+          "payment_date_raw": "28-Feb",
+          "description": "Creative Outdoor: Advertising at two locations (Feb 15-Mar 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "RUH Foundation: Greek Gourmet Feast (Mar 19)",
+          "vendor": "RUH Foundation",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 300.0
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "Creative Outdoor: Advertising at two locations (Mar 15-Apr 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-04-08",
+          "payment_date_raw": "8-Apr",
+          "description": "Tommy Douglas Collegiate: 2025 Graduation Sponsorship (June)",
+          "vendor": "Tommy Douglas Collegiate",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 250.0
+        },
+        {
+          "payment_date": "2025-04-22",
+          "payment_date_raw": "22-Apr",
+          "description": "NSBA: 33rd Annual Golf Classic Sponsorship Invoice #71340 (May 28)",
+          "vendor": "NSBA",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 750.0
+        },
+        {
+          "payment_date": "2025-04-23",
+          "payment_date_raw": "23-Apr",
+          "description": "Hampton Village Community Association: Spring Newsletter Advertising",
+          "vendor": "Hampton Village Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-04-30",
+          "payment_date_raw": "30-Apr",
+          "description": "Creative Outdoor: Advertising at two locations (Apr 15-May 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-06-25",
+          "payment_date_raw": "25-Jun",
+          "description": "Mount Royal Community Association: Spring Newsletter Advertising",
+          "vendor": "Mount Royal Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Creative Outdoor: Advertising at two locations (May 15-June 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Saskatoon Public Schools Foundation: Lightly Grilled Event (May 1)",
+          "vendor": "Saskatoon Public Schools Foundation",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 225.0
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Saskatchewan Chamber of Commerce: Deputy Minister Breakfast (June 10)",
+          "vendor": "Saskatchewan Chamber of Commerce",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 74.2
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Creative Outdoor: Advertising at two locations (June 15-July 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-07-31",
+          "payment_date_raw": "31-Jul",
+          "description": "Creative Outdoor: Advertising at two locations (July 15-Aug 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-08-06",
+          "payment_date_raw": "6-Aug",
+          "description": "Westview Heights Community Association: Fall Newsletter Advertising",
+          "vendor": "Westview Heights Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 100.0
+        },
+        {
+          "payment_date": "2025-08-13",
+          "payment_date_raw": "13-Aug",
+          "description": "Hampton Village Community Association: Fall Newsletter Advertising",
+          "vendor": "Hampton Village Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-08-31",
+          "payment_date_raw": "31-Aug",
+          "description": "Creative Outdoor: Advertising at two locations (Aug 15-Sept 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-09-19",
+          "payment_date_raw": "19-Sep",
+          "description": "Mount Royal Community Association: Fall Newsletter Advertising",
+          "vendor": "Mount Royal Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Creative Outdoor: Advertising at two locations (Sept 15-Oct 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "Creative Outdoor: Advertising at two locations (Oct 15-Nov 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "Creative Outdoor: Advertising at two locations (Nov 15-Dec 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.4
+        },
+        {
+          "payment_date": "2025-12-02",
+          "payment_date_raw": "2-Dec",
+          "description": "Greater Saskatoon Catholic Schools: Bishop Klein Community School Christmas Hampers",
+          "vendor": "Greater Saskatoon Catholic Schools",
+          "category_derived": "gifts_and_community_support",
+          "amount": 800.0
+        },
+        {
+          "payment_date": "2025-12-12",
+          "payment_date_raw": "12-Dec",
+          "description": "Hampton Village Community Association: Winter Newsletter Advertising",
+          "vendor": "Hampton Village Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-12-12",
+          "payment_date_raw": "12-Dec",
+          "description": "Mount Royal Community Association: Winter Newsletter Advertising",
+          "vendor": "Mount Royal Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-12-12",
+          "payment_date_raw": "12-Dec",
+          "description": "Westview Heights Community Association: Winter Newsletter Advertising",
+          "vendor": "Westview Heights Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 100.0
+        },
+        {
+          "payment_date": "2025-12-23",
+          "payment_date_raw": "23-Dec",
+          "description": "NationBuilder: Website Hosting (Jan-Dec)",
+          "vendor": "NationBuilder",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 603.83
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Creative Outdoor: Advertising at two locations (Dec 15, 2025-Jan 14, 2026)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 302.3
+        }
+      ]
+    },
+    {
+      "name": "Randy Donauer",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 8783.29,
+      "total_computed": 8783.29,
+      "budget_used_pct": 87.83,
+      "line_item_count": 17,
+      "by_month": {
+        "2025-01": 0.0,
+        "2025-02": 0.0,
+        "2025-03": 0.0,
+        "2025-04": 0.0,
+        "2025-05": 53.0,
+        "2025-06": 0.0,
+        "2025-07": 1194.46,
+        "2025-08": 0.0,
+        "2025-09": 295.82,
+        "2025-10": 3458.67,
+        "2025-11": 381.6,
+        "2025-12": 3399.74
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 750.0,
+        "events_tickets_and_sponsorships": 539.42,
+        "gifts_and_community_support": 277.5,
+        "hospitality_meetings_and_venue": 137.88,
+        "payroll_and_staff_support": 2275.0,
+        "printing_mailouts_and_delivery": 3346.17,
+        "website_software_and_subscriptions": 1457.32
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Chamber Event: State of the City with Mayor Block (May 14)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 53.0
+        },
+        {
+          "payment_date": "2025-07-02",
+          "payment_date_raw": "2-Jul",
+          "description": "Favourite Things: Administrative Support (Jan-Mar)",
+          "vendor": "Favourite Things",
+          "category_derived": "payroll_and_staff_support",
+          "amount": 525.0
+        },
+        {
+          "payment_date": "2025-07-02",
+          "payment_date_raw": "2-Jul",
+          "description": "Mail Chimp: Email Marketing (Jan-June)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 543.41
+        },
+        {
+          "payment_date": "2025-07-02",
+          "payment_date_raw": "2-Jul",
+          "description": "USask: City Council Night: Huskie hockey jersey & ticket for Huskie hockey game (Jan 17)",
+          "vendor": "USask",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 126.05
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Saskatoon & Region Home Builders' Association: Growth & Development Forum (Sept 23)",
+          "vendor": "Saskatoon & Region Home Builders' Association",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 157.94
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Rusty Macdonald Library: Venue Rental for Coffee With Your Councillor (Oct 16)",
+          "vendor": "Rusty Macdonald Library",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 68.94
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Alice Turner Library: Venue Rental for Coffee With Your Councillor (Oct 23)",
+          "vendor": "Alice Turner Library",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 68.94
+        },
+        {
+          "payment_date": "2025-10-07",
+          "payment_date_raw": "7-Oct",
+          "description": "Mail Chimp: Email Marketing (Jul-Sept)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 264.07
+        },
+        {
+          "payment_date": "2025-10-07",
+          "payment_date_raw": "7-Oct",
+          "description": "Favourite Things: Administrative Support (Apr-Sept) & Newsletter",
+          "vendor": "Favourite Things",
+          "category_derived": "payroll_and_staff_support",
+          "amount": 1225.0
+        },
+        {
+          "payment_date": "2025-10-07",
+          "payment_date_raw": "7-Oct",
+          "description": "Elmwood Fall Feast (Oct 28)",
+          "vendor": null,
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 202.43
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "Globe Printers Ltd.: Ward 5 Newsletters",
+          "vendor": "Globe Printers Ltd.",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 1767.17
+        },
+        {
+          "payment_date": "2025-11-18",
+          "payment_date_raw": "18-Nov",
+          "description": "Insight Hosting: Website Hosting (Nov 1/25-Oct 31/26) & Domain Registration (Sept 6/25-Sept 6/26)",
+          "vendor": "Insight Hosting",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 381.6
+        },
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "Mail Chimp: Email Marketing (Oct-Dec)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 268.24
+        },
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "Favourite Things: Administrative Support (Oct-Dec)",
+          "vendor": "Favourite Things",
+          "category_derived": "payroll_and_staff_support",
+          "amount": 525.0
+        },
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "Little Shop of Flowers: Christmas Flower Arrangements",
+          "vendor": "Little Shop of Flowers",
+          "category_derived": "gifts_and_community_support",
+          "amount": 277.5
+        },
+        {
+          "payment_date": "2025-12-30",
+          "payment_date_raw": "30-Dec",
+          "description": "River Heights Community Association: Rink Board Advertisement",
+          "vendor": "River Heights Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 750.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Cosmo Industries Ltd.: Delivery of Ward 5 Newsletter",
+          "vendor": "Cosmo Industries Ltd.",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 1579.0
+        }
+      ]
+    },
+    {
+      "name": "Bev Dubois",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 9604.64,
+      "total_computed": 9604.64,
+      "budget_used_pct": 96.05,
+      "line_item_count": 18,
+      "by_month": {
+        "2025-01": 1799.71,
+        "2025-02": 0.0,
+        "2025-03": 277.84,
+        "2025-04": 0.0,
+        "2025-05": 1234.9,
+        "2025-06": 907.2,
+        "2025-07": 0.0,
+        "2025-08": 0.0,
+        "2025-09": 907.21,
+        "2025-10": 0.0,
+        "2025-11": 0.0,
+        "2025-12": 4477.78
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 3678.79,
+        "events_tickets_and_sponsorships": 100.0,
+        "gifts_and_community_support": 1058.45,
+        "hospitality_meetings_and_venue": 14.84,
+        "printing_mailouts_and_delivery": 4048.93,
+        "website_software_and_subscriptions": 703.63
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "Canada Post: Ward 9 Calendar Card Mail Out",
+          "vendor": "Canada Post",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 1799.71
+        },
+        {
+          "payment_date": "2025-03-10",
+          "payment_date_raw": "10-Mar",
+          "description": "Arcana Creative: Mailchimp reimbursement Invoice #1888",
+          "vendor": "Arcana Creative",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 72.64
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "Cosmo Industries Ltd.: Delivery of Ward 9 Calendar Card Mail Out",
+          "vendor": "Cosmo Industries Ltd.",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 205.2
+        },
+        {
+          "payment_date": "2025-05-12",
+          "payment_date_raw": "12-May",
+          "description": "Creative Outdoor: Advertising at two locations (Jan 15-Apr 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 907.2
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "SiteGround: Website Hosting (June 5, 2025 to June 4, 2026)",
+          "vendor": "SiteGround",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 327.7
+        },
+        {
+          "payment_date": "2025-06-23",
+          "payment_date_raw": "23-Jun",
+          "description": "Creative Outdoor: Advertising at two locations (Apr 15-July 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 907.2
+        },
+        {
+          "payment_date": "2025-09-24",
+          "payment_date_raw": "24-Sep",
+          "description": "Creative Outdoor: Advertising at two locations (July 15-Oct 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 907.21
+        },
+        {
+          "payment_date": "2025-12-19",
+          "payment_date_raw": "19-Dec",
+          "description": "Eastview Community Association: Newsletter Advertising Invoice #114",
+          "vendor": "Eastview Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Globe Printers Ltd.: Ward 9 Calendar Cards",
+          "vendor": "Globe Printers Ltd.",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 2044.02
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "S & E Trusted Online Directories Inc. Social Media Management Invoice 15041",
+          "vendor": null,
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 106.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Creative Outdoor: Advertising at two locations (Oct 15-Jan 14)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 907.18
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Google Workspace: Gsuite for Website (Jan-Dec)",
+          "vendor": "Google Workspace",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 133.3
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Sponsorship: Royal Canadian Legion Nutana October activities",
+          "vendor": "Sponsorship",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 100.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Independent Grocer: Refreshments for Eastview Community Association Meeting (Oct 20)",
+          "vendor": "Independent Grocer",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 14.84
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Mail Chimp: Email Marketing (Dec)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 63.99
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Co-op: Gift cards for volunteers",
+          "vendor": "Co-op",
+          "category_derived": "gifts_and_community_support",
+          "amount": 800.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Freschco: Christmas chocolates for Ward 9 residents",
+          "vendor": "Freschco",
+          "category_derived": "gifts_and_community_support",
+          "amount": 148.29
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Safeway: Christmas chocolates for Ward 9 residents",
+          "vendor": "Safeway",
+          "category_derived": "gifts_and_community_support",
+          "amount": 110.16
+        }
+      ]
+    },
+    {
+      "name": "Scott Ford",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 1048.03,
+      "total_computed": 1048.03,
+      "budget_used_pct": 10.48,
+      "line_item_count": 13,
+      "by_month": {
+        "2025-01": 120.77,
+        "2025-02": 50.0,
+        "2025-03": 0.0,
+        "2025-04": 0.0,
+        "2025-05": 53.0,
+        "2025-06": 0.0,
+        "2025-07": 0.0,
+        "2025-08": 0.0,
+        "2025-09": 53.0,
+        "2025-10": 0.0,
+        "2025-11": 49.82,
+        "2025-12": 721.44
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 65.0,
+        "events_tickets_and_sponsorships": 381.59,
+        "website_software_and_subscriptions": 601.44
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "The People Bridge Advocacy: Champions for Change Gala (Jan 18)",
+          "vendor": "The People Bridge Advocacy",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 120.77
+        },
+        {
+          "payment_date": "2025-02-07",
+          "payment_date_raw": "7-Feb",
+          "description": "Saskatoon & District Labour Council: Community Service Award Dinner (Feb 7)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Chamber Event: State of the City with Mayor Block (May 14)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 53.0
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Chamber Event: Bank of Canada Luncheon with Tiff Macklem (Sept 23)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 53.0
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "NSBA Luncheon: Fireside Chat with Mayor Block (Nov 18)",
+          "vendor": "NSBA Luncheon",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 49.82
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Squarespace: Domain Name Renewal (Jan 17, 2025 to Jan 17, 2026)",
+          "vendor": "Squarespace",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 25.2
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Squarespace: Website Hosting (Jan-Dec)",
+          "vendor": "Squarespace",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 381.6
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Canva: Pro Graphics (Jan-Dec)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 194.64
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "East College Park Community Association: Fall Newsletter Advertising & Annual Membership Fee",
+          "vendor": "East College Park Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 65.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "College Park Recreation Association: Annual Membership Fee",
+          "vendor": "College Park Recreation Association",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 15.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Wildwood Community Association: 2024/2025 Membership Fee paid Mar 25, 2025",
+          "vendor": "Wildwood Community Association",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 15.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Wildwood Community Association: 2025/2026 Membership Fee paid Oct 7, 2025",
+          "vendor": "Wildwood Community Association",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 15.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Greystone Community Association: Annual Membership Fee",
+          "vendor": "Greystone Community Association",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 10.0
+        }
+      ]
+    },
+    {
+      "name": "Zach Jeffries",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 6653.97,
+      "total_computed": 6653.97,
+      "budget_used_pct": 66.54,
+      "line_item_count": 16,
+      "by_month": {
+        "2025-01": 114.3,
+        "2025-02": 50.0,
+        "2025-03": 0.0,
+        "2025-04": 0.0,
+        "2025-05": 0.0,
+        "2025-06": 90.1,
+        "2025-07": 1441.72,
+        "2025-08": 0.0,
+        "2025-09": 0.0,
+        "2025-10": 250.0,
+        "2025-11": 0.0,
+        "2025-12": 4707.85
+      },
+      "by_category_derived": {
+        "events_tickets_and_sponsorships": 504.4,
+        "printing_mailouts_and_delivery": 475.6,
+        "website_software_and_subscriptions": 5673.97
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "The People Bridge Advocacy: Champions for Change Gala (Jan 18)",
+          "vendor": "The People Bridge Advocacy",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 114.3
+        },
+        {
+          "payment_date": "2025-02-07",
+          "payment_date_raw": "7-Feb",
+          "description": "Saskatoon & District Labour Council: Community Service Award Dinner (Feb 7)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Hindu Society of Saskatchewan: Annual Vegetarian Banquet (June 7)",
+          "vendor": "Hindu Society of Saskatchewan",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 90.1
+        },
+        {
+          "payment_date": "2025-07-24",
+          "payment_date_raw": "24-Jul",
+          "description": "Mail Chimp: Email Marketing (Jan-June)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 1162.52
+        },
+        {
+          "payment_date": "2025-07-24",
+          "payment_date_raw": "24-Jul",
+          "description": "Red Block Media: Website Hosting Services (Jan 1-Dec 31) & Web Development Invoice #597",
+          "vendor": "Red Block Media",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 279.2
+        },
+        {
+          "payment_date": "2025-10-10",
+          "payment_date_raw": "10-Oct",
+          "description": "Erindale Arbor Creek Community Association: Annual Sponsorship (August 2025-July 2026)",
+          "vendor": "Erindale Arbor Creek Community Association",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 250.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Mail Chimp: Email Marketing (Aug-Dec)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 976.51
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Dropbox Plus: Subscription (Jan 26, 2025 to Jan 26, 2026)",
+          "vendor": "Dropbox Plus",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 165.23
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "CalendarBridge: Annual Software Subscription (Mar 3, 2025 to Mar 3, 2026)",
+          "vendor": "CalendarBridge",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 142.22
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Canva: Pro Graphics (Jan-Dec)",
+          "vendor": "Canva",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 199.64
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Costco: Stamps",
+          "vendor": "Costco",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 475.6
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Gmass: Standard Subscription (Jan-Dec)",
+          "vendor": "Gmass",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 420.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Rebel.com: Domain Name Renewal (Nov 18, 2025 to Nov 17, 2026)",
+          "vendor": "Rebel.com",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 70.99
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Zoom: Workplace Pro Subscription (Jan-Dec)",
+          "vendor": "Zoom",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 142.16
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Adobe: Creative Cloud Pro Subscription (Jan-Dec)",
+          "vendor": "Adobe",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 1628.04
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "EZ Texting (June-Dec)",
+          "vendor": null,
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 487.46
+        }
+      ]
+    },
+    {
+      "name": "Holly Kelleher",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 7278.54,
+      "total_computed": 7278.54,
+      "budget_used_pct": 72.79,
+      "line_item_count": 11,
+      "by_month": {
+        "2025-01": 0.0,
+        "2025-02": 50.0,
+        "2025-03": 94.95,
+        "2025-04": 0.0,
+        "2025-05": 359.1,
+        "2025-06": 0.0,
+        "2025-07": 0.0,
+        "2025-08": 0.0,
+        "2025-09": 0.0,
+        "2025-10": 258.67,
+        "2025-11": 49.82,
+        "2025-12": 6466.0
+      },
+      "by_category_derived": {
+        "events_tickets_and_sponsorships": 673.87,
+        "website_software_and_subscriptions": 6604.67
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-02-07",
+          "payment_date_raw": "7-Feb",
+          "description": "Saskatoon & District Labour Council: Community Service Award Dinner (Feb 7)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "YWCA Saskatoon: International Women's Day EmpowHER Luncheon (Mar 5)",
+          "vendor": "YWCA Saskatoon",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 47.7
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "Chamber Event: Provincial Budget Debrief (Mar 21)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 47.25
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "YWCA Saskatoon: Women of Distinction Awards (May 22)",
+          "vendor": "YWCA Saskatoon",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 216.0
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Hindu Society of Saskatchewan: Annual Vegetarian Banquet (June 7)",
+          "vendor": "Hindu Society of Saskatchewan",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 90.1
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Chamber Event: State of the City with Mayor Block (May 14)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 53.0
+        },
+        {
+          "payment_date": "2025-10-20",
+          "payment_date_raw": "20-Oct",
+          "description": "CalendarBridge: Annual Software Subscription (Jan 27, 2025 to Jan 27, 2026)",
+          "vendor": "CalendarBridge",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 138.67
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "Jubilee Residences Foundation Harvest Fest (Oct 24)",
+          "vendor": null,
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 75.0
+        },
+        {
+          "payment_date": "2025-10-31",
+          "payment_date_raw": "31-Oct",
+          "description": "Chamber Event: Communities That Thrive: YMCA's Vision for a Stronger Tomorrow (Nov 18)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 45.0
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "NSBA Luncheon: Fireside Chat with Mayor Block (Nov 18)",
+          "vendor": "NSBA Luncheon",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 49.82
+        },
+        {
+          "payment_date": "2025-12-30",
+          "payment_date_raw": "30-Dec",
+          "description": "Contrast Software Ltd.: Website Creation and Hosting",
+          "vendor": "Contrast Software Ltd.",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 6466.0
+        }
+      ]
+    },
+    {
+      "name": "Kathryn MacDonald",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 4425.35,
+      "total_computed": 4425.35,
+      "budget_used_pct": 44.25,
+      "line_item_count": 8,
+      "by_month": {
+        "2025-01": 0.0,
+        "2025-02": 0.0,
+        "2025-03": 47.7,
+        "2025-04": 15.9,
+        "2025-05": 195.0,
+        "2025-06": 3922.0,
+        "2025-07": 0.0,
+        "2025-08": 0.0,
+        "2025-09": 244.75,
+        "2025-10": 0.0,
+        "2025-11": 0.0,
+        "2025-12": 0.0
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 320.0,
+        "events_tickets_and_sponsorships": 183.35,
+        "website_software_and_subscriptions": 3922.0
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "YWCA Saskatoon: International Women's Day EmpowHER Luncheon (Mar 5)",
+          "vendor": "YWCA Saskatoon",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 47.7
+        },
+        {
+          "payment_date": "2025-04-30",
+          "payment_date_raw": "30-Apr",
+          "description": "Saskatoon Pride: Trans Day of Visibility All Ages Cabaret (Mar 30)",
+          "vendor": "Saskatoon Pride",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 15.9
+        },
+        {
+          "payment_date": "2025-05-03",
+          "payment_date_raw": "3-May",
+          "description": "Saskatoon & District Labour Council: May Day Show 2025 (May 3)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 35.0
+        },
+        {
+          "payment_date": "2025-05-27",
+          "payment_date_raw": "27-May",
+          "description": "HBPMKW Community Association: Spring Newsletter Advertising",
+          "vendor": "HBPMKW Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 160.0
+        },
+        {
+          "payment_date": "2025-06-24",
+          "payment_date_raw": "24-Jun",
+          "description": "Arcana Creative: Web Design, Development & Hosting Invoice #1993",
+          "vendor": "Arcana Creative",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 3922.0
+        },
+        {
+          "payment_date": "2025-09-03",
+          "payment_date_raw": "3-Sep",
+          "description": "HBPMKW Community Association: Fall Newsletter Advertising",
+          "vendor": "HBPMKW Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 160.0
+        },
+        {
+          "payment_date": "2025-09-19",
+          "payment_date_raw": "19-Sep",
+          "description": "33rd Street Fair Vendor Registration (Sept 13)",
+          "vendor": null,
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 33.25
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Chamber Event: Bank of Canada Luncheon with Tiff Macklem (Sept 23)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 51.5
+        }
+      ]
+    },
+    {
+      "name": "Jasmin Parker",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 199.02,
+      "total_computed": 199.02,
+      "budget_used_pct": 1.99,
+      "line_item_count": 4,
+      "by_month": {
+        "2025-01": 0.0,
+        "2025-02": 50.0,
+        "2025-03": 47.7,
+        "2025-04": 0.0,
+        "2025-05": 0.0,
+        "2025-06": 0.0,
+        "2025-07": 0.0,
+        "2025-08": 0.0,
+        "2025-09": 51.5,
+        "2025-10": 0.0,
+        "2025-11": 49.82,
+        "2025-12": 0.0
+      },
+      "by_category_derived": {
+        "events_tickets_and_sponsorships": 199.02
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-02-07",
+          "payment_date_raw": "7-Feb",
+          "description": "Saskatoon & District Labour Council: Community Service Award Dinner (Feb 7)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-03-31",
+          "payment_date_raw": "31-Mar",
+          "description": "Chamber Event: Provincial Budget Debrief (Mar 21)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 47.7
+        },
+        {
+          "payment_date": "2025-09-30",
+          "payment_date_raw": "30-Sep",
+          "description": "Chamber Event: Bank of Canada Luncheon with Tiff Macklem (Sept 23)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 51.5
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "NSBA Luncheon: Fireside Chat with Mayor Block (Nov 18)",
+          "vendor": "NSBA Luncheon",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 49.82
+        }
+      ]
+    },
+    {
+      "name": "Robert Pearce",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 327.94,
+      "total_computed": 327.94,
+      "budget_used_pct": 3.28,
+      "line_item_count": 2,
+      "by_month": {
+        "2025-01": 0.0,
+        "2025-02": 0.0,
+        "2025-03": 0.0,
+        "2025-04": 0.0,
+        "2025-05": 0.0,
+        "2025-06": 0.0,
+        "2025-07": 0.0,
+        "2025-08": 0.0,
+        "2025-09": 0.0,
+        "2025-10": 0.0,
+        "2025-11": 0.0,
+        "2025-12": 327.94
+      },
+      "by_category_derived": {
+        "website_software_and_subscriptions": 327.94
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "Content360 - Lifetime Access License",
+          "vendor": null,
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 96.33
+        },
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "VideoExpress All Access Plan",
+          "vendor": null,
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 231.61
+        }
+      ]
+    },
+    {
+      "name": "Senos Timon",
+      "role": "councillor",
+      "budget": 10000.0,
+      "total_reported": 8863.71,
+      "total_computed": 8863.71,
+      "budget_used_pct": 88.64,
+      "line_item_count": 27,
+      "by_month": {
+        "2025-01": 1822.14,
+        "2025-02": 62.7,
+        "2025-03": 255.66,
+        "2025-04": 0.0,
+        "2025-05": 573.1,
+        "2025-06": 1329.35,
+        "2025-07": 2398.75,
+        "2025-08": 0.0,
+        "2025-09": 33.25,
+        "2025-10": 0.0,
+        "2025-11": 609.5,
+        "2025-12": 1779.26
+      },
+      "by_category_derived": {
+        "advertising_and_promotion": 1402.85,
+        "events_tickets_and_sponsorships": 274.05,
+        "hospitality_meetings_and_venue": 1404.41,
+        "payroll_and_staff_support": 1575.0,
+        "printing_mailouts_and_delivery": 1425.95,
+        "professional_and_contract_services": 100.0,
+        "website_software_and_subscriptions": 2681.45
+      },
+      "line_items": [
+        {
+          "payment_date": "2025-01-31",
+          "payment_date_raw": "31-Jan",
+          "description": "Arcana Creative: Web Design & Development and Communications Inv. 1889",
+          "vendor": "Arcana Creative",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 1822.14
+        },
+        {
+          "payment_date": "2025-02-07",
+          "payment_date_raw": "7-Feb",
+          "description": "Saskatoon & District Labour Council: Community Service Award Dinner (Feb 7)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-02-28",
+          "payment_date_raw": "28-Feb",
+          "description": "BPES Music Show Black History Month (Feb 15)",
+          "vendor": null,
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 12.7
+        },
+        {
+          "payment_date": "2025-03-10",
+          "payment_date_raw": "10-Mar",
+          "description": "Tim Hortons: refreshments for Meet Your Councillor Event (Jan 31)",
+          "vendor": "Tim Hortons",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 20.66
+        },
+        {
+          "payment_date": "2025-03-18",
+          "payment_date_raw": "18-Mar",
+          "description": "Salina Muni: catering for Meet Your Councillor Event (Jan 31)",
+          "vendor": "Salina Muni",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 200.0
+        },
+        {
+          "payment_date": "2025-03-25",
+          "payment_date_raw": "25-Mar",
+          "description": "Holiday Park Community Association: Winter Newsletter Advertising",
+          "vendor": "Holiday Park Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 35.0
+        },
+        {
+          "payment_date": "2025-05-01",
+          "payment_date_raw": "1-May",
+          "description": "Royal Canadian Legion Saskatoon Branch 63: hall rental for Meet Your Councillor Event (Jan 31)",
+          "vendor": "Royal Canadian Legion Saskatoon Branch 63",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 360.0
+        },
+        {
+          "payment_date": "2025-05-03",
+          "payment_date_raw": "3-May",
+          "description": "Saskatoon & District Labour Council: May Day Show 2025 (May 3)",
+          "vendor": "Saskatoon & District Labour Council",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 35.0
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Hindu Society of Saskatchewan: Annual Vegetarian Banquet (June 7)",
+          "vendor": "Hindu Society of Saskatchewan",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 90.1
+        },
+        {
+          "payment_date": "2025-05-27",
+          "payment_date_raw": "27-May",
+          "description": "Holiday Park Community Association: Spring Newsletter Advertising",
+          "vendor": "Holiday Park Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 35.0
+        },
+        {
+          "payment_date": "2025-05-31",
+          "payment_date_raw": "31-May",
+          "description": "Chamber Event: State of the City with Mayor Block (May 14)",
+          "vendor": "Chamber Event",
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 53.0
+        },
+        {
+          "payment_date": "2025-06-24",
+          "payment_date_raw": "24-Jun",
+          "description": "Arcana Creative: Blog addition Invoice #1911",
+          "vendor": "Arcana Creative",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 106.0
+        },
+        {
+          "payment_date": "2025-06-24",
+          "payment_date_raw": "24-Jun",
+          "description": "Arcana Creative: Blog additions, Social Media Templates & Newsletter Update Invoice #1992",
+          "vendor": "Arcana Creative",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 530.0
+        },
+        {
+          "payment_date": "2025-06-30",
+          "payment_date_raw": "30-Jun",
+          "description": "Creative Outdoor: Advertising (Aug 15-Dec 31)",
+          "vendor": "Creative Outdoor",
+          "category_derived": "advertising_and_promotion",
+          "amount": 693.35
+        },
+        {
+          "payment_date": "2025-07-11",
+          "payment_date_raw": "11-Jul",
+          "description": "Agum Mapiour: Social Media & Communication Management (Jan-Dec)",
+          "vendor": "Agum Mapiour",
+          "category_derived": "payroll_and_staff_support",
+          "amount": 1500.0
+        },
+        {
+          "payment_date": "2025-07-24",
+          "payment_date_raw": "24-Jul",
+          "description": "Salina Muni: catering for Town Hall Meeting (June 20)",
+          "vendor": "Salina Muni",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 150.0
+        },
+        {
+          "payment_date": "2025-07-24",
+          "payment_date_raw": "24-Jul",
+          "description": "Nancy Sindani: Administrative Support for Town Hall Meeting (June 20)",
+          "vendor": "Nancy Sindani",
+          "category_derived": "payroll_and_staff_support",
+          "amount": 75.0
+        },
+        {
+          "payment_date": "2025-07-24",
+          "payment_date_raw": "24-Jul",
+          "description": "Tim Hortons: Ward 2 Town Hall Expense (June 20)",
+          "vendor": "Tim Hortons",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 25.0
+        },
+        {
+          "payment_date": "2025-07-24",
+          "payment_date_raw": "24-Jul",
+          "description": "Mandarin Restaurant: Ward 2 Town Hall Expense (June 20)",
+          "vendor": "Mandarin Restaurant",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 50.0
+        },
+        {
+          "payment_date": "2025-07-31",
+          "payment_date_raw": "31-Jul",
+          "description": "Station 20 West: room rental & catering for Town Hall Meeting (June 20)",
+          "vendor": "Station 20 West",
+          "category_derived": "hospitality_meetings_and_venue",
+          "amount": 598.75
+        },
+        {
+          "payment_date": "2025-09-19",
+          "payment_date_raw": "19-Sep",
+          "description": "33rd Street Fair Vendor Registration (Sept 13)",
+          "vendor": null,
+          "category_derived": "events_tickets_and_sponsorships",
+          "amount": 33.25
+        },
+        {
+          "payment_date": "2025-11-17",
+          "payment_date_raw": "17-Nov",
+          "description": "Arcana Creative: Pull up Banner Design Invoice #1059",
+          "vendor": "Arcana Creative",
+          "category_derived": "advertising_and_promotion",
+          "amount": 318.0
+        },
+        {
+          "payment_date": "2025-11-30",
+          "payment_date_raw": "30-Nov",
+          "description": "Globe Printers Ltd.: Banner Stand",
+          "vendor": "Globe Printers Ltd.",
+          "category_derived": "advertising_and_promotion",
+          "amount": 291.5
+        },
+        {
+          "payment_date": "2025-12-12",
+          "payment_date_raw": "12-Dec",
+          "description": "King George Community Association: Fall & Winter Newsletter Advertising",
+          "vendor": "King George Community Association",
+          "category_derived": "advertising_and_promotion",
+          "amount": 30.0
+        },
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "Mail Chimp: Email Marketing (Jan-Nov)",
+          "vendor": "Mail Chimp",
+          "category_derived": "website_software_and_subscriptions",
+          "amount": 223.31
+        },
+        {
+          "payment_date": "2025-12-22",
+          "payment_date_raw": "22-Dec",
+          "description": "Pritesh Lad Photography: Ward 2 Photos",
+          "vendor": "Pritesh Lad Photography",
+          "category_derived": "professional_and_contract_services",
+          "amount": 100.0
+        },
+        {
+          "payment_date": "2025-12-31",
+          "payment_date_raw": "31-Dec",
+          "description": "Globe Printers Ltd.: Ward 2 Post Cards",
+          "vendor": "Globe Printers Ltd.",
+          "category_derived": "printing_mailouts_and_delivery",
+          "amount": 1425.95
+        }
+      ]
+    }
+  ]
+}
