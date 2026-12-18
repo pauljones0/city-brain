@@ -404,3 +404,40 @@
   Saskatoon Market Corner ($1K), and others
 
 ---
+
+## Donor-Vendor Overlaps: Multi-Candidate Donations (Ward 5 - Donauer)
+
+*Source: Direct reading of Ward 5 campaign filing images*
+
+### Suer & Pollon Mechanical — donated to MULTIPLE candidates
+
+- [HIGH] **Suer & Pollon donated $2,000 total across 2 candidates → $5.29M in contracts**
+  - Cynthia Block (mayor): $1,000
+  - Randy Donauer (Ward 5): $1,000
+  - **Total contracts: $5,294,890** (5,295x on Block donation alone, 2,647x combined)
+  - Donating to multiple candidates simultaneously is a hedging strategy
+
+### ICR entities — donated to MULTIPLE candidates
+
+- [HIGH] **ICR donated to at least 2 candidates → ~$583K in sole-source contracts**
+  - Don Atchison (mayor): ICR Property Management $1,000
+  - Randy Donauer (Ward 5): ICR Brokerage $500
+  - **Total ICR contracts: ~$583K (all Non-Standard/sole-source)**
+
+### Other Donauer donors with potential vendor links
+
+- Emmeline Management Ltd: $250 to Donauer + $1,000 to Atchison (multi-candidate)
+- North Prairie Developments: $300 to Donauer + $2,000 to Block (multi-candidate)
+- Saskatoon Market Corner LTD: $250 to Donauer + $1,000 to Block (multi-candidate)
+- Waste Connections of Canada: $1,000 to Donauer (check vs. Loraas Disposal)
+- BriteBox Storage: $1,400 to Donauer
+- Astro Toning: $500 to Donauer
+- Clark's Trenching: $500 to Donauer
+
+### Caveat
+
+- "102151387 Saskatchewan Ltd" matched to multiple numbered companies — these are
+  FALSE POSITIVES from number-stripping normalization. Different numbered companies
+  are different legal entities.
+
+---
