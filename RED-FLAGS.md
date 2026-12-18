@@ -691,3 +691,50 @@
 | Arbutus | Wyant, Hill | $15,000 | None found |
 
 ---
+
+## FINAL COMPREHENSIVE DONOR-VENDOR CROSS-REFERENCE
+
+*Compiled from direct reading of all mayor + ward campaign filing images*
+
+### Confirmed Vendor-Donor Matches (5)
+
+| Vendor | Donated | To | Contracts | Ratio |
+|---|---|---|---|---|
+| Suer & Pollon Mechanical | $2,000 | Block, Donauer | $5,294,890 | 2,647x |
+| ICR entities | $2,000 | Atchison, Donauer, Kobussen | ~$583,000 | 292x |
+| Brunner's Construction | $10,000 | Wyant, Atchison | $1,239,600 | 124x |
+| Loraas family | $8,000 | Wyant | $8,538,680 | 1,067x |
+| Jubilee Ford | $25,000 | Wyant | $2,126,484 | 85x |
+| **TOTAL** | **$47,000** | | **$17,782,654** | **378x** |
+
+### Multi-Candidate Donor Network (21 donors)
+
+Donors giving to 2+ candidates simultaneously (hedging strategy):
+
+- **Saskatoon Market Corner**: $3,000 across 5 candidates (Block, Wyant, Donauer, Hill, Ward 3)
+- **North Prairie Developments**: $4,600 across 4 candidates
+- **Emmeline Management**: $2,250 across 3 candidates
+- **Saskatoon Fire Local 80**: $2,250 across 3 candidates
+- **ATU Local 615**: $1,500 across 3 candidates
+- **Waste Connections**: $11,000 across 2 candidates
+- **Arbutus**: $15,000 across 2 candidates
+- **Enviroway Detergent**: $6,000 across 2 candidates
+- **Schuler Holdings**: $6,000 across 2 candidates
+- Plus 12 more multi-candidate donors
+
+### Summary
+
+- **61 unique company/organization donors** identified across all filings
+- **5 confirmed vendor matches**: $47K donated → $17.78M in contracts
+- **21 multi-candidate donors** (hedging across 2-5 candidates each)
+- **38 single-candidate company donors**: $97,880 total
+- **Mayor's filing**: 33/33 pages read
+- **Ward filings**: Donor lists read for Wards 1, 2, 3, 4, 5, 6, 7, 8, 10
+
+### Vote-Contract Cross-Reference
+
+- **Zero council votes** mention any donor-vendor or their contract numbers
+- Contracts awarded **administratively**, below council approval threshold
+- Donor recipients never publicly voted on donor contracts
+
+---
