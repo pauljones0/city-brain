@@ -1,0 +1,80 @@
+{
+  "financial_review_audit_ey_2025": {
+    "title": "Financial Review Audit - Final Report",
+    "firm": "Ernst & Young LLP",
+    "date": "2025-01-15",
+    "key_findings": [
+      {
+        "finding": "Operating deficits 2020-2023 required drawing from reserves",
+        "details": "2020: -$4.15M, 2021: -$6.54M, 2022: -$10.99M deficit. 2023 showed $9.9M surplus ONLY because of borrowing to fund snow removal. Without borrowing, 2023 would have been -$6.09M deficit.",
+        "severity": "critical"
+      },
+      {
+        "finding": "Fiscal Stabilization Reserve at nil in 2022",
+        "details": "Reserve balance was $0 (0.0% of operating budget) in 2022. Policy minimum is 5% of tax-supported operating expenses.",
+        "severity": "high"
+      },
+      {
+        "finding": "Borrowing used to mask operating deficits",
+        "details": "$16M internal debt raised for 2022 Snow Emergency. Council agreed to fund through borrowing because no funds were available in reserves.",
+        "severity": "critical"
+      },
+      {
+        "finding": "Operating budget per capita declining",
+        "details": "$1,908 (2021) -> $1,816 (2022) -> $1,749 (2023) in 2019 terms.",
+        "severity": "medium"
+      }
+    ],
+    "recommendations_count": 6
+  },
+  "roads_maintenance_pwc_2016": {
+    "title": "Roads Maintenance Program Value for Money Report",
+    "firm": "PricewaterhouseCoopers",
+    "date": "2016-03-29",
+    "key_findings": [
+      {
+        "finding": "Insufficient activity-based costing in budgeting",
+        "severity": "medium"
+      },
+      {
+        "finding": "Poor internal processes and policies documentation",
+        "severity": "medium"
+      },
+      {
+        "finding": "Poor cross-line communication and monitoring",
+        "severity": "medium"
+      },
+      {
+        "finding": "Inadequate annual and life-cycle maintenance planning",
+        "severity": "medium"
+      }
+    ],
+    "observations_count": 5,
+    "total_spend_reviewed": "$53M (fiscal 2015)"
+  },
+  "disability_assistance_pwc_2019": {
+    "title": "Disability Assistance Program Assessment",
+    "firm": "PricewaterhouseCoopers",
+    "date": "2019-08",
+    "key_findings": [
+      {
+        "finding": "Critical quality and compliance risk in case management",
+        "severity": "high"
+      },
+      {
+        "finding": "Absence of enabling technology drastically increases risk",
+        "severity": "high"
+      },
+      {
+        "finding": "Insufficient staff capacity",
+        "severity": "medium"
+      },
+      {
+        "finding": "39 observations, 24 recommendations across 5 pillars",
+        "severity": "high"
+      }
+    ],
+    "observations_count": 39,
+    "recommendations_count": 24
+  }
+}

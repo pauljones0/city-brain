@@ -1,0 +1,255 @@
+[
+  {
+    "year": 2015,
+    "file": "corpus/ccra_expenses_2015.txt",
+    "total_dollar_amounts_found": 808,
+    "sum_of_amounts": 228466.46,
+    "members_mentioned": [
+      "Councillor",
+      "Davies",
+      "Mayor",
+      "Donauer",
+      "Jeffries",
+      "Block"
+    ],
+    "line_count": 3307,
+    "suffix": ""
+  },
+  {
+    "year": 2016,
+    "file": "corpus/ccra_expenses_2016.txt",
+    "total_dollar_amounts_found": 1774,
+    "sum_of_amounts": 223777.84,
+    "members_mentioned": [
+      "Councillor",
+      "Block",
+      "Davies",
+      "Mayor",
+      "Donauer",
+      "Dubois",
+      "Jeffries"
+    ],
+    "line_count": 27190,
+    "suffix": ""
+  },
+  {
+    "year": 2017,
+    "file": "corpus/ccra_expenses_2017.txt",
+    "total_dollar_amounts_found": 627,
+    "sum_of_amounts": 73850.63,
+    "members_mentioned": [
+      "Mayor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "Dubois",
+      "Councillor",
+      "Jeffries",
+      "Ford",
+      "MacDonald"
+    ],
+    "line_count": 11947,
+    "suffix": ""
+  },
+  {
+    "year": 2018,
+    "file": "corpus/ccra_expenses_2018.txt",
+    "total_dollar_amounts_found": 1292,
+    "sum_of_amounts": 198359.1,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "MacDonald",
+      "Dubois",
+      "Jeffries",
+      "Ford",
+      "Kelleher"
+    ],
+    "line_count": 26399,
+    "suffix": ""
+  },
+  {
+    "year": 2019,
+    "file": "corpus/ccra_expenses_2019.txt",
+    "total_dollar_amounts_found": 1205,
+    "sum_of_amounts": 198923.99,
+    "members_mentioned": [
+      "Mayor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "Dubois",
+      "Jeffries",
+      "Councillor",
+      "Ford",
+      "MacDonald"
+    ],
+    "line_count": 30539,
+    "suffix": ""
+  },
+  {
+    "year": 2020,
+    "file": "corpus/ccra_expenses_2020.txt",
+    "total_dollar_amounts_found": 316,
+    "sum_of_amounts": 180218.69,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "Dubois",
+      "Jeffries"
+    ],
+    "line_count": 4312,
+    "suffix": ""
+  },
+  {
+    "year": 2021,
+    "file": "corpus/ccra_expenses_2021.txt",
+    "total_dollar_amounts_found": 703,
+    "sum_of_amounts": 143362.72,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "Dubois",
+      "Jeffries"
+    ],
+    "line_count": 18672,
+    "suffix": ""
+  },
+  {
+    "year": 2022,
+    "file": "corpus/ccra_expenses_2022.txt",
+    "total_dollar_amounts_found": 703,
+    "sum_of_amounts": 343158.02,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "Dubois",
+      "Jeffries"
+    ],
+    "line_count": 11350,
+    "suffix": ""
+  },
+  {
+    "year": 2023,
+    "file": "corpus/ccra_expenses_2023.txt",
+    "total_dollar_amounts_found": 2,
+    "sum_of_amounts": 229202.58000000002,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "MacDonald",
+      "Dubois",
+      "Ford",
+      "Jeffries"
+    ],
+    "line_count": 1339,
+    "suffix": ""
+  },
+  {
+    "year": 2024,
+    "file": "corpus/ccra_expenses_2024.txt",
+    "total_dollar_amounts_found": 2,
+    "sum_of_amounts": 208581.14,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "MacDonald",
+      "Dubois",
+      "Ford",
+      "Jeffries",
+      "Kelleher",
+      "Parker",
+      "Pearce",
+      "Timon"
+    ],
+    "line_count": 1258,
+    "suffix": ""
+  },
+  {
+    "year": 2025,
+    "file": "corpus/ccra_expenses_2025.txt",
+    "total_dollar_amounts_found": 0,
+    "sum_of_amounts": 0,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "MacDonald",
+      "Dubois",
+      "Ford",
+      "Jeffries",
+      "Kelleher",
+      "Parker",
+      "Pearce",
+      "Timon"
+    ],
+    "line_count": 944,
+    "suffix": ""
+  },
+  {
+    "year": 2026,
+    "file": "corpus/ccra_expenses_2026_jan-mar.txt",
+    "total_dollar_amounts_found": 0,
+    "sum_of_amounts": 0,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "Dubois",
+      "Ford",
+      "Jeffries",
+      "Kelleher",
+      "MacDonald",
+      "Parker",
+      "Pearce",
+      "Timon"
+    ],
+    "line_count": 409,
+    "suffix": "_jan-mar"
+  },
+  {
+    "year": 2026,
+    "file": "corpus/ccra_expenses_2026_jan-sep.txt",
+    "total_dollar_amounts_found": 0,
+    "sum_of_amounts": 0,
+    "members_mentioned": [
+      "Mayor",
+      "Councillor",
+      "Block",
+      "Davies",
+      "Donauer",
+      "MacDonald",
+      "Dubois",
+      "Ford",
+      "Jeffries",
+      "Kelleher",
+      "Parker",
+      "Pearce",
+      "Timon"
+    ],
+    "line_count": 881,
+    "suffix": "_jan-sep"
+  }
+]

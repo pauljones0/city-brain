@@ -1,0 +1,59 @@
+                                          EXPENSES                                     MAXIMUM        EXCEEDED
+CANDIDATE NAME        CONTRIBUTIONS    (excludes fundraising        STATUS
+                                             expenses)                               EXPENSE LIMIT      LIMIT
+Mayor
+Don Atchison            $114,436.00      $114,436.00           Submitted                $229,497.92       No
+Charlie Clark           $203,335.41      $200,064.14           Submitted                $229,497.92       No
+Rob Norris              $192,628.71      $192,045.75           Submitted                $229,497.92       No
+Zubair Sheikh            $3,500.00        $32,550.00           Submitted                $229,497.92       No
+Cary Tarasoff            $4,151.28        $4,151.28            Submitted                $229,497.92       No
+Mark Zielke              $7,865.33        $7,865.33            Late (Mar 19, 2021)      $229,497.92       No
+Councillor, Ward 1
+Kevin Boychuk            $500.00          $7,880.90            Late (Mar 10, 2021)       $22,949.79       No
+Aron Cory               $3,867.12         $3,867.12            Submitted                 $22,949.79       No
+Darren Hill             $14,977.49        $14,977.49           Late (Mar 4, 2021)        $22,949.79       No
+Kyla Kitzul               $0.00           $4,095.65            Late (Feb 24, 2021)       $22,949.79       No
+Councillor, Ward 2
+Hilary Gough            $15,321.20        $16,124.81           Submitted                 $22,949.79       No
+Rozalia Kasleder        $2,694.07         $2,694.07            Submitted                 $22,949.79       No
+Councillor, Ward 3
+Bobbi Ehman                $0.00           $2,387.00           Submitted                 $22,949.79       No
+Elizabeth Fay             $200.00          $5,330.00           Late (Feb 18, 2021)       $22,949.79       No
+David Kirton             $2,568.00         $6,802.80           Submitted                 $22,949.79       No
+Janine Lazaro            $8,973.25         $8,973.25           Late (Feb 19, 2021)       $22,949.79       No
+Mark Mills               $4,477.21         $4,477.21           Submitted                 $22,949.79       No
+Colin Prang                $0.00           $1,550.00           Late (Mar 23, 2021)       $22,949.79       No
+Nick Sackville          $12,705.91        $12,705.91           Submitted                 $22,949.79       No
+Christopher Sicotte     Did Not File      Did Not File         Did Not File              $22,949.79   Did Not File
+Councillor, Ward 4
+Troy Davies              $7,543.00         $6,460.59           Submitted                 $22,949.79       No
+Councillor, Ward 5
+Randy Donauer           $18,649.00        $16,209.24           Submitted                 $22,949.79       No
+Paul Miazga             $1,696.00         $2,211.26            Submitted                 $22,949.79       No
+Councillor, Ward 6
+Cynthia Block           $18,055.00        $18,986.79           Submitted                 $22,949.79       No
+Lee Kormish             $2,790.00         $9,490.00            Submitted                 $22,949.79       No
+ Jonathan Naylor                $19,764.06     $19,764.06   Submitted             $22,949.79   No
+ Councillor, Ward 7
+ Mairin Loewen                  $18,532.79     $19,117.79   Submitted             $22,949.79   No
+ Carol Reynolds                 $12,109.00     $12,109.00   Late (Feb 17, 2021)   $22,949.79   No
+ Jim Rhode                      $21,844.00     $22,896.43   Late (Mar 8, 2021)    $22,949.79   No
+ Darcy Warrington               $9,317.89      $9,317.89    Submitted             $22,949.79   No
+ Councillor, Ward 8
+ Sarina Gersher                 $16,106.13     $16,106.13   Submitted             $22,949.79   No
+ Ron Mantyka                     $700.00       $1,497.52    Submitted             $22,949.79   No
+ Brian Shalovelo                $3,162.00      $3,183.05    Submitted             $22,949.79   No
+ Councillor, Ward 9
+ Bev Dubois                     $15,675.50     $15,259.71   Submitted             $22,949.79   No
+ Carla Shabaga                   $650.00       $4,177.39    Submitted             $22,949.79   No
+ Councillor, Ward 10
+ AJ Itterman                    $2,999.22      $2,999.22    Late (Feb 25, 2021)   $22,949.79   No
+ Zach Jeffries                  $32,711.47     $22,483.79   Submitted             $22,949.79   No
+ Anjum Saeed                    $1,100.00      $5,791.98    Submitted             $22,949.79   No
+
+
+
+Filing deadline:
+Candidate for mayor - March 15, 2021
+Candidate for councillor - February 16, 2021
+
