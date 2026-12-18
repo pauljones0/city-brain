@@ -1,0 +1,761 @@
+{
+  "donors": [
+    {
+      "name": "Miranda Biletski",
+      "amount": 500.0,
+      "file": "2024_Mayors_Campaign_Disclosure-09.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Leo Cote",
+      "amount": 200.0,
+      "file": "2024_Mayors_Campaign_Disclosure-10.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Tod Fox",
+      "amount": 250.0,
+      "file": "2024_Mayors_Campaign_Disclosure-11.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Robert & Irene Jeanneau",
+      "amount": 2000.0,
+      "file": "2024_Mayors_Campaign_Disclosure-12.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Robert Macdonald",
+      "amount": 700.0,
+      "file": "2024_Mayors_Campaign_Disclosure-13.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Newton Investments Inc.",
+      "amount": 250.0,
+      "file": "2024_Mayors_Campaign_Disclosure-14.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Arlin Schaffel",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-15.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Mark it Windeor",
+      "amount": 2000.0,
+      "file": "2024_Mayors_Campaign_Disclosure-15.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Erica Spracklin",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-15.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Daymond Volk",
+      "amount": 500.0,
+      "file": "2024_Mayors_Campaign_Disclosure-16.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 16025.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 4449.31,
+      "file": "2024_Mayors_Campaign_Disclosure-21.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-21.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 40000.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Other Expenses (detail)",
+      "amount": 230.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-13.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations .",
+      "amount": 620.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Donations in Kind",
+      "amount": 500.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 2435.72,
+      "file": "2024_Ward_2_Campaign_Disclosure-17.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 1400.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-17.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 13525.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-24.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 5840.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-25.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 3160.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 2000.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-27.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 27823.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-28.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-28.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Other Expenses (detail)",
+      "amount": 451.54,
+      "file": "2024_Ward_2_Campaign_Disclosure-28.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 23100.0,
+      "file": "2024_Ward_5_Campaign_Disclosure-04.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_5_Campaign_Disclosure-07.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Other Expenses (detail)",
+      "amount": 358.52,
+      "file": "2024_Ward_5_Campaign_Disclosure-07.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 838.52,
+      "file": "2024_Ward_5_Campaign_Disclosure-19.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 939.0,
+      "file": "2024_Ward_5_Campaign_Disclosure-19.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Donations in Kind",
+      "amount": 1174.08,
+      "file": "2024_Ward_5_Campaign_Disclosure-19.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_5_Campaign_Disclosure-19.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_5_Campaign_Disclosure-23.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 1670.0,
+      "file": "2024_Ward_6_Campaign_Disclosure-17.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Donations in Kind",
+      "amount": 6989.67,
+      "file": "2024_Ward_6_Campaign_Disclosure-17.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 10014.35,
+      "file": "2024_Ward_6_Campaign_Disclosure-20.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 2485.56,
+      "file": "2024_Ward_6_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 12921.64,
+      "file": "2024_Ward_6_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Other Expenses (detail)",
+      "amount": 5843.0,
+      "file": "2024_Ward_6_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 2804.78,
+      "file": "2024_Ward_7_Campaign_Disclosure-05.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Tim Quigley",
+      "amount": 100.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Jackie Kelleher",
+      "amount": 100.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Leila Olfert",
+      "amount": 100.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "W. Douglas Maurer",
+      "amount": 200.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Tiffany Paulsen",
+      "amount": 400.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "ICR",
+      "amount": 400.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Margaret Purich",
+      "amount": 500.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Blackrock Developments Limited",
+      "amount": 500.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Elizabeth Stack",
+      "amount": 1000.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Brainsport",
+      "amount": 3216.28,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Personal Contributions",
+      "amount": 8031.28,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Contrast Software",
+      "amount": 2500.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Ewart Taylor",
+      "amount": 500.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Medicine Rope Strategies",
+      "amount": 500.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Donations in Kind",
+      "amount": 3500.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-09.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 8031.28,
+      "file": "2024_Ward_7_Campaign_Disclosure-10.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Expenses (Please Specily)",
+      "amount": 429.48,
+      "file": "2024_Ward_7_Campaign_Disclosure-12.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 9179.48,
+      "file": "2024_Ward_7_Campaign_Disclosure-13.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 3183.31,
+      "file": "2024_Ward_7_Campaign_Disclosure-14.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 8949.48,
+      "file": "2024_Ward_7_Campaign_Disclosure-14.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Donations in Kind",
+      "amount": 375.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-14.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_7_Campaign_Disclosure-14.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 3600.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-14.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Tim & Mary Rapko",
+      "amount": 500.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Genry Lagimodiere",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Catherine Bilesberger",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Shaina Golubol",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Alexis Cayulef",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Mark Ferguson",
+      "amount": 150.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Srett Cavanaugh",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Halty Ann Knott",
+      "amount": 400.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Sue Sotari",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Anna & David Gersher",
+      "amount": 690.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Jody Diakow",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Lynda Haverstock",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Grant Schartstein",
+      "amount": 500.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Alan Rosenborg",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Pat Potter",
+      "amount": 250.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Bevery Young",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Susan Katzman",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Kirsten Bargan",
+      "amount": 100.0,
+      "file": "2024_Ward_8_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "DistributionPostage",
+      "amount": 822.56,
+      "file": "2024_Ward_8_Campaign_Disclosure-27.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 20083.2,
+      "file": "2024_Ward_9_Campaign_Disclosure-4.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "G. YUEL",
+      "amount": 1500.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "M. STENSRUD",
+      "amount": 1200.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "J. BODE",
+      "amount": 500.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "E. EDWARDS",
+      "amount": 100.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "T. GITZEL",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "B. KASIAN",
+      "amount": 100.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "NORTH RIDGE DEVELOPMENT CORP.",
+      "amount": 75.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "S. BOBIASH",
+      "amount": 200.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "UNITED STEEL WORKERS",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "NORTH PRAIRIE DEVELOPMENTS",
+      "amount": 300.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "WHEATON GCM BUICK CADILLAC LTD.",
+      "amount": 1500.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "SUER & POLLON MECHANICAL PARTNERSHIP",
+      "amount": 1000.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "SITTER SCHOOL OF DANCING LTD.",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "N. EVANS",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "EMMELINE MANAGEMENT LTD.",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "M. BELSHER",
+      "amount": 300.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "K. CHEVELDAYOFF",
+      "amount": 200.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "CONVENT COMMUNICATIONS INC.",
+      "amount": 200.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "H. RYAN & D. DUBE",
+      "amount": 500.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "SASKATOON MARKET CORNER LTD.",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "ACTION GROUP OF COMPANIES",
+      "amount": 99.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "CASWELL DEVELOPMENTS INC.",
+      "amount": 99.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "P. WOLFE",
+      "amount": 99.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "N. COTE",
+      "amount": 99.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-5.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "ARBUTUS MEADOWS PARTNERSHIP",
+      "amount": 3000.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "M. GRYBA",
+      "amount": 200.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "D. PALCHEWICH",
+      "amount": 100.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "T. MCCLOCKLIN",
+      "amount": 200.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "C. BRAID",
+      "amount": 50.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "E. CLINE",
+      "amount": 100.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "J. BRODSKY",
+      "amount": 1000.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "C. BROTEN",
+      "amount": 250.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "T. THORNHILL",
+      "amount": 500.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "TOTAL CASH DONATIONS",
+      "amount": 19146.0,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "IN KIND",
+      "amount": 907.2,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "TOTAL CONTRIBUTIONS",
+      "amount": 20053.2,
+      "file": "2024_Ward_9_Campaign_Disclosure-6.txt",
+      "ward": "Ward"
+    }
+  ],
+  "matches": [
+    {
+      "donor": "SUER & POLLON MECHANICAL PARTNERSHIP",
+      "donor_amount": 1000.0,
+      "vendor": "Suer & Pollon Mechanical",
+      "vendor_total": 5294890.0,
+      "match_type": "exact",
+      "ward": "Ward"
+    },
+    {
+      "donor": "ACTION GROUP OF COMPANIES",
+      "donor_amount": 99.0,
+      "vendor": "Burke Group of Companies",
+      "vendor_total": 360000.0,
+      "match_type": "partial(2w)",
+      "ward": "Ward"
+    }
+  ],
+  "total_donors": 123
+}

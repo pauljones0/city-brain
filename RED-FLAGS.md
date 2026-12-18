@@ -345,3 +345,25 @@
   The city's fraud risk is primarily from insiders, not external attackers.
 
 ---
+
+## Verified Donor-Vendor Overlap: Suer & Pollon Mechanical
+
+*Source: OCR of 2024 mayoral campaign filing + bids-tenders + sole-source data*
+
+- [HIGH] **Suer & Pollon Mechanical Partnership donated $1,000 → got ~$5.33M in city contracts**
+  Donated to a 2024 mayoral candidate (per OCR of campaign filing, page 15).
+  
+  City contracts awarded to Suer & Pollon Mechanical:
+  - RFQ 26-0014: North Park/Richmond Heights Water Main Replacement — $4,205,240
+  - RFQ 25-0227: Remai Steam Boiler Plant Renovation — $1,054,000
+  - Sole-source 21-0377: WWTP Bioreactor Pump Mounting Sleeves — $35,650
+  - Sole-source 24-0529: Heat Exchanger Repair — $35,160
+  
+  **Total: ~$5.33M in contracts vs. $1,000 donated**
+
+- [INFO] **OCR quality caveat**: The scanned campaign filings have poor OCR quality.
+  Amounts are frequently off by 100x (e.g., "$500.00" read as "$50000").
+  Donor names are often garbled. Manual verification against original PDFs is needed
+  for all matches. The Suer & Pollon match was verified against the vendor database.
+
+---
