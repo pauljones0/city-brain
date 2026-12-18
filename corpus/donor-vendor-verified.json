@@ -1,0 +1,67 @@
+[
+  {
+    "donor": "Suer & Pollon Mechanical Partnership",
+    "donor_amount": 1000,
+    "candidate": "Block",
+    "vendor": "Suer & Pollon Mechanical",
+    "vendor_total": 5294890.0,
+    "match_type": "EXACT",
+    "details": [
+      {
+        "bid": "RFQ 26-0014",
+        "name": "North Park and Richmond Heights Water Main Replacement",
+        "amount": 4205240.0
+      },
+      {
+        "bid": "RFQ 25-0227",
+        "name": "Remai Steam Boiler Plant Renovation and Compliance Upgrade",
+        "amount": 1054000.0
+      },
+      {
+        "bid": "21-0377",
+        "name": "WWTP Bioreactor Denitrification Pump Mounting Sleeve Replace",
+        "amount": 35650.0
+      }
+    ]
+  },
+  {
+    "donor": "ICR Property Management",
+    "donor_amount": 1000,
+    "candidate": "Atchison",
+    "vendor": "ICR Property Management",
+    "vendor_total": 391199.0,
+    "match_type": "EXACT",
+    "details": [
+      {
+        "bid": "NS 25-0563",
+        "name": "325 Ave C Warmup Renovation - Non-Standard",
+        "amount": 195599.5
+      },
+      {
+        "bid": "25-0563",
+        "name": "325 Ave C Warmup Renovation",
+        "amount": 195599.5
+      }
+    ]
+  },
+  {
+    "donor": "D.M.R Land Company Ltd.",
+    "donor_amount": 2500,
+    "candidate": "Atchison",
+    "vendor": "hanson construction d&r towing",
+    "vendor_total": 140000.0,
+    "match_type": "PARTIAL(2w)",
+    "details": [
+      {
+        "bid": "RFQ 26-0406",
+        "name": "Various Towing Services for Fleet Operations",
+        "amount": 70000.0
+      },
+      {
+        "bid": "RFQ 25-0294",
+        "name": "Towing Services for Fleet Operations",
+        "amount": 70000.0
+      }
+    ]
+  }
+]

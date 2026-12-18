@@ -367,3 +367,40 @@
   for all matches. The Suer & Pollon match was verified against the vendor database.
 
 ---
+
+## Verified Donor-Vendor Overlaps (Direct Image Reading)
+
+*Source: Direct reading of campaign filing PNG images + vendor databases*
+
+### Suer & Pollon Mechanical Partnership → Cynthia Block
+
+- [HIGH] **Donated $1,000 to Block's 2024 mayoral campaign → got $5,330,050 in contracts**
+  - RFQ 26-0014: North Park/Richmond Heights Water Main Replacement — $4,205,240
+  - RFQ 25-0227: Remai Steam Boiler Plant Renovation — $1,054,000
+  - 21-0377: WWTP Bioreactor Pump Mounting Sleeves (sole-source) — $35,650
+  - 24-0529: Heat Exchanger Repair (sole-source) — $35,160
+  - **Ratio: 5,330x return on donation**
+
+### ICR Property Management → Don Atchison
+
+- [HIGH] **Donated $1,000 to Atchison's 2024 mayoral campaign → got ~$583K in sole-source contracts**
+  - NS 26-0477: 130 Idylwyld Warmup Facility Renovation — $342,400
+  - NS 26-0288: 325 Ave C South ICT Utility Payment — $45,000
+  - NS 25-0563: 325 Ave C Warmup Renovation — $195,599.50
+  - **All three are Non-Standard (sole-source) contracts**
+  - **Ratio: ~583x return on donation**
+  - Also appears as "CO ICR Commercial Real Estate" in sole-source data
+
+### Caveats
+
+- Donor attribution (which candidate received the donation) is based on
+  handwritten initials at the bottom of each page (CB = Cynthia Block, etc.)
+- D.M.R Land Company Ltd. ($2,500 to Atchison) partial match to "hanson construction
+  d&r towing" is likely a FALSE POSITIVE — different companies
+- Many other company donors identified but no vendor matches found:
+  Enviroway Detergent ($5K), Evergreen Investments ($4K), Lakeridge Management ($3K),
+  Maison Design & Build ($2K), North Prairie Developments ($2K), Mykola Construction ($1K),
+  Mainline Automotive Group ($1K), Off Broadway Development ($1K), Rosemont Properties ($1K),
+  Saskatoon Market Corner ($1K), and others
+
+---
