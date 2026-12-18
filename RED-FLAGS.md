@@ -463,3 +463,26 @@
 - [INFO] No vendor matches found for any Ward 8 candidate names or their donors.
 
 ---
+
+## Vote-Contract Cross-Reference Results
+
+*Source: votes.jsonl (5,839 votes) cross-referenced against donor-vendor contracts*
+
+- [INFO] **Zero council votes found** mentioning Suer & Pollon, ICR Property Management,
+  ICR Brokerage, or any of their contract bid numbers (RFQ 26-0014, RFQ 25-0227,
+  NS 26-0477, NS 26-0288, NS 25-0563, 21-0377, 24-0529).
+
+- [INFO] **Contracts awarded administratively, not by council vote.** This means
+  councillors who received donations from these vendors never had to publicly vote
+  on their contracts. Contract approval happens at the administrative level below
+  the threshold requiring council approval.
+
+- [INFO] **2,143 contract-related votes found** in total, but these are budget
+  allocations and funding approvals, not specific vendor contract awards.
+
+- [MEDIUM] **Implication**: The donor-vendor overlaps cannot be directly tied to
+  specific council votes because the contracts never came to council. The influence
+  (if any) would have been exercised at the administrative level or through budget
+  approvals that fund the departments awarding the contracts.
+
+---
