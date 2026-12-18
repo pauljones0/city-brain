@@ -486,3 +486,62 @@
   approvals that fund the departments awarding the contracts.
 
 ---
+
+## Gordon Wyant Donor-Vendor Overlaps (MAJOR)
+
+*Source: Direct reading of Wyant's "FINAL COMBINED DONOR LIST" (page 25) + vendor databases*
+
+### Jubilee Ford — $25,000 → $2,126,484 (85x)
+
+- [HIGH] **Jubilee Ford donated $25,000 to Wyant's mayoral campaign**
+  - RFQ 25-0503: 29 Ford Explorer Police Vehicles — $1,806,214
+  - RFQ 26-0482: Various Light Vehicles — $275,241
+  - RFQ 26-0277: One Compact Truck — $45,028
+  - **Total: $2,126,484 in vehicle supply contracts**
+
+### Loraas Family — $8,000 → $8,538,680 (1,067x)
+
+- [HIGH] **Aaron + Amanda Loraas ($4,000) and Bruce + Marlene Loraas ($4,000) donated to Wyant**
+  - Loraas Disposal North Ltd. sole-source contracts:
+    - 23-0528: Loraas Organics Facility — $5,480,000
+    - 23-0188: Backup Organics Processing Facility — $2,775,000
+    - 24-0300: Heavy Grit Disposal — $78,680
+    - 24-0487: NS Roadways Waste Disposal — $50,000
+  - Loraas Disposal North Ltd. competitive bids:
+    - RFQ 25-0300: Waste Collection and Disposal — $100,000
+    - RFQ 26-0234: Waste Collection Assistance — $55,000
+  - **Total: ~$8,538,680 (mostly sole-source)**
+
+### Brunner's Construction — $10,000 total → $1,239,600 (124x)
+
+- [HIGH] **Brunner's Construction donated to TWO mayoral candidates:**
+  - Gordon Wyant: $5,000
+  - Don Atchison: $5,000
+  - **Total donated: $10,000**
+  - Contracts:
+    - RFQ 26-0254: Water and Sewer Maintenance Support — $1,200,000
+    - RFQ 26-0310: Transit Building Service Connection — $39,600
+  - **Total: $1,239,600**
+
+### Waste Connections of Canada — $11,000 → industry overlap
+
+- [MEDIUM] **Waste Connections donated $10,000 to Wyant + $1,000 to Donauer**
+  - No direct vendor name match in city data
+  - But operates in same waste management industry as Loraas Disposal ($8.5M contracts)
+  - Total donated: $11,000 across 2 candidates
+
+### Multi-Candidate Donor Summary (Updated)
+
+| Donor | Wyant | Atchison | Block | Donauer | Total | Contracts |
+|---|---|---|---|---|---|---|
+| Brunner's Construction | $5,000 | $5,000 | — | — | $10,000 | $1,239,600 |
+| Suer & Pollon | — | — | $1,000 | $1,000 | $2,000 | $5,294,890 |
+| ICR entities | — | $1,000 | — | $500 | $1,500 | ~$583,000 |
+| Loraas family | $8,000 | — | — | — | $8,000 | $8,538,680 |
+| Jubilee Ford | $25,000 | — | — | — | $25,000 | $2,126,484 |
+| Waste Connections | $10,000 | — | — | $1,000 | $11,000 | industry overlap |
+| North Prairie Dev | $2,000 | — | $2,000 | $300 | $4,300 | ? |
+| MPD Holdings | $2,500 | — | — | $500 | $3,000 | ? |
+| Emmeline Management | — | $1,000 | — | $250 | $1,250 | ? |
+
+---
