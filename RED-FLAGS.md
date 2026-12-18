@@ -208,3 +208,78 @@
   Need to track and monitor preventative maintenance against schedule.
 
 ---
+
+## HR Health Check & Strategy (PwC)
+
+*Source: cos_hr_health_check_and_hr_strategy_public_report_feb_27.txt*
+
+- [HIGH] **HR risk rated "high" residual risk (4.6)**
+  "The City's existing strategies may not be attracting, managing, developing and retaining
+  top talent to support existing and future operations."
+
+---
+
+## Business Continuity Internal Audit
+
+*Source: business_continuity_internal_audit_report.txt*
+
+- [HIGH] **Business Continuity is a HIGH priority strategic risk**
+  "The City may not be prepared to quickly and effectively resume operations in the event
+  of serious incident, accident, disaster or emergency."
+  Need to implement a Business Continuity Management System.
+
+---
+
+## Infrastructure Investment Evaluation (PwC 2019)
+
+*Source: pwc_final_report_infrastructure_investment_evaluation_june2019.txt*
+
+- [MEDIUM] **Infrastructure investments may not support sustainable growth**
+  "Room for improvement to facilitate more effective business planning and further mitigate
+  the risk of infrastructure investments that do not support sustainable growth."
+  5 areas of opportunity in Planning, 4 in Prioritization practices.
+
+---
+
+## CO2 Reduction Initiatives Audit (PwC)
+
+*Source: co2_reduction_initiatives_report.txt*
+
+- [MEDIUM] **Risk of failing to meet GHG emission reduction targets**
+  Target: 40% below 2014 levels by 2023, 80% below by 2050.
+  Risk of not identifying and pursuing corporate CO2 reduction initiatives.
+
+---
+
+## Privacy Audit (PwC 2019)
+
+*Source: city_of_saskatoon_-_privacy_final_report_-_march_2019.txt*
+
+- [MEDIUM] **Risk of not adequately protecting information**
+  Strategic Risk A&FS-9 (medium priority). Areas reviewed: Breach Management,
+  Training and Awareness, Third Party Privacy Management.
+
+---
+
+## Parks Internal Audit
+
+*Source: internal_audit_report_-_parks_-_for_public_spc_on_finance_meeting.txt*
+
+- [MEDIUM] **Risk of underinvesting in parks infrastructure**
+  Strategic Risk QL-1. Root causes included "absence of an established asset management
+  plan/life cycle costing process" and "absence of approved service level objectives."
+
+---
+
+## Suspicious Vendor: Ghost Transportation Services
+
+*Source: bids-tenders.jsonl (NS 26-0134) + sole_source_open_data.json*
+
+- [HIGH] **"Ghost Transportation Services" awarded $70,000 non-standard contract**
+  Saskatoon Water awarded a sole-source contract (justification code D) for
+  "Filtralite Media Storage and Handling" in March 2026.
+  The vendor name "Ghost Transportation Services" is unusual and warrants investigation.
+  Combined with the Continuous Assurance audit finding about "vendors with only P.O. Box
+  addresses increase the risk of fictitious vendors," this vendor should be scrutinized.
+
+---

@@ -1,0 +1,307 @@
+{
+  "donors": [
+    {
+      "name": "Miranda Biletski",
+      "amount": 500.0,
+      "file": "2024_Mayors_Campaign_Disclosure-09.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Leo Cote",
+      "amount": 200.0,
+      "file": "2024_Mayors_Campaign_Disclosure-10.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Tod Fox",
+      "amount": 250.0,
+      "file": "2024_Mayors_Campaign_Disclosure-11.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Robert & Irene Jeanneau",
+      "amount": 2000.0,
+      "file": "2024_Mayors_Campaign_Disclosure-12.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Robert Macdonald",
+      "amount": 700.0,
+      "file": "2024_Mayors_Campaign_Disclosure-13.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Newton Investments Inc.",
+      "amount": 250.0,
+      "file": "2024_Mayors_Campaign_Disclosure-14.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Arlin Schaffel",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-15.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Mark it Windeor",
+      "amount": 2000.0,
+      "file": "2024_Mayors_Campaign_Disclosure-15.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Erica Spracklin",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-15.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Daymond Volk",
+      "amount": 500.0,
+      "file": "2024_Mayors_Campaign_Disclosure-16.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 177460.0,
+      "file": "2024_Mayors_Campaign_Disclosure-16.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 16025.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 187058.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Insurance",
+      "amount": 872.02,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Transportation",
+      "amount": 0.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Record Keeping Costs",
+      "amount": 0.0,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Canvassers",
+      "amount": 4611.5,
+      "file": "2024_Mayors_Campaign_Disclosure-17.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 4449.31,
+      "file": "2024_Mayors_Campaign_Disclosure-21.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-21.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 40000.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 251953.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Donations in Kind",
+      "amount": 0.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Insurance",
+      "amount": 636.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Transportation",
+      "amount": 0.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Record Keeping Costs",
+      "amount": 0.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Canvassers",
+      "amount": 0.0,
+      "file": "2024_Mayors_Campaign_Disclosure-29.txt",
+      "ward": "mayor"
+    },
+    {
+      "name": "Insurance S",
+      "amount": 0.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-18.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations .",
+      "amount": 620.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Donations in Kind",
+      "amount": 500.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Transportation",
+      "amount": 191.91,
+      "file": "2024_Ward_1_Campaign_Disclosure-22.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Personal Contributions",
+      "amount": 2435.72,
+      "file": "2024_Ward_2_Campaign_Disclosure-17.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 1400.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-17.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 13525.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-24.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 5840.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-25.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 3160.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-26.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Total Cumulative Campaign Contributions",
+      "amount": 2000.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-27.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Cash Donations",
+      "amount": 27823.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-28.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Nomination Deposit",
+      "amount": 100.0,
+      "file": "2024_Ward_2_Campaign_Disclosure-28.txt",
+      "ward": "Ward"
+    },
+    {
+      "name": "Transportation",
+      "amount": 1518.25,
+      "file": "2024_Ward_2_Campaign_Disclosure-28.txt",
+      "ward": "Ward"
+    }
+  ],
+  "matches": [
+    {
+      "donor": "Insurance",
+      "donor_amount": 872.02,
+      "vendor": "Saskatchewan Government Insurance (SGI)",
+      "match_type": "partial",
+      "ward": "mayor"
+    },
+    {
+      "donor": "Transportation",
+      "donor_amount": 0.0,
+      "vendor": "Ghost Transportation Services",
+      "match_type": "partial",
+      "ward": "mayor"
+    },
+    {
+      "donor": "Insurance",
+      "donor_amount": 636.0,
+      "vendor": "Saskatchewan Government Insurance (SGI)",
+      "match_type": "partial",
+      "ward": "mayor"
+    },
+    {
+      "donor": "Transportation",
+      "donor_amount": 0.0,
+      "vendor": "Ghost Transportation Services",
+      "match_type": "partial",
+      "ward": "mayor"
+    },
+    {
+      "donor": "Insurance S",
+      "donor_amount": 0.0,
+      "vendor": "Saskatchewan Government Insurance (SGI)",
+      "match_type": "partial",
+      "ward": "Ward"
+    },
+    {
+      "donor": "Transportation",
+      "donor_amount": 191.91,
+      "vendor": "Ghost Transportation Services",
+      "match_type": "partial",
+      "ward": "Ward"
+    },
+    {
+      "donor": "Transportation",
+      "donor_amount": 1518.25,
+      "vendor": "Ghost Transportation Services",
+      "match_type": "partial",
+      "ward": "Ward"
+    }
+  ]
+}
