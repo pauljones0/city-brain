@@ -441,3 +441,25 @@
   are different legal entities.
 
 ---
+
+## Ward 8 Campaign Filing Observations
+
+*Source: Direct reading of Ward 8 campaign filing images*
+
+- [MEDIUM] **Peggy Schmeiser self-funded 80% of campaign through own company**
+  D A Schmelser, Ltd. donated $11,356.18 of her $14,195.22 total (80%).
+  Only 2 other donors: Irene Dube ($1,419.52) and Heather Ryan and David Dube ($1,419.52).
+
+- [MEDIUM] **Prathamesh Kale spent more than he raised**
+  Contributions: $12,100.00, Expenses: $12,300.00, Deficit: -$200.00
+
+- [INFO] **Malvina Rapko fundraising event date discrepancy**
+  Second fundraising event listed as "September 29th, 2025" but election was
+  November 13, 2024. Likely typo (should be 2024). Total net fundraising: $1,634.92.
+
+- [INFO] **Ronald Mantyka filed late** (received Feb 21, 2025, declared Feb 24, 2025)
+  Contributions = Expenses = $3,439.11, zero surplus.
+
+- [INFO] No vendor matches found for any Ward 8 candidate names or their donors.
+
+---
