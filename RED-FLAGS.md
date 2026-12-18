@@ -589,3 +589,25 @@
   - Auditor: Max Lingard CPA, CA (signed March 12, 2025)
 
 ---
+
+## Mike Harder Filing Discrepancy
+
+*Source: Mayor's campaign filing pages 30-33*
+
+- [HIGH] **Mike Harder DID file — summary data incorrectly says "Did not file"**
+  - The official campaign finance summary (campaign-finance.json) lists Harder as "Did not file"
+  - But Harder's actual filing exists in the mayor's disclosure PDF (pages 30-33)
+  - Contributions: $3,264.44 (100% self-funded, "net of refund")
+  - Expenses: $3,264.44 ($3,188 advertising + $76.44 office supplies)
+  - Surplus: $0
+  
+- [HIGH] **Harder's filing was extremely late**
+  - Candidate declaration: March 27, 2025
+  - Auditor signature: **September 25, 2025** (Vandana Sen, CPA)
+  - Auditor signed ~6 months AFTER the candidate declaration
+  - This explains why the summary listed him as "Did not file" — the filing was
+    incomplete/late when the summary was compiled
+
+- [INFO] **Cary Tarasoff self-funded entirely** ($4,449.31 personal, zero donors)
+
+---
