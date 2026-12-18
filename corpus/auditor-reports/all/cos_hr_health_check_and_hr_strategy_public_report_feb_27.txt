@@ -1,0 +1,1664 @@
+City of Saskatoon
+
+HR Function Health Check and
+Development of an HR Strategy
+Final Report
+February 12, 2018
+                                                Contents
+
+                                                 Background                                                             3
+                                                       A. Purpose of this report
+                                                       B. Project scope
+                                                 Executive summary                                                      6
+                                                 Phase 1: HR Function Health Check                                     11
+                                                       A. Assessment approach
+                                                       B. Summary of findings
+                                                       C. Outcomes
+                                                 Phase 2: HR Strategy and Roadmap                                     22
+                                                       A. HR Strategy and Roadmap approach
+                                                       B. Outcomes: HR Strategy
+                                                       C. Outcomes: HR Roadmap
+                                                 Recommendations moving forward for the City’s HR function            26
+
+                                                 Additional detail on the recommendations                             28
+                                                       A. Recommendations for HR Strategy execution
+                                                       B. Recommended critical next steps for successful HR
+                                                             Transformation
+                                                 Next steps                                                           39
+                                                 Appendices: additional detail referenced in the report                41
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                 February 2018
+PwC                                                                                                                       2
+Background
+
+A. Purpose of this report
+
+B. Project scope
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                         3
+Purpose of this report
+
+ Background
+
+ •   The City of Saskatoon (the “City”) Strategic Risk Register contains risk CI-2, which is that “The City’s existing strategies may not be
+     attracting, managing, developing and retaining top talent to support existing and future operations”. This risk was
+     identified as a medium priority for City Council, and based on the risk rating exercise conducted by Corporate Risk has a residual risk
+     severity of 4.6 (which represents “high” residual risk)
+ •   PwC was engaged to address the risks outlined in the HR audit through an HR Function “Health Check” (Phase 1) to identify areas of
+     opportunity to close the gaps and build upon current strengths
+ •   From the HR Function “Health Check”, the City determined that HR Strategy was an area of high priority that would provide the
+     foundation and direction necessary for the HR Function to address the HR audit findings. The City then identified an HR Strategy and
+     Roadmap as the focus of Phase 2
+ •   The objectives of the project were to:
+      o Address the risk outlined above by reviewing certain processes with respect to strategies being utilized to attract, develop, and retain
+        talent.
+      o Provide recommendations to close the gaps identified in the process review.
+      o Work with you to build new tools and processes on agreed priorities (i.e., HR Strategy and Roadmap).
+
+
+ Purpose of this report
+
+ •   This report sets our the findings from the HR Function ‘Health Check’ and development of an HR Strategy and Roadmap. It documents the
+     approach taken and findings from the Voice of the Customer (VOC), HR maturity model assessment, document review, and HR Strategy
+     and Roadmap. At the end of the report, recommendations are provided with proposed next steps.
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                      February 2018
+PwC                                                                                                                                            4
+Project scope
+The scope of the ‘health check’ of the City of Saskatoon’s HR function and PwC’s involvement
+in the HR Strategy & Roadmap was based on PwC’s Talent ManagementTM framework
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                  February 2018
+PwC                                                                                        5
+Executive summary
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                         6
+Executive summary (1/4)
+Phase 1: Summary of findings
+PwC reviewed ~34 documents, conducted 2 interviews with City leadership, facilitated 4 focus groups with directors/HR
+customers, and facilitated an HR maturity assessment. The findings were presented back to HR and areas of opportunities were
+prioritized through a voting exercise. Initiatives for the opportunity areas were mapped on an impact vs. difficulty grid to identify
+“quick wins.” The findings reveal that while HR is resourced with dedicated and tenured individuals, the team is struggling to build
+credibility as a strategic partner with the business. The prioritization of opportunities revealed that an HR Strategy is a top
+priority for HR and was selected as the focus area for Phase 2.
+
+ Voice of the Customer                                                  Prioritization of opportunities
+
+                                                                                                             Of the six recommended HR
+                                                                                                             opportunity areas, HR
+                                          Voice of the Customer                                              determined that HR
+                                          feedback reveals that                                              strategy, leadership
+                                          leadership development,                                            development, performance
+                                          performance management,                                            management, and talent
+                                          and talent acquisition are                                         acquisition are top priorities
+                                          top customer priorities. It                                        for HR moving forward. The
+                                          was also determined that                                           outcomes align with
+                                          HR is not perceived to be a                                        business partner priorities,
+                                          strategic partner by                                               feedback from City
+                                          leaders in the business.                                           leadership, and PwC’s
+                                                                                                             recommendations.
+
+
+ HR maturity model assessment                                           Impact vs. difficulty assessment
+
+                                          The HR maturity model
+                                          assessment revealed that                                          The impact vs. difficulty
+                                          HR specialists perceive                                           assessment revealed that
+                                          talent acquisition,                                               for the top four HR areas of
+                                          employee engagement,                                              opportunity, there are
+                                          and succession planning as                                        several “quick win”
+                                          areas with the largest                                            initiatives that HR
+                                          maturity gaps. The                                                specialists can execute with
+                                          assessment shows that                                             relatively low resistance
+                                          both HR specialists and                                           and a relatively high impact
+                                          customers align on most of                                        on the HR risk statement in
+                                          HR’s perceived strengths                                          the City’s Strategic Risk
+                                          and weaknesses.                                                   Register.
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                              February 2018
+PwC                                                                                                                                    7
+Executive summary (2/4)
+Phase 2: summary of outcomes
+The City’s HR and LR professionals worked with PwC to develop the main elements of the HR Strategy and Roadmap.
+In smaller teams the vision and the focus areas, goal statements, initiatives, metrics, and support were determined.
+Initiatives were listed and prioritized to develop a 12 month and 3 – 5 year roadmap to guide HR’s journey from
+current to target state.
+
+ HR Strategy                                                            HR strategic roadmap
+
+
+
+
+                                        The HR Strategy is
+                                        reflective of the City’s                               The 12 month and 3 – 5
+                                        overall strategic vision, the                          year HR Strategy
+                                        HR maturity assessment,                                Roadmaps provide the
+                                        PwC’s recommendations,                                 HR function with an
+                                        and the Voice of the                                   actionable plan to
+                                        Customer feedback. The                                 mitigate the talent risks
+                                        HR Strategy provides the                               identified in the City’s
+                                        HR function with a critical                            Strategic Risk Register. A
+                                        foundation that will                                   recommended
+                                        strengthen HR’s ability to                             prioritization framework
+                                        prioritize and execute                                 for new initiatives and
+                                        opportunities with an                                  asks from the business,
+                                        enterprise-wide approach.                              and a governance
+                                        It is important that support                           framework for project
+                                        for these priorities is                                execution was provided
+                                        communicated to the rest of                            to promote an
+                                        the organization by City                               accelerated journey from
+                                        leadership to enable                                   current to future state.
+                                        successful execution of the                            The expected completion
+                                        HR Strategy. The expected                              date for the strategic
+                                        completion date for the HR                             roadmap is December
+                                        Strategy is December 31,                               31, 2017.
+                                        2017.
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                   February 2018
+PwC                                                                                                                         8
+Executive summary (3/4)
+Conclusions and recommended actions for the City of Saskatoon’s HR function
+ Given our assessment results and validation of findings with HR, we have made some conclusions to arrive at a set of
+ recommended actions to enable successful execution of the strategy and subsequent HR Transformation.
+
+                   HR Strategy execution                                               Critical next steps for successful HR Transformation
+
+
+                                                                                 @
+
+
+              Historically HR has struggled with              The lack of integrated technology           The HR’s organizational structure             The City’s business leaders are
+              successful project execution and                and lack of standardized processes          has not evolved in a systematic way           looking for HR to be a more
+              change management. In particular,               is resulting in more time spent on          to support HR service delivery or             strategic partner, bringing insights
+              lack of a project governance structure,         reactionary, transactional                  execute the HR Strategy, resulting in         and perspective that they may not
+   Theme      effective change communications, and            activities. This leaves less time for the   work silos and blurring of responsibilities   have to solve important issues and
+              effective business cases results in a lack of   HR function to action on strategic HR       across jobs and departments.                  add more value. This can result in HR
+              understanding and support for HR                priorities and coach the business on                                                      not being consulted for decision-making
+              initiatives in the organization.                talent solutions.                                                                         where HR expertise could add value.
+
+
+              1. Implement a governance structure for         4. Review areas of the new strategy that    6. Review inefficiencies of current           7. Identify key skills and capabilities for
+              project delivery across all HR processes.       can be enabled by the upcoming              organizational structure and design new       HR to be a credible and effective partner
+                                                              technology implementation; plan and         model to align with the new strategy, as      to the business. Conduct skills and
+              2. Upskill employees on change
+                                                              integrate the new system accordingly        well as people and processes, to best         capabilities gap analysis with current HR
+              management and project management,
+  Actions     including business case development.            5. Continue efforts to review core HR       deliver to the priorities of HR and their     specialists and develop plan to close gaps.
+                                                              processes to streamline, improve and        customers.
+              3. Update change project and change
+                                                              document processes.
+              management processes, tools, and
+              templates to enable new skills.
+
+
+
+              1.   Clarity, understanding, and                 1.   Lower HR costs                        1.   Improved productivity and                1.   Increased relevance and
+                   improved support for HR                     2. Increased operational                        operational efficiencies                      competence to support the
+                   initiatives                                    efficiencies that frees up time         2. Clarity around roles and                        business with strategic goals
+Benefits      2. Empowered and upskilled HR                       to deliver high value HR                   responsibilities                                and priorities
+                 specialists                                      activities                                                                            2. Improved service and value is
+of action                                                                                                 3. Alignment and prioritization of
+                                                                                                                                                           delivered to the business
+              3. Through effective project                     3. Higher employee satisfaction               work activities based on
+                 management and prioritization                 4. Empowers HR function to be                 supporting strategic goals                 3. Higher engagement within the
+                 of initiatives, capacity is freed                more agile and strategic                4. Right capabilities in the right               HR division.
+                 to focus more on proactive and                   (data-driven solution)                     place to better meet client
+                 strategic initiatives                                                                       needs
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                                   February 2018
+PwC                                                                                                                                                                                         9
+Executive summary (4/4)
+Next steps
+This report has set out the results from PwC’s independent HR Function ‘Health Check’ and development of an HR
+Strategy and Roadmap, and has outlined recommendations for the City’s HR function moving forward. There are some
+immediate next steps recommended to align key stakeholders on the findings and recommendations before executing
+on the HR Strategy and Roadmap.
+
+
+
+  1      Submit and review draft final report with Kim Matheson, Director, Employee            Completed in January 2018
+         Experience and Performance, Marno McInnes, Director, Strategic Negotiations,
+         Total Rewards, Workforce Analytics, and Jeff Jorgenson GM, Corporate
+         Performance. Incorporate feedback as necessary.
+
+  2      Share the findings from the final report with the SPC on Finance and key leadership   Completed in February 2018
+         from the business. Gather any additional feedback and align on next steps of
+         implementing the initiatives laid out in the HR Strategy and Roadmap.
+
+  3      Integrate feedback into the HR Strategy and Roadmap, implement a governance           March 2018 - Ongoing
+         structure for HR Strategy and Roadmap execution, initiate recommended change
+         management activities, and initiate strategy execution.
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                February 2018
+PwC                                                                                                                     10
+Phase 1: HR Function ‘Health Check’
+
+A. Assessment approach
+
+B. Summary of findings
+
+C. Outcomes
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        11
+Assessment approach
+ PwC used a best practice approach and proprietary tools to conduct an in-depth assessment of the City’s HR function. The
+ approach shown was carried out over a period of 5 weeks and consisted of four main steps.
+
+                                                        Phase 1                                                            Phase 2
+
+                    1                               2                              3                                 4
+      Interviews, focus groups,           HR maturity diagnostic                                            Submit findings and
+                                                                        HR validation workshops
+        and document review                    workshops                                                 determine focus for Phase 2
+
+
+        September 12 - 29                 September 19 - 20                 October 2 - 6                   October 9 - 13
+
+
+    Interviews, focus groups              HR maturity diagnostic             HR validation               Submit findings and
+    and HR document review                    workshops                       workshops              determine focus for Phase 2
+
+    • Interviews with HR and its           • Three 1.5 hour workshops
+                                             with HR to better                                       •    A summary of findings and
+      customers to review the
+                                             understand the current-                                      high-level
+      health of City’s HR function
+                                             state and target-state                                       recommendations for the
+                                             maturity of the HR                                           City’s HR function moving
+    • HR document review to
+                                             function                                                     forward submitted by PwC
+      understand business strategy
+      & goals, people strategy &                                                                     •    Phase 2 kickoff and
+      function, organization, and          • HR leadership completed
+                                                                                                          leadership meeting to
+      other key information                  an electronic version of
+                                                                                                          calibrate on
+                                             the HR maturity
+                                                                        •    Workshops with HR            recommendation priorities
+                                             assessment
+                                                                             to review
+                                                                             consolidated findings
+                                                                             and identify focus
+                                                                             areas for the City
+                                                                             moving forward
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                              February 2018
+PwC                                                                                                                                   12
+Summary of findings: Voice of the Customer (1/2)
+When City leaders were asked how well they think HR performs in 6 major HR process areas, talent development, talent attraction,
+and talent retention were identified as their top priorities. Business leaders recognize that HR has come a long way; however, their
+scores for the 7 major HR processes suggests that there is room for improvement. There is an opportunity to better understand and
+manage changing customer expectations for HR to position itself as a strategic business partner.
+
+
+
+ Findings           In focus groups, the City’s business leaders were asked how well they think HR performs in 14 HR process areas on scale from
+                    1 to 4, and what their priority for change is on a scale from 1 to 4. These results represent the average ratings for 6 high-level
+                    areas of the PwC Talent Management FrameworkTM.
+
+                                                                                          Low                                     High
+                               Priority       HR Process                                   1               2          3            4     Gap
+
+
+
+                                   1           Talent Development                                        1.9                3.4           1.5
+
+
+                                                                                                                          3.2
+                                  2           Talent Attraction                                     1.6                                   1.5
+
+
+                                                                                                                          3.1
+                                  3           Talent Retention                                1.3                                         1.7
+
+
+
+                                  4           Talent Deployment                              1.2                    2.8                   1.7
+
+
+
+                                  5           Talent Strategy                                      1.5                3.0                 1.5
+
+
+                                              People, Processes &
+                                  6           Systems
+                                                                                                   1.5               2.9                  1.5
+
+ Note: The data from this chart is derived from the average of 22 business leader responses. Refer to Appendix for the full results.
+                                                                                                                                         Current State   Target State
+
+PwC                                                                                                                                                                13
+Summary of findings: Voice of the Customer (2/2)
+When City leaders were asked how well they think HR performs in 14 HR process areas, leadership development, performance
+management, and talent acquisition were identified as their top priorities. Succession planning, workforce planning, and employee
+engagement were identified as the areas with the largest maturity gaps.
+
+
+ Findings           In focus groups, the City’s business leaders were asked how well they think HR performs in 14 HR process areas on scale from
+                    1 to 4, and what their priority for change is on a scale from 1 to 4. These results represent the top 7 priority areas for HR
+                    customers.
+                                                                                           Low                                 High
+                                   Priority        HR Process                               1             2         3           4      Gap
+
+
+
+                                       1           Develop
+                                                                   Leadership
+                                                                   Development
+                                                                                                     1.8                  3.5          1.7
+
+
+                                       2           Develop
+                                                                   Performance
+                                                                   Management
+                                                                                                   1.7                   3.3           1.5
+
+
+
+                                       3           Attract
+                                                                   Talent
+                                                                   Acquisition
+                                                                                                    1.7                  3.3           1.6
+
+
+
+
+                                       4           Deploy
+                                                                   Succession
+                                                                   Planning
+                                                                                            1.1                         3.1            1.9
+
+
+
+                                       5           Attract
+                                                                   Workforce
+                                                                   Planning
+                                                                                            1.1                         3.2            2.1
+
+
+
+                                       6           Retain
+                                                                   Rewards &
+                                                                   Recognition
+                                                                                             1.3                   3.0                 1.7
+
+
+                                       7           Retain
+                                                                   Employee
+                                                                   Engagement
+                                                                                             1.3                         3.3           2.0
+
+ Note: The data from this chart is derived from the average of 22 business leader responses. Refer to Appendix for the full results.         Current State   Target State
+
+PwC                                                                                                                                                                    14
+Summary of findings: HR maturity assessment (1/2)
+When HR specialists were asked how well they think HR performs in 6 major HR process areas, talent retention, talent
+deployment, and talent attraction were identified as areas with the largest maturity gaps, while talent attraction and talent
+development were identified as areas in which they believe HR should excel to best support the organization.
+
+
+
+ Findings           In focus groups, the City’s HR specialists were asked how well they think HR performs in 13 HR process areas on scale from 1
+                    to 4. These results represent the average ratings for 6 high-level areas of the PwC Talent Management FrameworkTM, in
+                    order of decreasing maturity gap.
+                                                                                           Low                                         High
+                                 Customer
+                                  Priority
+                                               HR Process                                   1             2             3               4     Gap
+
+
+
+
+                                    3          Talent Retention                              1.2                       3.0                    1.8
+
+
+
+                                    4          Talent Deployment                             1.1                     2.8                      1.8
+
+
+
+                                    2          Talent Attraction                                   1.6                    3.2                 1.7
+
+
+                                               People, Processes &
+                                    6          Systems
+                                                                                              1.3                      3.0                    1.7
+
+
+
+                                    1           Talent Development                                 1.6                   3.1                  1.6
+
+
+
+                                    5          Talent Strategy                                 1.3                  2.8                       1.5
+
+
+ Note: The data from this chart is derived from the average of 19 HR specialist’s responses. Refer to Appendix for the full results.          Current State   Target State
+
+PwC                                                                                                                                                                     15
+Summary of findings: HR maturity assessment (2/2)
+When HR specialists were asked how well they think HR performs in 13 HR process areas, talent acquisition, employee
+engagement, and succession planning were identified as areas with the largest maturity gaps and areas in which HR believes they
+need to excel to best support the organization. In general, HR specialists and business leaders aligned on HR’s perceived areas of
+opportunity, focus, and strengths.
+
+
+ Findings          In focus groups, the City’s HR specialists were asked how well they think HR performs in 13 HR process areas on scale from 1
+                   to 4. These results represent the top 7 areas with the largest maturity gap for HR.
+
+                                    Customer                                                     Low                                     High
+                                     Priority      HR Process                                      1            2            3            4        Gap
+
+
+
+
+                                       3            Attract
+                                                                      Talent
+                                                                      Acquisition                 1.2                              3.3             2.1
+
+
+                                       7           Retain
+                                                                      Employee
+                                                                      Engagement                 1.2                              3.3              2.1
+
+
+                                       4           Deploy
+                                                                      Succession
+                                                                      Planning                   1.0                         2.9                   2.0
+
+
+
+                                       6           Retain
+                                                                      Rewards &
+                                                                      Recognition
+                                                                                                 1.0                      2.8                      1.9
+
+
+
+                                        1          Develop
+                                                                      Leadership
+                                                                      Development                       1.5                        3.3             1.8
+
+
+                                       2           Develop
+                                                                      Performance
+                                                                      Management
+                                                                                                        1.5                        3.3             1.7
+
+
+                                      12           Deploy
+                                                                      Cycles of
+                                                                      Experience
+                                                                                                  1.1                     2.8                      1.7
+
+ Note: The data from this chart is derived from the average of 19 HR specialist’s responses. Refer to Appendix for the full results.            Current State   Target State
+
+PwC                                                                                                                                                                       16
+Summary of findings: document review
+HR does not have an actionable strategy that is aligned to the City’s strategic objectives and supported by City leadership and
+customers alike. From the perspective of City employees, leadership development and rewards and recognition are priority areas
+for change. However, priority areas for the organization, directors-level employees, and VP-level employees differ, highlighting the
+need for an enterprise-wide approach in response
+
+
+ Findings       PwC reviewed ~34 documents provided by HR specialists. The results below summarize key findings in alignment with the
+                PwC Talent Management Framework that were not addressed in other areas of the assessment.
+
+   Documents              Findings
+                              The HR strategy (Workforce Futures) is aligned to the City’s strategic goals, and highlights the HR teams understanding of the City’s
+                               needs and deep knowledge of HR.
+   City Strategy and
+                              While the HR team produces quality work, initiatives appear to slow or stop at the execution phase.
+   Workforce Futures
+                              Anecdotal feedback indicates some initiatives were not approved by leadership, indicating the need for a revised strategy with an
+                               enterprise-wide approach that is supported at all levels.
+
+                              The results indicate that compared with industry benchmarks, employees do not have strong relationships with or feel empowered by
+                               management, and do not consider the City as an organization with high potential that fosters innovation and develops inspirational
+                               leaders.
+   Employee
+                              The results, as well as anecdotal feedback received from HR, indicate that the existing leadership development program may not be
+   Engagement
+                               favoring the development of leadership skills over management skills, and a sustainment plan to ensure learnings are maintained and
+   Survey by McLean            promoted outside of training is required.
+   & Company
+                              Rewards and recognition was rated the least favorable of all categories, indicating that work is required to ensure employees are
+                               appreciated and rewarded for good work. While the public nature of the organization may hinder large variances in compensation and
+                               bonuses, an alternative rewards structure should be considered.
+
+                              The top priorities at the VP-level, Director-level, and Organization-level aligned for Health & Safety, Employee Relations, and
+                               Performance Management.
+   Customer                   There is misalignment in the prioritization of Employee Engagement and Talent Acquisition at the VP-level compared to the Director-
+   Satisfaction                level and organization-level: Employee Engagement is a top priority (along with Health and Safety) for City leaders at the VP-level
+   Survey by McLean            (ranked as priority 1/12), while at the Director and Organization level Employee Engagement was ranked as priority 8/12. Talent
+   & Company                   acquisition was ranked as priority 6/12 at the VP level, and 2/12 at the Director and organization level.
+                              Without alignment, an enterprise-wide approach, and quality change management, it is less likely that HR initiatives will be endorsed by
+                               the business.
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                             February 2018
+PwC                                                                                                                                                                  17
+Summary of findings: relative strengths and potential blind spots
+HR has been making considerable efforts to improve                              Workforce planning, succession planning, and HR strategy are
+diversity and inclusion, learning and development, and core                     areas of high potential opportunity that did not surface as an
+service delivery, receiving positive feedback from                              immediate priority. This re-enforces the organization-wide
+customers. While it is important that the City continue their                   perception that HR focuses a disproportionate amount of time
+efforts in these areas, our assessment showed relatively                        on administrative and reactive activities, as these HR processes
+positive results compared to other HR processes.                                are proactive and strategic in nature.
+
+
+
+
+ Findings
+                                 Relative strengths                                                          Potential blind spots
+                                                                                             Customers identified Workforce Planning as a top priority with the
+                 Both customers and HR agree that diversity is a relative                    largest maturity gap (gap 2.1/4), yet HR specialists identified
+                 strength, and, given the nature of the organization, it is                  Workforce Planning as a relative strength (gap 1.5/4). Workforce
+   Diversity &   important that the City continues their efforts in this area   Workforce    planning is an important success factor for talent acquisition and
+    Inclusion    to create a culture of diversity.                              Planning     succession planning, which are customer priorities and important
+                                                                                             strategic success drivers in the City’s overall strategy.
+
+                                                                                             Succession planning was identified as a top priority for customers, and
+                 Customers gave positive reviews of the Supervisor 101                       HR recognized it as having the third largest maturity gap relative to
+                 training. Customers and HR agree that L&D has started on                    the other HR processes. Succession planning is also one of the key
+   Learning &                                                                   Succession
+                 a positive path forward, but should continue to make                        success drivers for the City’s strategic goal of continuous
+  Development                                                                    Planning
+                 improvements.                                                               improvement. Through the assessment, succession planning did not
+                                                                                             surface as a top priority for HR relative to other HR processes.
+
+                                                                                             HR is not perceived to be a strategic business partner by business
+                 While HR rated the current-state maturity of HR Service                     leaders. Our assessment and experience indicate HR has a difficult
+                 Delivery relatively low (1.4/4), customers were relatively                  time prioritizing and executing on initiatives, which is partially
+                 satisfied, and rated the current-state of service delivery         HR       caused by a lack of a clear HR Strategy and enterprise-wide
+  Core Service
+   Delivery      relatively high                                                 Strategy    approach. However, an HR Strategy was not identified as a top
+                 (1.9/4).                                                                    priority or area of weakness by customers or HR.
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                      February 2018
+PwC                                                                                                                                                           18
+Summary of findings: impact vs. difficulty assessment
+The City’s HR specialists are a group of highly capable individuals that are aware of the HR’s strengths, areas of opportunity, and
+actions needed to address the HR risk statement in the City’s Strategic Risk Register. HR’s perception that the organization is not
+always supportive of HR initiatives may be partially caused by a lack of key skills and training needed for successful execution,
+such as developing a business case, change management, and project management. More mature change and project management
+skills will enable better execution of their improvement plans and efforts.
+
+
+ Findings     HR used the outputs from the ‘helping’ and ‘hindering’ forces workshop to identify challenges to implementation and co-
+              create an impact vs. difficulty map of initiatives for the four prioritized areas: HR strategy, leadership development,
+              performance management, and talent acquisition.
+
+
+
+
+                                                                          Leadership
+  HR Strategy
+                                                                         Development
+
+
+
+
+  Performance                                                               Talent
+  Management                                                              Acquisition
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                 February 2018
+PwC                                                                                                                                      19
+Summary of findings: potential bottlenecks to execution
+Prioritization has surfaced as a key challenge for the HR department when faced with varying requests from customers and City
+leadership. Processes & consistency, change management, and lack of technology to support core HR functions were identified as
+potential roadblocks to execution.
+
+
+
+
+ Findings       The nature of political cycles and project requests from the organization result in fluctuating priorities which HR has not
+                been able to effectively manage. A lack of consistency in processes, lack of supporting technology, and ineffective change
+                management efforts are foundational challenges that should be addressed to successfully execute the HR strategy.
+
+                HR Priorities                                                                                   Execution
+                                                              Potential bottlenecks                    Initiatives can be categorized into
+                         HR Strategy                              to execution                         “quick wins” and “longer term
+                                                                                                       initiatives” to guide the
+                                                                                                       development of an execution
+                                                  1. Processes & Consistency – processes &             roadmap.
+                      Talent Acquisition             process consistency was identified as a
+                                                     challenge by customers and HR throughout                       Quick Wins
+                     Workforce Planning              the assessment
+                                                  2. Change Management – a lack of change               •   There is limited cross functional
+                                                                                                            involvement
+                                                     management expertise may be preventing
+                     Succession Planning                                                                •   Execution time is shorter than a
+                                                     key initiatives from seeing their way through          quarter
+                                                     to execution                                       •   Multiple layers of approval are
+                   Performance Management         3. Technology – the City does not have the                not required
+                                                     technology required to support the future-
+                                                     state of the organization                               Longer-term Initiatives
+                   Leadership Development
+
+                                                                                                        •   Cross-functional collaboration is
+                                                                                                            involved
+                                                                                                        •   Execution time is longer than a
+                                                                                                            quarter
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                   February 2018
+PwC                                                                                                                                                        20
+Outcomes: recommended prioritization of opportunities
+Of the six recommended HR processes*, HR determined that HR strategy, leadership development, performance management, and
+talent acquisition were their top priorities based on feedback from Voice of the Customer, HR maturity assessment, the document
+review, and PwC’s assessment and recommendations.
+
+
+ Outcomes            Through a voting exercise, HR specialists prioritized the recommended HR processes for change, and determined that HR
+                     Strategy was the top priority for them.
+
+       Priority for HR          Rationale
+
+                                •   An HR strategy that is linked to the overall organizational strategy is a critical foundation that will strengthen HR’s ability to prioritize and
+                                    execute opportunities with an enterprise-wide approach
+   1      HR Strategy           •
+                                •
+                                    From the document review and anecdotal feedback, a clear HR strategy with actionable items is not currently in place
+                                    “Workforce Futures” was developed in 2013 to address this, but has not been executed consistently and is not reflected in HR’s organizational
+                                    structure
+
+                                •   Leadership development is a key enabler of the City’s strategic goal of Continuous Improvement
+
+   1      Leadership
+          Development
+                                •
+                                •
+                                    It is a customer priority, and was identified as an area of weakness by both the HR department and its customers
+                                    While work is being done by HR to implement a leadership development program, a systematic program which supports the City’s strategic
+                                    goals is not in place, particularly at the director level and above
+
+                                •   Performance management was identified as the second top priority for customers
+                                •   It has a relatively large maturity gap (1.7/4) and is an area in which HR has identified they need to excel
+
+  3       Performance
+          Management
+                                •   The current performance management system does not always result in appropriate corrective action with employees who are not performing.
+                                    It does not encourage a culture of continuous improvement that is associated with giving constructive and honest feedback, as customers
+                                    perceive there are negative repercussions for providing constructive feedback
+                                •   It is not performed consistently across the organization (vertically and horizontally), and seldom for senior employees
+
+                                •   Talent acquisition is an area with a large maturity gap. It was identified by customers as a top priority, and by HR as an area in which the City
+                                    needs to excel
+  4       Talent
+          Acquisition
+                                •   The City hires hundreds of new employees each year (approximately 20% of their total headcount), but does not have recruitment specialists,
+                                    an effective applicant tracking or resume filtering system, and does not follow consistent processes for talent acquisition across the
+                                    organization
+
+                                •   The City does not follow workforce planning practices that would allow them to respond to changing organizational and workforce priorities
+  5       Workforce
+          Planning
+                                •   Workforce planning is a high priority for customers and potential blind spot for HR, as the results of the maturity assessment indicated a
+                                    relatively high current state maturity
+
+                                •   Succession planning for critical positions is a key success driver for the City’s strategic goal of continuous improvement, but it has not been
+  5       Succession
+          Planning
+                                •
+                                    fully deployed
+                                    Succession planning is a priority for customers, and was identified as an area with a low current state maturity and large maturity gap by HR
+
+ *From the data analysis (ranked by priority and maturity gap), Employee Engagement was highlighted as a top 6 priority area. However, HR has recently made progress in this area and has indicated
+ that it is not a priority for this engagement.
+                                                                                                                                                                                    February 2018
+PwC City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                                              21
+Phase 2: HR Strategy and Roadmap
+
+A. HR Strategy and Roadmap approach
+
+B. Outcomes: HR Strategy
+
+C. Outcomes: HR Roadmap
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        22
+HR Strategy and Roadmap approach
+ PwC used a best practice approach including reference documents, tools and templates, and provided training to the City’s HR
+ specialists to facilitate the development of an HR Strategy and Roadmap. The approach shown was carried out over a period of 6
+ weeks and consisted of four main steps.
+
+
+                                                                         Phase 2
+
+                     1                                2                                     3                                    4
+       Develop HR vision, focus                                                  Develop roadmaps for focus            Finalize HR Strategy &
+                                          HR validation workshop
+      areas, initiatives, and KPIs                                                         areas                              Roadmap
+
+
+         November 9 - 30                  November 30                     November 30 - December 11 November 30 – December 31
+
+
+       Develop HR Vision,              HR validation workshop                     Develop roadmaps for                Finalize HR Strategy &
+      mission, focus areas,                                                            focus areas                           Roadmap
+      initiatives, and KPIs
+                                          • Each HR/LR project team
+                                            presents their findings to                                            •    PwC and HR/LR project teams
+  • Train teams of HR/LR employees
+                                            the rest of the HR team,                                                   will present the HR Strategy &
+    on the development of an HR
+                                            and aligns on the                                                          Roadmap back to HR for
+    vision and initiatives and KPIs
+                                            Roadmap elements and                                                       feedback
+    for the key focus areas
+                                            approach
+                                                                                                                  •    Incorporate feedback and
+  • HR/LR teams develop the vision                                                                                     submit final HR Strategy &
+    statement and initiatives and                                                                                      Roadmap and final report to
+    KPIs for the key focus areas                                                                                       HR
+                                                                             •    HR/LR project teams
+  • PwC will provide advisory                                                     assigned to the focus areas
+    support, tools, templates, and                                                develop a roadmap for each
+    best practice examples as needed                                              of the identified initiatives
+
+                                                                             •    PwC will provide advisory
+                                                                                  support, tools, templates,
+                                                                                  and best practice examples
+                                                                                  as needed
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                          February 2018
+PricewaterhouseCoopers LLP                                                                                                                        23
+Outcomes: HR Strategy*
+A double-sided strategy placemat* was developed for the City of Saskatoon’s HR function to address the HR risk statement in the
+City’s Strategic Risk Register. Consideration was taken to select focus areas and initiatives that address the root cause of HR
+customer’s and City leadership’s concerns and priorities in order to directly respond to their needs. The HR Strategy is reflective of
+the City’s overall strategy and the Phase 1 findings and recommendations.
+
+
+
+
+ Overview
+
+  HR identified Talent Acquisition, Leadership Development, and Talent & Performance Management as the strategic focus areas in which
+  they hope to make a step change to address the HR risk statement. Goal statements, key initiatives, metrics, and support required from
+  other areas of the organization (HR or non-HR) were incorporated for each HR process. The processes identified by HR specialists in
+  “Our Services” are core foundational areas which are critical to the success of the HR Strategy execution and the HR function as a whole.
+  While a step change is expected in the focus areas, ongoing initiatives and progress should continue in the other foundational areas.
+
+
+
+
+*Note: While the HR Strategy is a separate deliverable, a full-size sample of the HR Strategy is provided in Appendix II.
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                  February 2018
+PwC                                                                                                                                       24
+Outcomes: HR Roadmap
+An HR Roadmap was developed to provide HR with a clear, executable path from current to future state. The simplified design of
+the HR Strategy and Roadmap equip HR specialists with tools that can be used to effectively communicate how HR is addressing
+customer needs to any leaders or employees in the organization.
+
+
+
+ Overview
+
+  A 12 month and 3 – 5 year Roadmap were developed to capture the immediate and longer-term business priorities, using a new and more
+  structured approach to planning and project execution. To plan the roll out of key initiatives for 2018, HR specialists were provided
+  guidance and a template utilizing PwC’s Transform FrameworkTM. A 3 – 5 year roadmap was developed to show the initiatives HR will
+  action to achieve the HR vision.
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                             February 2018
+PwC                                                                                                                                  25
+Recommendations moving forward
+for the City’s HR function
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        26
+Recommendations moving forward for the City’s HR function
+Conclusions and recommended actions for the City of Saskatoon’s HR function
+ Given our assessment results and validation of findings with HR, we have made some conclusions to arrive at a set of
+ recommended actions to enable successful execution of the strategy and subsequent HR Transformation.
+
+                   HR Strategy execution                                               Critical next steps for successful HR Transformation
+
+
+                                                                                 @
+
+
+              Historically HR has struggled with              The lack of integrated technology           The HR’s organizational structure             The City’s business leaders are
+              successful project execution and                and lack of standardized processes          has not evolved in a systematic way           looking for HR to be a more
+              change management. In particular,               is resulting in more time spent on          to support HR service delivery or             strategic partner, bringing insights
+              lack of a project governance structure,         reactionary, transactional                  execute the HR Strategy, resulting in         and perspective that they may not
+   Theme      effective change communications, and            activities. This leaves less time for the   work silos and blurring of responsibilities   have to solve important issues and
+              effective business cases results in a lack of   HR function to action on strategic HR       across jobs and departments.                  add more value. This can result in HR
+              understanding and support for HR                priorities and coach the business on                                                      not being consulted for decision-making
+              initiatives in the organization.                talent solutions.                                                                         where HR expertise could add value.
+
+
+              1. Implement a governance structure for         4. Review areas of the new strategy that    6. Review inefficiencies of current           7. Identify key skills and capabilities for
+              project delivery across all HR processes.       can be enabled by the upcoming              organizational structure and design new       HR to be a credible and effective partner
+                                                              technology implementation; plan and         model to align with the new strategy, as      to the business. Conduct skills and
+              2. Upskill employees on change
+                                                              integrate the new system accordingly        well as people and processes, to best         capabilities gap analysis with current HR
+              management and project management,
+  Actions     including business case development.            5. Continue efforts to review core HR       deliver to the priorities of HR and their     specialists and develop plan to close gaps.
+                                                              processes to streamline, improve and        customers.
+              3. Update change project and change
+                                                              document processes.
+              management processes, tools, and
+              templates to enable new skills.
+
+
+
+              1.   Clarity, understanding, and                 1.   Lower HR costs                        1.   Improved productivity and                1.   Increased relevance and
+                   improved support for HR                     2. Increased operational                        operational efficiencies                      competence to support the
+                   initiatives                                    efficiencies that frees up time         2. Clarity around roles and                        business with strategic goals
+Benefits      2. Empowered and upskilled HR                       to deliver high value HR                   responsibilities                                and priorities
+                 specialists                                      activities                                                                            2. Improved service and value is
+of action                                                                                                 3. Alignment and prioritization of
+                                                                                                                                                           delivered to the business
+              3. Through effective project                     3. Higher employee satisfaction               work activities based on
+                 management and prioritization                 4. Empowers HR function to be                 supporting strategic goals                 3. Higher engagement within the
+                 of initiatives, capacity is freed                more agile and strategic                4. Right capabilities in the right               HR division.
+                 to focus more on proactive and                   (data-driven solution)                     place to better meet client
+                 strategic initiatives                                                                       needs
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                                   February 2018
+PwC                                                                                                                                                                                        27
+Additional detail on the
+recommendations
+A. Recommendations for HR Strategy execution
+
+B. Recommended critical next steps for successful HR Transformation
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        28
+A. Recommendations for HR Strategy
+execution
+i.       Recommended project governance and cadence
+
+ii.      Suggested agenda items by stakeholder group
+
+iii. Recommended prioritization framework for new project requests
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        29
+Ai. Recommended project governance and cadence
+
+Sample Program Governance Structure                             Suggested cadence
+
+
+               City Leadership                                  City Leadership          Quarterly
+
+
+
+
+                   HR Project
+                 Steering Team
+                                                                  HR Project             Monthly
+                                                                Steering Team
+
+    HR Project Delivery Teams
+                                              Talent and
+       Talent             Leadership
+     Acquisition         Development
+                                             Performance         HR Project              Weekly/
+                                             Management                                  Biweekly
+                                                                Delivery Teams
+    Diversity and           Labour            Health and
+     Inclusion             Relations            Safety
+
+              HR Foundational Competencies
+
+                                                                                            As
+                                                                  Customers              Required
+
+
+                     Customers
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                       February 2018
+PwC                                                                                            30
+Aii. Suggested agenda items by stakeholder group
+                                       HR Project Steering      HR Project Delivery
+    City Leadership                                                                           Customers*
+                                             Team                    Teams
+
+
+
+
+  Keep informed and                 Keep informed, consult,           Champion             Keep informed,
+    obtain buy-in                    and actively engage                                 consult, and validate
+
+
+  Agenda items:                       Agenda items:             Agenda items:            Agenda items:
+  • Reinforce project                 • Consolidated weekly     • Team successes and     • Reinforce project vision
+    vision and goals                    team updates,             recognition              and business case
+                                        stakeholder feedback,                            • Consult and solicit
+  • Consolidated status                                         • Announcements
+                                        and next steps                                     feedback
+    updates, stakeholder
+                                                                • Daily/weekly focus
+    feedback, and next                • Project KPIs and                                 • Validate project
+    steps                               success                 • Planning, deadlines,     deliverables
+                                                                  and out of office
+  • Project KPIs and                  • Risks and issues,                                • Consolidated, customer-
+    successes                           support/resourcing      • KPI tracking             focused status updates
+                                        required                                         • Updates on how
+  • Budget requirements                                         • Risks and issues
+    and business case                 • Intake and decision-                               customer feedback has
+                                                                • Customer feedback
+                                        making for new                                     been tracked and
+  • Obtain commitment                                           • Resourcing, team         implemented
+                                        initiatives and asks
+    and drive
+                                        from the business         skills, and training   *Note: Level of
+    accountability for
+                                                                  requirements           engagement will vary by
+    execution                                                                            project & customer
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                          February 2018
+PwC                                                                                                               31
+Aiii. Recommended prioritization framework for new
+project requests
+                Filters for prioritizing new initiatives or asks from the organization
+                          1                      2                  3                   4      Are we
+                              Does it clearly      Is it a known          Does the          comfortable
+                               and directly         need within         current team        with trading
+  Full List of                 link to City’s            the               have the           off other      “Short List” of
+Potential Work                   ability to        organization         capability to         activities       Prioritized
+    Areas                       execute the         with a clear          address it        underway in         Actions
+                                 strategy?        path to action?       successfully?       favor of this
+                                                                                                one?
+
+
+
+
+                                 If not,                If not,            If not,           If not,
+                              deprioritize or    deprioritize unless deprioritize or     deprioritize or
+                                abandon                there is a   consider leveraging solicit additional
+                                                     compelling      external support internal resources
+                                                 “burning platform” for the select few to support effort
+                                                   for sponsorship     critical issues
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                    February 2018
+PwC                                                                                                                         32
+B. Recommended critical next steps
+for successful HR Transformation
+i.       Integrate an HR system to support the strategy
+
+ii.      Conduct a detailed review of core HR processes
+
+iii. Design and implement HR organizational structure
+
+iv. Develop key skills and capabilities
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        33
+B. Recommended critical next steps for successful HR
+Transformation
+Failing to execute the critical next steps after developing an HR Strategy within a reasonable time frame can lead to subsequent project
+failures, inefficiencies due to outdated processes and disjointed interaction points with customers, disproportionate focus on
+transactional rather than strategic activities, and unclear responsibilities for HR specialists and customers
+
+
+                                                               The City of Saskatoon’s journey through                            HR Transformation
+                                                                         HR Transformation                                            Checklist
+                                                                                          City of Saskatoon
+•   The HR function now has an HR
+    Strategy that is led by the City’s
+                                                                                                                                  √
+                                                                         In 2030, Saskatoon is a world class city with a proud
+    overall strategy and business
+    objectives, and customer priorities
+                                            1    The City’s Strategy     history of self-reliance, innovation, stewardship and
+                                                                                           cultural diversity…
+                                                                                                                                        Complete
+
+•   To achieve success in the City’s
+    journey through HR
+    Transformation informed by the
+    new HR Strategy, it is vital to align
+    HR’s structure, process, and
+                                            2      The City’s HR
+                                                     Strategy
+                                                                       Our people matter. Human Resources is a trusted partner,
+                                                                       providing expert guidance to support a workplace that is
+                                                                                  healthy, inclusive and productive.
+                                                                                                                                  √     Complete
+
+    people to the strategy
+
+•   From the HR strategy flows a
+
+                                                                                                                                  √
+    number of critical next steps:                                                                                   Talent &
+
+    •   Service Delivery Model &
+                                            3      HR Priorities
+                                                                          Talent
+                                                                        Acquisition
+                                                                                              Leadership
+                                                                                             Development
+                                                                                                                   Performance
+                                                                                                                   Management
+                                                                                                                                        Complete
+
+        Org Structure
+
+    •   Technology enablement
+                                                Service Delivery                                                                      Recommended
+    •   Process
+    •   People & Capabilities
+                                            4    Model & Org
+                                                   Structure
+                                                                       Process
+                                                                                             People &
+                                                                                            Capabilities
+                                                                                                                   Technology     !      critical
+                                                                                                                                        next steps
+    •   Measurement & Analytics                                           Measurement & Analytics
+    •   Culture & Behaviour change          5                                                                                         Longer-term
+                                                                         Culture & Behaviour change                                    initiatives
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                           February 2018
+PwC                                                                                                                                                34
+Bi. Use the HR Strategy to inform the design and
+implementation of a new HR organizational structure
+A well designed HR structure informed by the new HR Strategy will enable HR to increase productivity and efficiency on high-value work
+activities that support the City's business priorities. The organizational design will inform the design of an HR service delivery model.
+
+Designing an organization structure that is 'fit for growth'. The current state of the HR function has evolved over time and at times around the people
+rather than an HR Strategy. The result of this are (1) narrow spans of control (2) cumbersome and disjointed work flows (3) confusing reporting structures and (4)
+departmental silos. As the City undergoes upcoming changes while implementing the HR Strategy under new City leadership, it is imperative that the HR function
+is organized in the most efficient, agile and productive way to support the organization and lead organizational change.
+A high-level methodology can be used to guide the organizational design efforts.
+                  1. Assess                                   2. Design                                3. Construct                         4. Implement & review
+
+  A. Review HR strategy and understand        A. Design high level ‘to-be’ options with   A. Undertake change impact                 A. Execute implementation plan and
+     organization/structural implications        supporting business case.                   assessment.                                embed activities into the
+     required to deliver the strategy.           (Organization structure and team         B. Design and develop implementation          organization.
+  B. Develop design principles for the           level responsibilities). Ensure input       plan to include:                        B. Undertake review meetings after 4-6
+     desired HR function.                        from any process or systems                                                            weeks of completion and evaluate
+                                                 changes.                                     • Organization design activities
+  C. Baseline current HR function to                                                                                                    the effectiveness of the changed
+                                              B. Review capability gap between ‘as-is’        • Training & capability                   organization.
+     required level of detail (including
+     assessing current capabilities and          and ‘to-be’ options and develop              • Employee relations                   C. Complete ongoing review of
+     skills).                                    strategy to address gap.                     • Communications &                        organization/structure implications
+  D. Identify constraints and other           C. Evaluate and select preferred option.          engagement                              on evolving HR strategies.
+     implications of making                   D. Undertake detailed design (Full
+     organizational changes.                     organization charts including
+  E. Agree evaluation criteria for options       transition, staff numbers,
+     assessment.                                 governance model, working groups,
+                                                 meeting schedules etc).
+
+Developing a set of design principles as a criteria to guide the 'to-be' organizational structure is important. These design principles should be
+created with HR service delivery model design principles in mind. The following design principles list can be used as a starting point for the City.
+1. Enable the new HR Strategy. Does the design allocate sufficient management attention to the organization's strategic objectives and key operating priorities?
+2. Leverage people. What does the design require of the workforce and will they be able to deliver the desired level of performance?
+3. Contain costs. Does the design support the funding of positions based on strategic relevance of the role/work to the organization?
+4. Operate within constraints. Does the design take account of new, or existing constraints? (e.g. financial, regulation, technology, culture)
+5. Eliminate difficult links. Do 'difficult links' exist within the HR function or between HR and other departments in the company?
+6. Optimize hierarchy. Is it clear how each level of hierarchy adds value to the layers below it?
+7. Clarify decision rights & responsibilities and strengthen accountability. Are critical decisions being made in the correct unit and at the right level?
+8. Improve innovation & flexibility. Is the design flexible enough to adapt to future changes or innovate better working practices?
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                February 2018
+PwC                                                                                                                                                                     35
+Bii. Integrate the HR System to support the HR Strategy
+The City is undertaking an initiative to implement an integrated HR System (HRIS). It is important that HR revisit the system
+architecture and capabilities to align them in a manner that enables the new HR Strategy, and integrate the HRIS to align accordingly.
+An integrated end-to-end technology platform can free up time for the City’s HR function to prioritize higher value HR activities by
+eliminating unnecessary transactions and enabling the use of self service for employees at all levels.
+
+
+If action is not taken to integrate HR systems to support the new strategy,                                         Figure 1) The City's ‘current-state’ HR Systems
+inefficiencies within the HR function will remain unresolved.
+                                                                                                                                    Time entry               Payroll
+
+                                  Multiple systems are integrated with custom integrations;
+1. Disparate systems
+                                  disconnected functionality (refer to figure 1).
+
+                                  Current processes include a mix of Excel/Word/Paper tasks;                                                     Legacy
+2. Manual processes               limited workflows; difficult to report; limited audit trail (e.g.
+                                  employee processing)
+                                                                                                                                Talent
+                                                                                                                                                               Learning
+                                                                                                                              Management
+3. Limited visibility into        Difficult to get an accurate view into workforce costs, quality, and
+   workforce costs                capabilities; labor-intensive reporting, dashboards, and analytics                                         Recruitment
+
+4. Limited organizational         Challenging to make organizational changes quickly and
+   agility                        efficiently; slower integration speeds
+                                                                                                                                                   Data
+                                                                                                                                                 warehouse
+
+The use of automation and self service complements the Business Partner
+Service Delivery model and has other additional benefits1. With less manual and                               Some companies are early adopters in using technology
+transactional activities, HR can devote more time to high value activities while improving                                     to transform HR.
+service to the business.
+                                                                                                                         Case Study1 – 'At a glance'
+                                                                                                             Goals: Achieve the strategic priority to be the place to work by
+         22%                              26     %                              48%                          improving the overall employee experience via technology such as
+                                                                                                             employee self-service and manager self service tools, and enhancing
+                                                                                                             transparency in HR by moving away from email and spreadsheet based
+                                                                                                             transactions.
+    Business managers            HR costs can be 26% less               Leveraging self service              Strategy: Integrated an HR technology solution as the foundation for
+  spend 22% less time on         when a single HRIS with             technology can help decrease            an overall HR transformation project and HR process redesign.
+     administrative              standardized processes is            48% fewer transactions
+   activities when they               implemented.                                                           Outcome: A flexible cloud HR platform as a central, automated hub for
+                                                                            per employee.
+     have self service.                                                                                      all personnel transactions; the ability for employees and managers to
+                                                                            1. Source: SAP success factors   access and change personal information; and an end-to-end, hire-to-
+                                                                                                             retire view of an employee life cycle.
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                          February 2018
+PwC                                                                                                                                                                               36
+Biii. Accelerate efforts to improve core HR processes
+The City has stood up a core Organizational Performance team within the Employee Experience and Performance division. To promote
+successful execution of the new HR Strategy both internally to HR and externally for the organization, it is recommended to increase
+focus on HR processes for the near future. Documenting, standardizing and improving core HR processes can streamline key work
+activities to drive efficiencies and serve as a baseline for achieving a successful HR transformation.
+
+Process mapping and process improvement is an ongoing procedure. Process maps are a detailed, structured, and easy-to-use solution to formally
+review and document core processes. Currently, the HR function is not documenting or adhering to most core HR processes, resulting in potential inefficiencies
+such as disjointed integration points, repetition and overlap of work, unclear responsibilities for HR specialists and customers, and multiple owners of the same
+work process. As a best practice, the HR function should accelerate the mapping and documenting core HR processes for ongoing improvement as change occurs.
+
+
+
+            High-level Process Mapping Methodology                                                                                                         Sample Core HR Processes
+
+5                                                1
+    Review the process maps                                                             • Talent acquisition (internal                                                                                                                        • Succession planning
+                                                  Outline the current process
+    with key stakeholders and
+                                                   under review, including                & external)
+    incorporate feedback for
+                                                   parties involved and any
+                                                                                                                                                                                                                                              • Investigations
+     improvement. Ongoing                                                               • Onboarding
+                                                   resources that are used.                                                                                                                                                                   • Employee mobility
+     review recommended as
+          changes occur.                                                                • Performance reviews                                                                                                                                   (promotions/transfers)
+                                                                                        • Involuntary terminations
+
+4                                                    2
+        Develop control                                                                    Scenario 2: annual performance reviews
+
+                                                       Use the outlined current-
+ measures to confirm that                                                                     Business leader
+
+
+                                                     state process to identify and
+                                                                                                                                  Set annual goals                          Mid-year reviews     Conduct annual
+                                                                                                                                                                                                                   Update HRIS with
+                                                                                                                                  with staff, guide                           and ad hoc          performance
+
+                                                                                             (people manager)
+                                                                                                                                                                                                                   review outcomes
+                                                                                                                                   entry in HRIS                               coaching             reviews
+
+
+
+   staff are following the
+                                                       document existing gaps                Business
+
+
+
+defined process. Document                                                                  administrator
+                                                                                            (e.g. BSM)
+
+
+                                                     and/or improvement areas.
+feedback for improvement.                                                                    HR Business
+
+                                                                                              Partner
+                                                                                                                                                                             Support mid-year
+                                                                                                                                                                            reviews and ad hoc
+                                                                                                                                                                                 coaching
+                                                                                                                                                                                                 Support annual
+                                                                                                                                                                                                    reviews
+
+
+
+
+                                                                                           HR Specialist,              Input:       Communicate                                                                   Report to business/
+                                                                                                                    Performance   program timelines                                                                HR leadership and
+                                                                                              Talent                management    and requirements                                                                HR Specialist, Comp
+                                                                                                                                                                                                                                        End
+
+                                                                                           Management
+                                                                                                                      program        to business                                                                         & Ben
+
+
+
+
+                                                                                                 HR Administrator
+                                                                                                                                                         Support goal
+                                                                                                                                                      submission in HRIS,
+                                                                                                                                                          as required
+
+
+
+
+                         3
+                            Produce process maps for
+                            the desired-state process
+                            with user input to ensure
+                           the process maps are user-
+                                    friendly.
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                                                                                                                    February 2018
+PwC                                                                                                                                                                                                                                                                         37
+Biv. Develop key skills and capabilities
+Key roles in the HR function should be equipped with skills and capabilities to advise it’s customers, lead change and drive the
+City's strategic priorities.
+
+Re-skilling the HR function is imperative. As the
+organizational structure and service delivery model
+evolve to align with the strategy and the organization
+looks to HR to help execute strategies and implement
+change beyond the capacity of executing day-to-day core
+HR services, key roles within the HR function must
+evolve their skills and capabilities.
+
+
+HR Consultants are a ‘critical segment’ within HR. The HR Consultant role is designed to be ‘the face of HR’ to the business. Designed as HR’s
+main point of contact for the organization, HR Consultants build credibility with the customers they service and facilitate a two-way flow of information
+and services between HR and the organization. Leading organizations that have strong incumbents in HR Consultant roles have found higher rates of
+internal client satisfaction of HR1. The expectations for HR Consultants have increased over time; HR Consultants that drive real, business value
+embody the following competencies:
+
+                     Core competencies                                            Organization enabling competencies                         Delivery enabling competencies
+
+ • Strategic positioners have and apply knowledge                             • Culture & change champions are able to make             • Technology and media integrators use
+   of the business context and strategy                                         change happen and to weave change initiatives into        technology and social media to create and drive high
+                                                                                culture change                                            performing organizations
+ • Credible activists have relationships of trust and
+   influence with key people in the organization                              • Human capital curators can manage the flow of           • Analytics designers and interpreters are adept
+                                                                                talent by developing people and leaders, driving          at using analytics to improve decision making
+ • Paradox navigators have the ability to navigate to
+                                                                                individual performance, and building technical talent
+   many embedded tensions in the organization’s                                                                                         • Compliance managers confidently manage the
+   operations                                                                 • Total rewards stewards manage employee well-              processes related to compliance by following
+                                                                                being through financial and non-financial rewards         regulatory guidelines
+
+                                                                                                                                        Sample skill/capability dashboard
+Conducting a learning needs assessment and capabilities mapping exercise. Conducting a
+learning needs assessment after implementing a new organizational structure and service delivery
+model can identify skills/capability gaps and provide data to map the HR function’s capabilities in a
+dashboard.
+1. Source: The Conference Board of Canada study on HRBPs
+2. Source: The RBL Group and the Ross School of Business at the University of Michigan, HR Competency Study
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                                                                                February 2018
+PwC                                                                                                                                                                                     38
+Next steps
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        39
+Next steps
+Recommended completion by the end of March, 2018
+This report has set out the results from PwC’s independent HR Function ‘Health Check’ and development of an HR
+Strategy and Roadmap, and has outlined recommendations for the City’s HR function moving forward. There are some
+immediate next steps recommended to align key stakeholders on the findings and recommendations before executing
+on the HR Strategy and Roadmap.
+
+
+
+  1      Submit and review draft final report with Kim Matheson, Director, Employee            Completed in January 2018
+         Experience and Performance, Marno McInnes, Director, Strategic Negotiations,
+         Total Rewards, Workforce Analytics, and Jeff Jorgenson GM, Corporate
+         Performance. Incorporate feedback as necessary.
+
+  2      Share the findings from the final report with the SPC on Finance and key leadership   Completed in February 2018
+         from the business. Gather any additional feedback and align on next steps of
+         implementing the initiatives laid out in the HR Strategy and Roadmap.
+
+  3      Integrate feedback into the HR Strategy and Roadmap, implement a governance           March/Ongoing
+         structure for HR Strategy and Roadmap execution, initiate recommended change
+         management activities, and initiate strategy execution.
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                  February 2018
+PwC                                                                                                                       40
+Appendix I
+Additional detail referenced in the report
+Appendix 1A – Description of HR processes
+Appendix 1B – Voice of the customer results
+Appendix 1C - HR maturity diagnostic results
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        41
+Appendix A: Description of HR processes
+
+HR Process        Description                                   HR Process    Description
+
+                  A. Identify and manage competencies                         A. Manage employee engagement
+                  B. Review talent                                            B. Manage employee relations
+                  C. Identify and manage employer brand                       C. Design compensation
+1. Talent
+                  D. Partner with the business                  5. Talent     D. Deliver compensation
+strategy
+                  E. Interact with the board and CEO            retention     E. Design benefits
+                  F. Build HR strategic plans                                 F. Deliver benefits
+                  G. Identify and manage talent analytics                     G. Build total rewards strategy
+                                                                              H. Compensate executives
+                  A. Review talent
+                  B. Develop a workforce plan
+2. Talent         C. Source talent                                            A. Measure talent analytics
+acquisition       D. Assess and hire talent                     7. People,    B. Manage HR technology
+                  E. Acquire critical talent segments           Processes &   C. Manage HR processes
+                  F. Recruit executives                         Systems       D. Manage HR service delivery
+                                                                              E. Manage communications
+                  A. Analyze L&D needs and investments
+                  B. Design and build L&D solutions
+3. Talent         C. Implement L&D solutions
+development       D. Develop critical talent segments
+                  E. Develop leaders
+                  F. Manage employee performance
+
+
+                  A. Manage mobility and career paths
+4. Talent         B. Manage succession
+deployment        C. Manage high potential employees
+                  D. Manage diversity and inclusion
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                   February 2018
+PwC                                                                                                                        42
+Appendix B: Voice of the customer results
+In focus groups, the City’s business leaders were asked how well they think HR performs in the
+following HR areas on scale from 1 to 4, and what their priority for change is on a scale from 1 to 4
+
+ Voice of the Customer Feedback
+                                                                Current
+                           HR Process                                      Target Maturity Maturity Gap   Priority
+                                                                Maturity
+Talent Strategy                           Talent Strategy         1.5           3.0            1.5           2.7
+Attract                                Workforce Planning         1.1           3.2            2.1           3.2
+Attract                                 Talent Acquisition        1.7           3.3            1.6           3.3
+Attract                                     Diversity             2.1           3.1            1.0           2.4
+Develop                             Learning & Development        2.2           3.5            1.3           2.9
+Develop                            Performance Management         1.7           3.3            1.5           3.4
+Develop                             Leadership Development        1.8           3.5            1.7           3.4
+Retain                               Rewards & Recognition        1.3           3.0            1.7           3.1
+                                   Collaboration & Knowledge
+Retain                                                            1.4           3.0            1.6           2.3
+                                          Management
+Retain                                Employee Engagement         1.3           3.3            2.0           3.0
+Deploy                                 Succession Planning        1.1           3.1            1.9           3.2
+Deploy                                 Cycles of Experience       1.2           2.6            1.4           2.3
+People, Processes & Systems              Business Impact          1.1           2.3            1.1           1.5
+People, Processes & Systems            HR Service Delivery        1.9           3.5            1.5           2.8
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                             February 2018
+PwC                                                                                                                  43
+Appendix C: HR maturity diagnostic results
+In focus groups, the City’s business leaders were asked how well they think HR performs in the
+following HR areas on scale from 1 to 4
+
+ Maturity Diagnostic Results
+
+                                HR Process                              Current Maturity Target Maturity   Maturity Gap
+
+          Talent Strategy                         Talent Strategy             1.3              2.8             1.5
+
+               Attract                         Workforce Planning             1.5              3.0             1.5
+               Attract                          Talent Acquisition            1.2              3.3             2.1
+               Attract                              Diversity                 2.0              3.4             1.4
+              Develop                       Learning & Development            1.7              2.9             1.2
+
+              Develop                      Performance Management             1.5              3.3             1.7
+
+              Develop                       Leadership Development            1.5              3.2             1.8
+
+               Retain                        Rewards & Recognition            1.0              2.8             1.8
+
+               Retain                       Knowledge Management              1.4              2.9             1.5
+
+               Retain                        Employee Engagement              1.2              3.3             2.1
+               Deploy                          Succession Planning            1.0              2.9             1.9
+               Deploy                          Cycles of Experience           1.1              2.8             1.7
+  People, Processes & Systems             People, Processes & Systems         1.3              3.0             1.7
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report                                                February 2018
+PwC                                                                                                                     44
+Appendix II
+HR Strategy and Roadmap
+
+
+
+
+City of Saskatoon – HR Function ‘Health Check’ | Final Report   February 2018
+PwC                                                                        45
+                                      City of Saskatoon: HR 2022
+
+
+                                                                                                 “
+                                                       Our vision
+
+        “     Our people matter. Human Resources is a trusted partner, providing expert guidance to
+                          support a workplace that is healthy, inclusive and productive.
+
+
+                                                       Our focus
+        Talent Acquisition                         Leadership Development                Talent & Performance Management
+We are an employer of choice. We               Our leaders are trusted role               We connect with our People. We
+attract and build a high performing            models. We inspire others to                engage employees to optimize
+     and inclusive workforce.                   achieve their full potential.                      performance.
+
+
+                                                     Our services
+
+
+
+ Organizational    Diversity and        Health &          Labour         Total Rewards         HRIS          Workforce
+ Development         Inclusion           Safety          Relations                                           Analytics
+                                                                         City of Saskatoon: HR 2022
+  Our focus                                                               Key initiatives                                                              Metrics                                                             Support
+                                                                                                                                              • Survey Data (annual and pulse
+                                                                                                                                                surveys)
+                                                            • Implement an Applicant Tracking System.                                                                                                                     • Funding for technology
+  Talent                                                                                                                                      • Recruitment cycle time
+                                                            • Establish consistent recruitment service                                                                                                                    • Consistent resources for
+                                                                                                                                              • Number of diversity candidates
+
+
+
+
+              To capitalize on this advantage we need to…
+                                                              model; including competency-based                                                                                                                             Seasonal Recruitment
+Acquisition                                                   recruitment and selection process for
+                                                                                                                                                applying versus amount of qualified
+                                                                                                                                                                                                                          • Communications
+
+
+
+
+                                                                                                          We will know we are winning when…                                           We will know we are winning when…
+                                                                                                                                                diversity candidates
+                                                              managers, directors and general managers.
+                                                                                                                                              • Website visits-google analytics
+                                                            • Develop Corporate Onboarding Program
+
+
+                                                            • Develop Balanced Scorecard (City Manager,
+                                                              GM & Director Level)                                                                                                                                        • LMS/IT Support
+                                                            • Implement and train on competency                                                                                                                           • Personnel Subcommittee of
+ Leadership                                                   framework (City Manager, GM & Director
+                                                                                                                                              • Balanced Scorecard metrics
+                                                                                                                                                                                                                            Council and City Manager buy
+                                                                                                                                              • Engagement Scores
+                                                              level)                                                                                                                                                        in to Balanced Scorecard
+Development                                                 • Implement a executive coaching and
+                                                                                                                                              • Number of IDP’s completed
+                                                                                                                                                                                                                            approach.
+                                                              mentoring program for City Manager and                                                                                                                      • Communications
+                                                              General Managers.
+
+
+
+                                                                                                                                              • Number of IDP’s completed on time
+                                                            • Implement and train on competency
+                                                                                                                                              • Percentage of managers who have
+  Talent &                                                    framework (ESA/SCMMA employees)
+                                                                                                                                                received Competency Training
+                                                            • Onboarding resource for new                                                                                                                                 • LMS/IT Support
+Performance                                                   Managers/Supervisors
+                                                                                                                                              • Engagement Scores
+                                                                                                                                                                                                                          • Communications
+                                                                                                                                              • New Hire/Exit Interview results
+Management                                                  • Implement and train on IDP’s (all forms)
+                                                                                                                                              • Percentage of managers who have
+                                                            • Transition to electronic forms
+                                                                                                                                                received IDP Training
+                                    City of Saskatoon: HR 2022
+Our focus                                                     2018 strategic roadmap
+                      Jan                 Mar                    Apr                       Jun                       Aug                    Oct                     Dec
+
+                                                                                                                                     Operate &
+                                          Assess              Design                Construct                Implement
+              Onboarding Program                                                                                                      Review
+
+  Talent      Recruitment Process
+                                           Assess              Design                Construct                     Implement
+              and Competency
+Acquisition   Framework
+              Applicant Tracking                                           Assess                 Design               Construct                   Implement
+              System
+
+              Competency Framework
+              (GM/Director)                        Assess                  Design                                  Construct                            Implement
+
+ Leadership   Executive mentoring/
+                                                   Assess                 Design                 Construct               Implement
+                                                                                                                                                 Operate &
+              coaching program CM/GM                                                                                                              Review
+Development
+              Balanced scorecard CM/                                                                                                             Operate &
+              GM/Directors                         Assess                 Design                Construct                Implement                Review
+
+              Competency Framework                                                                                                               Operate &
+                                                   Assess              Design                   Construct              Implement
+              (ESA/SCMMA)                                                                                                                         Review
+  Talent &    Onboarding resource                  Assess                  Design                    Construct                 Implement
+                                                                                                                                                     Operate &
+              managers/supervisors                                                                                                                    Review
+Performance                                                                                                                                 Operate &
+              IDPs (implement/training)      Assess              Design                  Construct                  Implement
+Management                                                                                                                                   Review
+
+              Electronic IDPs                                                                                                                           Operate &
+                                                     Assess                     Design                 Construct                Implement
+                                                                                                                                                         Review
+                                                City of Saskatoon: HR 2022
+                                                       3 – 5 year strategic roadmap
+
+                       Foundation (year 1)                               Functional Excellence (1 - 3 years)                                Optimization (3 - 5 years)
+                                                                                                                                                                          Target
+                                                                            Establish a referral                                  Determine Service
+                Applicant Tracking             Develop Corp                      program                                          Level Agreements                         State
+                     System                 Onboarding Program
+
+  Talent
+                                                                                                          Diversity
+                                                                                                        requirements                                              Implement
+                                                                                                    /recruitment process                                          Supporting
+                                                                   Refresh Employer                                                                               Technology
+              JD Competencies for                                                                                                 Develop sustainment
+
+Acquisition
+                                                                         Brand
+                  Recruitment                                                                                                            plan
+                                                                                                    Resourcing plan for
+                                                                                                      training effort                                       Training &
+                     Establish Consistent
+                                                                                                                                                      Development beyond
+                     Recruitment Service                                 Establish link between
+                                                                                                                                                      traditional classroom
+                            Model                                          performance and                    Business case and
+                                                                        leadership development                     budget
+
+                                                         Establish leadership                                                          Mentoring Program
+                                                          development plan
+
+
+ Leadership
+                           Identify internal
+                         experts that provide
+                             quality L&D                                        Launch next level                                                          Onboarding Resource
+                                                                                 Supervisor 101                                                              (new mngr/sup)
+                                                                                                                          Electronic IDPs
+
+Development              Leadership competencies
+                       into position requirements/
+                        performance management
+                                                                                                                                             IDP Implementation
+
+     Current
+      State
+                              Leadership Development                                                      Talent & Performance Management
+

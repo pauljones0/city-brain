@@ -1,0 +1,790 @@
+AUDIT RECOMMENDATIONS STATUS UPDATE & FOLLOW UP
+              DASHBOARD – PHASE 2
+
+               As of September 30, 2022
+
+
+
+
+                                            Page 1 of 16
+                                                                                                                                                                        Appendix 1
+
+
+
+
+         AUDIT RECOMMENDATIONS IMPLEMENTATION                                                                    IN-PROGRESS RECOMMENDATIONS BY RISK RATING
+                   BY STATUS OVERVIEW
+        7; 6%                                                                                                                    2; 5%
+                                                                                                                                                                    10; 24%
+   16; 14%
+
+                                                               Fully Implemented & Closed
+
+
+
+                                                               Substantially Implemented
+
+
+
+                                                               Partially Implemented
+
+                                                                                                             29; 71%
+18; 15%
+                                                               Initial Stage / Not Started
+
+
+                                       76; 65%                                                                                   High    Medium   Low
+
+
+                    IMPLEMENTATION STATUS BY AUDIT                                                             KEY HIGH RISK IN-PROGRESS RECOMMENDATIONS BY
+                                                                                                                                   THEME
+              Road Maintenance Program           4       3 1
+                                                                                                                                                        WCB Benefits Governance
+               Snow and Ice Management                   13               2 1
+
+   Capital Planning & Budgeting, Life cycle…     5       2 1
+                                                                                                              Transit - Use of
+Multiyear Business Planning and Budgeting                            23                      1                 SpareBoards
+            Transit Resourcing/Scheduling            8           4    1
+                                                                                                                                                                Disability Assistance
+                          Saskatoon Land                       18                   2                                                                             Program Needs
+             Disability Assistance Program       5              10              6        3
+                                                                                                                                                                 Evaluation & Case
+                                                                                                         Transit -                                                 Management
+             WCB Benefits Administration         4                                                    Ridership Data
+                                                                                                         Tracking
+                                             0                  10                  20           30
+                                                                                                                                                        Disability Assistance
+         Fully Implemented/Closed                             Substantially Implemented                                                                  Program Culture &
+         Partially Implemented                                Initial Stage                                                                             Funding (Capability)
+         Not Started/Deferred
+
+
+
+
+                                                                                                                                                                                 Page 2 of 16
+                                                                                                                                                      Appendix 1
+
+
+
+
+             Summary of Fully Implemented and Closed Recommendations
+                                                                                                                                                                Risk
+#         Project                Theme                                              Recommendations Summary
+                                                                                                                                                               Rating
+1    Disability           Policies and           Update and align processes and forms to support framework, policy and accommodation process                    High
+     Assistance           Practices              manual.
+     Program
+2    Disability           Policies and           Develop a standard template for Health and Wellness Coordinators (HWC) to communicate                             High
+     Assistance           Practices              employee return-to-work restrictions to supervisors.
+     Program
+3    Disability           Policies and           Collaborate with employees and unions to work towards “one approach” to absenteeism across the                    High
+     Assistance           Practices              organization to improve consistency in collective agreement terms.
+     Program
+4    Disability           Employee &             Require HR involvement when absences reach five consecutive days. HRBP should support                             High
+     Assistance           Supervisors Training   supervisors in identifying employees needing to be referred to DAP at ten days.
+     Program              & Awareness
+5    Transit Resourcing   Dispatch Technology    Establish a long-range technology implementation plan for existing Trapeze modules.                               High
+     & Scheduling         usage and Training
+6    Transit Resourcing   Dispatch Technology    Appoint in-house Trapeze champions to assist the Transit staff in becoming well-oriented with the                 High
+     & Scheduling         usage and Training     system, particularly concerning currently available but underutilized modules.
+
+7    Snow & Ice           Safety & Security      Perform hazard risk assessments within City yards to ensure all risks are contained appropriately.                High
+     Management
+8    Snow & Ice           Safety & Security      Engineering should inspect City yard structures to ensure they are certified for their current usage              High
+     Management                                  and provide guidance on the impact of materials being exposed to weather elements and losing their
+                                                 effectiveness.
+9    Disability           Capability             Include a Responsibility Assignment Matrix within the Accommodation Processes manual. Clearly                 Medium
+     Assistance                                  identify responsibilities by each stage of the overall absenteeism process.
+     Program
+10   Saskatoon Land       Policies & Practices   Propose further definition to Section 3.4 to avoid the need for discretion to be exercised.                   Medium
+
+11   Saskatoon Land       Policies & Practices   Increase diligence in ensuring that City Council Policy C09-006 is adhered to regarding the                   Medium
+                                                 requirement to pay the minimum down payment of 13% of the purchase price, together with all
+                                                 applicable taxes, at the time of purchase.
+
+12   Saskatoon Land       Policies & Practices   Refine the internal procedure to avoid the need for discretion and to allow for a clear and formal            Medium
+                                                 record of decisions that have been made in the past.
+
+
+
+
+                                                                                                                                                              Page 3 of 16
+                                                                                                                                               Appendix 1
+
+
+
+
+            Summary of Fully Implemented and Closed Recommendations
+                                                                                                                                                         Risk
+#         Project            Theme                                              Recommendations Summary
+                                                                                                                                                        Rating
+13   Saskatoon Land   Policies & Practices   Discontinue the practice of allowing contractors to participate in lot draws based on telephone            Medium
+                                             conversations and emails, or alternatively require a more formal acknowledgement of the purchase
+                                             from the contractor so that there is no room for dispute subsequent to the lot draw.
+
+14   Saskatoon Land   Policies & Practices   Recommend changes to the policy to implement any needed changes to 3.7 with respect to                     Medium
+                                             cancellations.
+
+15   Saskatoon Land   Policies & Practices   Clearly document in the respective files, the rationale (decision-making process and criteria) for non-    Medium
+                                             performance of a site inspection by the appropriate Saskatoon Land representative.
+
+16   Saskatoon Land   Policies & Practices   Prior to accepting any new hold or sale transactions on returned lots, Saskatoon Land staff should         Medium
+                                             ensure that the lot in question has been fully updated and posted on the website.
+
+17   Saskatoon Land   Policies & Practices   Adhere strictly to the requirements in the current policy with respect to outstanding accounts and be      Medium
+                                             diligent in suspending contractors from further purchases once the 16-month limit is reached,
+                                             regardless of extenuating circumstances.
+
+18   Saskatoon Land   Policies & Practices   Undertake an examination of the outstanding account procedure and the enforcement thereof, as              Medium
+                                             much for the sake of finances/operations in adherence to the policy.
+
+19   Saskatoon Land   Policies & Practices   Recommend changes to section 3.9 of the policy to ensure fairness and consistency in application of        Medium
+                                             the Time Frame to Build Requirements [TFBR].
+
+20   Saskatoon Land   Policies & Practices   Implement a new procedure for monitoring and enforcing the TFBR.                                           Medium
+
+21   Saskatoon Land   Policies & Practices   Recommend changes to the policy to implement any needed changes to 3.9 with respect to allowing            Medium
+                                             for the possession date to be used as the commencement date in place of the date of the
+                                             Agreement for Sale.
+
+22   Saskatoon Land   Conflict of Interest   Develop a formal Employee Conflict of Interest policy specific to Saskatoon Land using the City of         Medium
+                                             Saskatoon’s Administrative Policy A004-006 as a template to provide more certainty for Saskatoon
+                                             Land employees regarding what precisely constitutes a conflict of interest and work to eliminate any
+                                             lack of clarity in this area.
+
+23   Saskatoon Land   Conflict of Interest   Formally present developed policy to all Saskatoon Land staff. This should be supplemented by a            Medium
+                                             formal annual declaration from each employee that they understand the policy and are conflict-free.
+                                             Conflict of interest should be a standing item agenda at Saskatoon Land's bi-weekly team meetings.
+
+24   Saskatoon Land   Policies & Practices   Consider reducing the timeline to pay and/or the interest rates and/or the consequences of non-            Medium
+                                             payment.
+
+
+
+                                                                                                                                                       Page 4 of 16
+                                                                                                                                                        Appendix 1
+
+
+
+
+                Summary of Fully Implemented and Closed Recommendations
+                                                                                                                                                                  Risk
+ #           Project                Theme                                               Recommendations Summary
+                                                                                                                                                                 Rating
+ 25     Saskatoon Land       Policies & Practices   Consider implementing changes to the lot return calculations, for example, with reference to those           Medium
+                                                    utilized by the City of Red Deer.
+
+ 26     Transit Resourcing   Roles &                Develop a policy/user manual for Trapeze to assist in training and succession planning.                      Medium
+        & Scheduling         Responsibilities
+ 27     Transit Resourcing   Route Planning         Improve coordination and synchronization with Planning and Development.                                      Medium
+        & Scheduling
+ 28     Transit Resourcing   Route Planning         Develop a standard or criteria to consider when exploring the expansion and adjustment of transit            Medium
+        & Scheduling                                services.
+
+ 29     Transit Resourcing   Route Planning         Finalize the establishment of service-level guidelines which describe items such as neighbourhood            Medium
+        & Scheduling                                density, stop locations and passenger loads.
+
+ 30     Transit Resourcing   Performance            Establish methods to collect information required to assess performance and analyze whether                  Medium
+        & Scheduling         Measurement            progress is being made on the 5-year plan.
+
+ 31     Transit Resourcing   Monitoring             Begin tracking and monitoring on-time performance using Trapeze with the intention of identifying            Medium
+        & Scheduling                                the root cause of on-time and/or late trips.
+
+32-54   Multi-Year           Several                Implement Multi-Year Business Planning.                                                                      Medium
+        Business Planning
+ 55     Capital Planning     Asset Management       Take into account leading practices from other municipalities when the City develops its asset               Medium
+                                                    management and capital planning policies.
+ 56     Capital Planning     Capital Planning       Incorporate formal risk-based decision-making criteria to allow for a more structured process for            Medium
+                                                    capital project prioritization and the allocation of limited resources.
+ 57     Capital Planning     Roles &                Develop formalized criteria to set out the roles and responsibilities that Asset & Financial                 Medium
+                             Responsibilities       Management will play in ongoing asset management.
+ 58     Capital Planning     Monitoring &           Incorporate categorization of capital expenditures into its capital projects in order to link more clearly   Medium
+                             Reporting              life cycle costs to AMP’s and to distinguish between the different types of capital spending being
+                                                    incurred.
+ 59     Capital Planning     Monitoring &           Provide a “plain language” report on capital assets to the SPC on Finance and City Council at least          Medium
+                             Reporting              every four years to coincide with the proposed multi-year budgeting cycle currently being
+                                                    contemplated.
+ 60     Snow & Ice           Governance             Formally incorporate components such as mission statement, program objectives, weather                       Medium
+        Management                                  monitoring techniques, material utilization plans, technical and equipment needs, communications
+                                                    plans, personnel plans, and reporting on key performance indicators into program policy documents.
+ 61     Snow & Ice           Monitoring &           Convert all reporting to an electronic format to facilitate the creation of a dashboard, trending reports,   Medium
+        Management           Reporting              historical information on snow and ice event responses, and all other relevant information relating to
+                                                    these events.
+
+
+                                                                                                                                                                 Page 5 of 16
+                                                                                                                                                Appendix 1
+
+
+
+
+            Summary of Fully Implemented and Closed Recommendations
+                                                                                                                                                          Risk
+#         Project             Theme                                              Recommendations Summary
+                                                                                                                                                         Rating
+62   Snow & Ice         Monitoring &         Perform detailed activity-based budget variance analysis on a monthly basis and then aggregate at           Medium
+     Management         Reporting            year-end.
+63   Snow & Ice         Monitoring &         Integrate the communication of Key Performance Indicators (KPI’s) and performance monitoring into           Medium
+     Management         Reporting            a formalized communication plan.
+64   Snow & Ice         Inventory/Supply     Public works should integrate risk management processes into future contract planning to ensure a           Medium
+     Management         management           continuous source of materials in the event of delayed shipments.
+65   Snow & Ice         Technology           Investigate the application of technology such as weather monitoring stations and temperature pucks         Medium
+     Management         Application          in major roadways and supporting components.
+66   Snow & Ice         Technology           Review the priority street system and related service levels with a focus on increased collaboration        Medium
+     Management         Application          between the Snow & Ice Management program and other civic departments.
+67   Snow & Ice         Technology           Utilize GPS technology to better track personnel and equipment.                                             Medium
+     Management         Application
+68   Snow & Ice         Asset Management     Fleet Services should review the current replacement costs and useful lives assigned to their               Medium
+     Management                              equipment as part of the Service Agreement review currently underway.
+69   Snow & Ice         Asset Management     Determine an optimization strategy for the Snow & Ice Management program based on current shift             Medium
+     Management                              structures and the operating capacity of Fleet Services.
+70   Snow & Ice         Cost Recovery        Investigate and determine whether a cost recovery model would enhance the sustainability of                 Medium
+     Management                              current funding agreements.
+71   Road Maintenance   Annual Maintenance   Develop a formal, detailed activity-based annual maintenance plan which factors in new roads as far         Medium
+     Program                                 in advance as possible and contains an appropriate mix of strategic preventative maintenance and
+                                             anticipated reactive maintenance.
+72   Road Maintenance   Spending Decisions   Review spending decisions in a holistic manner and coordinate adequate levels of work with the              Medium
+     Program                                 desired level of service to ensure adequate planning from the onset.
+73   Road Maintenance   Vendor Selection     Draft vendor pre-qualification criteria to ensure that vendors of the desired quality are awarded the       Medium
+     Program                                 respective tenders.
+74   Saskatoon Land     Budgeting &          Examine additional supplementary financial information/ reporting that could be incorporated into its           Low
+                        Reporting            annual report to increase its transparency and meaningfulness to stakeholders.
+
+75   Saskatoon Land     Budgeting &          Consider publishing the Eligible Builder’s List on an annual basis in a fashion that is publicly                Low
+                        Reporting            available or more limited to the eligible builder’s group themselves.
+
+76   Road Maintenance   Cross Divisional     Public Works and Major Projects should increase their formal level of communication and the                     Low
+     Program            Communication        synchronization of their planning and reporting.
+
+
+
+
+                                                                                                                                                        Page 6 of 16
+                                                                                                                                                    Appendix 1
+
+
+
+
+                         Summary of High-Risk In-Progress Recommendations
+                                                                                                                            Month(s)       Reasons for change in
+                                                                          Implementation       Report    Original (O)/
+                                                                                                                            overdue       original timelines and key
+#       Audit               Recommendations Summary                       Status as at Sept    Issue     Revised (R)
+                                                                                                                         from Original        actions remaining
+                                                                              30, 2022          Date      Due Date
+                                                                                                                           Due Date
+1   Disability       Needs Evaluation & Case Management                                                                                  Need further assessment
+    Assistance       Outsource the Needs Evaluation and Case                                                                             before decisions are made to
+                                                                                                         O: Mar 2022
+    Program          Management compliance adjudication                     Initial Stage     Aug-2019                        6          outsource.
+                     activities to a third party to build higher trust.
+                                                                                                         R: Jun 2024
+
+2   Disability                                                                                                                           A new client service model for
+                     Needs Evaluation & Case Management
+    Assistance                                                                                                                           Health and Safety is in
+                     Investigate the benefit of establishing an
+    Program                                                                                              O: Mar 2022                     progress. Focus on this
+                     approved medical professional program to               Initial Stage     Aug-2019                        6
+                     support more accurate completion of forms
+                                                                                                         R: Jul 2023                     initiative will begin once the
+                                                                                                                                         model has been
+                     by employees and medical professionals.
+                                                                                                                                         implemented.
+3   Disability       Capability
+    Assistance       Explore opportunities to reduce annual
+    Program          funding contributions to the various sick                                           O: Dec 2022                            Not Applicable
+                                                                            Initial Stage     Aug-2019                    Not yet due
+                     leave benefit plans and reward divisions                                            R: Jul 2023
+                     that successfully reduce absenteeism.
+
+4   Transit          Use of Spare Boards                                                                                                 Conversations will continue in
+    Resource &       Review the Spare Board rules in                                                                                     2023 with a goal to pilot
+    Scheduling       accordance with the Collective Bargaining                                           O: Dec 2017                     changes that can be agreed
+                     Agreement (CBA). These include definition,             Initial Stage     Apr-2017   R1: Mar 2020         57         to between both parties.
+                     overtime, guaranteed hours, additional work                                         R2: Dec 2023
+                     and extent of hours.
+
+5   WCB Benefits     Governance, Communication and                                                                                       Awaiting full implementation
+    Administration   Change Management                                                                                                   of the Sodales Incident
+                     Establish a governance structure for the                 Partially                  O: Apr 2020                     Reporting and Investigation
+                                                                                              Apr-2019                        29
+                     implementation of the new WCB operating                Implemented                  R: Oct 2023                     module to support access to
+                     model.                                                                                                              information for stakeholders.
+
+
+
+
+                                                                                                                                                             Page 7 of 16
+                                                                                                                                             Appendix 1
+
+
+
+
+                     Summary of High-Risk In-Progress Recommendations
+                                                                                                                    Month(s)       Reasons for change in
+                                                                  Implementation       Report    Original (O)/
+                                                                                                                    overdue       original timelines and key
+#       Audit           Recommendations Summary                   Status as at Sept    Issue     Revised (R)
+                                                                                                                 from Original        actions remaining
+                                                                      30, 2022          Date      Due Date
+                                                                                                                   Due Date
+6    Transit      Ridership Data Tracking                                                                                        System changes have
+     Resourcing   Formally track ridership data by the route                                                                     resulted in additional
+     and          and stop to enable transit planners to make                                                                    verifications and data
+                                                                      Partially                  O: Jun 2020
+     Scheduling   informed decisions concerning the level of                          Apr-2017                        27         development. In addition,
+                  transit service.
+                                                                    Implemented                  R: Dec 2023                     pressures from COVID and a
+                                                                                                                                 lack of IT resources impacted
+                                                                                                                                 the implementation timelines.
+7    Disability   Policies & Practices                                                                                           Based on the roll-out
+     Assistance   Establish a principle-based policy to govern                                                                   calendar of the Disability
+     Program      the establishment of processes and                                                                             Management module, full
+                                                                    Substantially                O: Jul 2021
+                  procedures to support the achievement of                            Aug-2019                        14         utilization will need to be
+                  strategic outcomes related to absenteeism
+                                                                    Implemented                  R: Dec 2023                     assessed and processes
+                  and ensure compliance with legislation.                                                                        updated to support the overall
+                                                                                                                                 management of absenteeism.
+8    Disability   Policies & Practices
+     Assistance   Establish a framework to clearly outline a
+     Program      common taxonomy, roles & responsibilities,
+                                                                    Substantially                O: Jul 2021
+                  processes and governance & reporting                                Aug-2019                        14                Same as above
+                  standards for the overall management of
+                                                                    Implemented                  R: Dec 2023
+                  absenteeism.
+
+9    Disability   Needs Evaluation & Case Management                                                                             Almost complete. On-going
+     Assistance   Refocus the role of Health and Wellness                                                                        utilization of the information
+     Program      Coordinators to provide additional support        Substantially                O: Mar 2022                     available within the Disability
+                                                                                      Aug-2019                        6
+                  to supervisors beyond communicating               Implemented                  R: Mar 2023                     Management module must
+                  return-to-work restrictions.                                                                                   continue to establish effective
+                                                                                                                                 and efficient processes.
+10   Snow & Ice   Safety & Security                                                                                              Need coordination with the
+     Management   Utilize technology and access controls (i.e.,                                                                  implementation of the new
+                                                                                                 O: Jun 2017
+                  security cameras, radio frequency                 Substantially                                                system and development of
+                                                                                      Sep-2016   R1: Mar 2020         63
+                  identification) to better monitor and protect     Implemented                                                  long-term plans for city yards.
+                  the program’s inventory.                                                       R2: Dec 2023
+
+
+
+
+                                                                                                                                                      Page 8 of 16
+                                                                                                                                               Appendix 1
+
+
+
+
+                     Summary of Medium-Risk In-Progress Recommendations
+                                                                                          Report    Original (O)/      Month(s)       Reasons for change in
+                                                                       Implementation
+                                                                                          Issue     Revised (R)     overdue from     original timelines and key
+#      Project              Recommendations Summary                      Status as at
+                                                                                           Date      Due Date        the Original        actions remaining
+                                                                        Sept 30, 2022
+                                                                                                                      Due Date
+1   Capital          Monitoring & Reporting                                                         O: Dec 2018                     Continue to implement the
+    Planning &       Develop performance measures to illustrate                                                                     developed road map to gain
+                                                                                                    R1: Dec 2019
+    Budgeting        the traction of asset management planning           Initial Stage   May-2017                        45         maturity in the asset
+                     in the City.
+                                                                                                    R2: Dec 2024                    management system.
+
+2   WCB Benefits     Technology Solutions                                                                                           Further assessment and
+    Administration   Implement existing technology across the                                                                       process improvements
+                                                                          Partially                 O: Dec 2020
+                     end-to-end process to improve data                                  Apr-2019                        21         needed to align with
+                     structures and information flow.
+                                                                        Implemented                 R: Jul 2023                     implemented technology.
+
+3   WCB Benefits     Role Alignment
+    Administration   Realign existing roles, responsibilities and                                                                         Same as above.
+                                                                          Partially                 O: Jul 2020
+                     accountabilities to reduce multiple handoffs                        Apr-2019                        26
+                     and bottlenecks.
+                                                                        Implemented                 R: Jul 2023
+
+4   WCB Benefits     Third-Party Relationship Management                                                                            Recruitment for a new Health
+    Administration   Improve communication of information with                                                                      and Wellness Consultant
+                     third parties to identify further opportunities      Partially                 O: Jul 2020                     completed to assist with this
+                                                                                         Apr-2019                        26
+                     for improvement.                                   Implemented                 R: Jul 2023                     purpose. Time is needed to
+                                                                                                                                    onboard and train new staff.
+
+5   Disability       Performance Measurement                                                                                        Need data in the system
+    Assistance       Develop and implement leading and lagging                                                                      (Sodales) to work with. The
+    Program          performance indicators to improve                    Partially                 O: Jan 2022                     system will be implemented
+                                                                                         Aug-2019                        8
+                     accountability, performance measurement            Implemented                 R: Feb 2023                     by Dec 2022 for full user
+                     and business planning.                                                                                         ability.
+
+6   Disability       Performance Measurement
+    Assistance       Develop metrics to self-assess the
+    Program          performance of internal activities completed
+                                                                          Partially                 O: Dec 2021
+                     to mature the program. Measure and report                           Aug-2019                        9                Same as above.
+                     to key organizational stakeholders on an
+                                                                        Implemented                 R: Feb 2023
+                     annual basis.
+
+
+
+                                                                                                                                                       Page 9 of 16
+                                                                                                                                              Appendix 1
+
+
+
+
+                    Summary of Medium-Risk In-Progress Recommendations
+                                                                                         Report    Original (O)/      Month(s)       Reasons for change in
+                                                                       Implementation
+                                                                                         Issue     Revised (R)     overdue from     original timelines and key
+#       Project            Recommendations Summary                       Status as at
+                                                                                          Date      Due Date        the Original        actions remaining
+                                                                        Sept 30, 2022
+                                                                                                                     Due Date
+7    Disability     Performance Measurement
+     Assistance     Consider which data is missing to measure
+     Program        the key performance indicators and create
+                    business requirements to capture this data            Partially                O: Jun 2022
+                                                                                        Aug-2019                        3                 Same as above.
+                    within any new HR systems, such as a case           Implemented                R: Feb 2023
+                    management system, as well as the new
+                    ERP system.
+
+8    Disability     Performance Measurement
+     Assistance     Create tiered reporting and dashboards
+                                                                          Partially                O: Oct 2021
+     Program        appropriate for stakeholder use, dependent                          Aug-2019                        11                Same as above.
+                    on the organizational level.
+                                                                        Implemented                R: Feb 2023
+
+9    Disability     Performance Measurement
+     Assistance     Investigate ways to record and compile                                                                                Same as above.
+                                                                          Partially                O: Dec 2021
+     Program        indirect costs associated with absenteeism                          Aug-2019                        9
+                    in a timelier manner, including overtime
+                                                                        Implemented                R: Jan 2024
+                    related to reassigned duties.
+10   Disability     Performance Measurement
+     Assistance     Measure the total value/cost of absenteeism                                                                           Same as above.
+                                                                          Partially                O: Dec 2021
+     Program        by including intangible/social impacts within                       Aug-2019                        9
+                    the annual absenteeism report.
+                                                                        Implemented                R: Jan 2024
+
+11   Transit        Roles & Responsibilities                                                                                       Ongoing conversations with
+     Resourcing &   Conduct a formal review of the dispatch                                                                        ATU regarding Spareboard.
+     Scheduling     process to determine dispatch workload and                                                                     Need a review of Dispatch
+                    capacity, conclude on competency-based                Partially                O: Dec 2017                     hours and scheduling
+                                                                                         Apr-17                         57
+                    dispatch performance, identify opportunities        Implemented                R: Dec 2022                     (including long-term staffing
+                    for efficiencies with the utilization of current                                                               plans).
+                    software and formalize policies.
+
+
+
+
+                                                                                                                                                      Page 10 of 16
+                                                                                                                                               Appendix 1
+
+
+
+
+                    Summary of Medium-Risk In-Progress Recommendations
+                                                                                         Report    Original (O)/      Month(s)       Reasons for change in
+                                                                       Implementation
+                                                                                         Issue     Revised (R)     overdue from     original timelines and key
+#       Project            Recommendations Summary                       Status as at
+                                                                                          Date      Due Date        the Original        actions remaining
+                                                                        Sept 30, 2022
+                                                                                                                     Due Date
+12   Transit        Monitoring & Performance Measurement                                                                           More reporting and analysis
+     Resourcing &   Perform periodic reviews of ridership,                                                                         tools need to be developed
+     Scheduling     usage, and on-time performance of the                 Partially                O: Jun 2019                     for data extraction and
+                                                                                         Apr-17                         39
+                    transit networks to assess their efficiency         Implemented                R: Jun 2023                     decision making.
+                    and effectiveness.
+
+13   Transit        Monitoring & Performance Measurement                                                                           Planning is underway for use
+     Resourcing &   Utilize Trapeze to track and monitor service                                                                   of Trapeze planning software
+                                                                          Partially                O: Jun 2019
+     Scheduling     hours and determine the true cost of service                         Apr-17                         39         to track and monitor service
+                                                                        Implemented                R: Dec 2023
+                    per hour.                                                                                                      hours.
+
+14   Snow & Ice     Governance                                                                                                     Need formalization of service
+     Management     Implement a formal service agreement                                                                           agreement between Fleet and
+                    between Fleet and Roadways.                                                                                    Roadways and uptime
+                                                                                                                                   calculation. The Fusion
+                                                                          Partially                O: Nov 2016
+                                                                                        Sep-2016                        70         system will assist in
+                                                                        Implemented                R: Dec 2023                     calculating up-time, but
+                                                                                                                                   further analysis and potential
+                                                                                                                                   configuration may be
+                                                                                                                                   required.
+15   Road                                                                                                                          Changes to the roadway and
+                    Full Life Cycle Planning
+     Maintenance                                                                                                                   sidewalk preservation
+                    Implement prioritized, proactive full life cycle
+     Program                                                                                                                       programs’ level of service
+                    planning on a go-forward basis for new
+                                                                                                                                   have caused the planning of
+                    roadways infrastructure in the City which             Partially                O: Sep 2018
+                                                                                        Mar-2016                        48         the roadway life cycle
+                    clarifies the scope of PW and MP’s                  Implemented                R: Dec 2023                     program to change. On track
+                    responsibilities for maintenance,
+                                                                                                                                   for completion of life Cycle
+                    preservation and rehabilitation.
+                                                                                                                                   planning for roadways in late
+                                                                                                                                   2023.
+16   Multi-Year     Cross-charging process                                                                                         Cross-charging is performed
+     Business       Undertake a review of the cross-charging                                                                       on many items. The efficiency
+                                                                        Substantially              O: Dec 2022
+     Planning       process to improve efficiency.                                      Feb-2017                        0          review will be performed in
+                                                                        Implemented                R: Jun 2023                     the future as it poses little risk
+                                                                                                                                   to the Corporation.
+
+
+
+
+                                                                                                                                                        Page 11 of 16
+                                                                                                                                           Appendix 1
+
+
+
+
+                  Summary of Medium-Risk In-Progress Recommendations
+                                                                                      Report    Original (O)/      Month(s)       Reasons for change in
+                                                                    Implementation
+                                                                                      Issue     Revised (R)     overdue from     original timelines and key
+#       Project          Recommendations Summary                      Status as at
+                                                                                       Date      Due Date        the Original        actions remaining
+                                                                     Sept 30, 2022
+                                                                                                                  Due Date
+17   Capital      Capital Project Impacts                                                                                       Fusion Implementation and
+     Planning &   Incorporate strict guidance for capital project                                                               the challenge of completing
+     Budgeting    submissions to the budget regarding the                                                                       the budget on time left little
+                  incorporation of asset life cycle costs and                                   O: Dec 2018                     room for additional
+                  operating cost impacts.                            Substantially              R1: Nov 2021                    improvements. Planning to
+                                                                                     May-2017                        45
+                                                                     Implemented                R2: May 2023                    work with divisions to provide
+                                                                                                                                clear direction in identifying
+                                                                                                                                all operating lifecycle costs
+                                                                                                                                related to each capital
+                                                                                                                                investment.
+18   Capital      Capital Project Impacts
+     Planning &   Provide an explanation or include a direct
+                                                                                                O: Dec 2019
+     Budgeting    reference in the capital project description of
+                                                                     Substantially              R1: Nov 2021                           Same as above.
+                  where costs are included for all capital                           May-2017                        33
+                  projects where there is an absence of
+                                                                     Implemented                R2: May 2023
+                  operating cost impacts and life cycle costs.
+
+19   Disability   Employee and Supervisor Training                                                                              The pending rollout of
+     Assistance   Establish a communication process to                                                                          supervisor 101 training and
+     Program      advise supervisors and employees of policy         Substantially              O: Jul 2021                     implementation of the
+                                                                                     Aug-2019                        14
+                  & practice updates and training                    Implemented                R: Dec 2023                     Sodales system.
+                  sessions.
+
+20   Disability   Employee and Supervisor Training
+     Assistance   Conduct focused training sessions on a
+                                                                     Substantially              O: Oct 2021
+     Program      more regular basis and establish a process                         Aug-2019                        11                Same as above.
+                  to identify and include new supervisors.
+                                                                     Implemented                R: Dec 2023
+
+21   Disability   Reporting & Data Integrity                                                                                    Pending implementation of
+     Assistance   Compile absenteeism reports within a                                                                          software to conduct data
+                                                                     Substantially              O: Nov 2021
+     Program      spreadsheet on a monthly basis and                                 Aug-2019                        10         analytics.
+                  implement data self-checks.
+                                                                     Implemented                R: Dec 2022
+
+
+
+
+                                                                                                                                                   Page 12 of 16
+                                                                                                                                      Appendix 1
+
+
+
+
+                  Summary of Medium-Risk In-Progress Recommendations
+                                                                                 Report    Original (O)/      Month(s)       Reasons for change in
+                                                               Implementation
+                                                                                 Issue     Revised (R)     overdue from     original timelines and key
+#       Project         Recommendations Summary                  Status as at
+                                                                                  Date      Due Date        the Original        actions remaining
+                                                                Sept 30, 2022
+                                                                                                             Due Date
+22   Disability   Information Access                                                                                       Pending implementation of
+     Assistance   Implement standardized filing and                                                                        Sodales system for full user
+     Program      information access practices in a central     Substantially              O: Nov 2021                     ability.
+                                                                                Aug-2019                        10
+                  data repository to compile and analyze        Implemented                R: Feb 2023
+                  information across all DAP processes.
+
+23   Disability   Analysis & Reporting
+     Assistance   Implement a fit-for-purpose technology
+     Program      system to increase the ability of the HR
+                  team to perform reporting and analytics       Substantially              O: Dec 2021
+                                                                                Aug-2019                        9                Same as above.
+                  responsibilities for measuring, monitoring    Implemented                R: Feb 2023
+                  and reporting on HR KPIs related to
+                  absenteeism and ability management.
+
+24   Disability   Information Access
+     Assistance   Implement a case management system to
+     Program      improve information and align with leading    Substantially              O: Mar 2022
+                                                                                Aug-2019                        6                Same as above.
+                  industry practices in both the public and     Implemented                R: Feb 2023
+                  private sectors.
+
+25   Disability   Performance Measurement                                                                                  Provide reporting on a regular
+     Assistance   Support Divisions in analyzing monthly                                                                   basis and provide training on
+     Program      absenteeism impacts to determine root                                                                    reviewing reports and
+                  causes and begin compiling baseline           Substantially              O: Dec 2021                     abnormalities.
+                                                                                Aug-2019                        9
+                  measures to support the future development    Implemented                R: Dec 2022
+                  of performance indicators and reasonable
+                  targets.
+
+26   Snow & Ice   Governance                                                                                               Recently finalized the Salt
+     Management   Develop standard operating procedures                                                                    Management Plan. Need
+                  (SOP’s) for all staff levels within the                                                                  further development of SOPs
+                                                                Substantially              O: Oct 2017
+                  program. All employees should review and                      Sep-2016                        59         related to sanding/salting
+                  acknowledge the SOPs to ensure that they
+                                                                Implemented                R: Dec 2023                     operations.
+                  understand their duties.
+
+
+
+
+                                                                                                                                              Page 13 of 16
+                                                                                                                                            Appendix 1
+
+
+
+
+                   Summary of Medium-Risk In-Progress Recommendations
+                                                                                      Report    Original (O)/      Month(s)       Reasons for change in
+                                                                    Implementation
+                                                                                      Issue     Revised (R)     overdue from     original timelines and key
+#      Project            Recommendations Summary                     Status as at
+                                                                                       Date      Due Date        the Original        actions remaining
+                                                                     Sept 30, 2022
+                                                                                                                  Due Date
+27   Road          Budgeting                                                                                                    The implementation of Fusion
+     Maintenance   Implement activity-based budgeting using                                                                     system has made it possible
+                                                                                                O: Dec 2018
+     Program       detailed inventory unit costs to develop the      Substantially                                              to implement activity-based
+                                                                                     Mar-2016   R: Sep 2024          45
+                   annual spring/summer road maintenance             Implemented                                                budgeting. More analysis of
+                   budget.                                                                                                      the new tool is needed, which
+                                                                                                                                will take time.
+28   Road          Asset activity management system                                                                             The Asset Management part
+     Maintenance   Allow for a completely integrated solution to                                                                of the Fusion system was
+     Program       allow Public Works to adequately track their                                                                 recently implemented.
+                                                                     Substantially              O: May 2021
+                   activities, costs, time spent on projects, and                    Mar-2016                        16         Requires process mapping
+                   any other relevant details in future ERP
+                                                                     Implemented                R: Dec 2022                     and training to be proficient in
+                   systems to be implemented.                                                                                   the new system.
+
+29   Road          Quality Control                                                                                              Need additional FTEs, which
+     Maintenance   Maintain sufficient engineering technologists     Substantially              O: Dec 2017                     will be requested during
+                                                                                     Mar-2016                        57
+     Program       to ensure all projects are being reviewed for     Implemented                R: Dec 2022                     budget deliberations. Need to
+                   quality.                                                                                                     create additional SOPs.
+
+
+
+
+                                                                                                                                                    Page 14 of 16
+                                                                                                                                        Appendix 1
+
+
+
+
+                      Summary of Low-Risk In-Progress Recommendations
+                                                                                   Report    Original (O)/     Month(s)       Reasons for change in
+                                                              Implementation
+                                                                                   Issue     Revised (R)     overdue from    original timelines and key
+#    Project          Recommendations Summary                 Status as at Sept
+                                                                                    Date      Due Date       Original Due        actions remaining
+                                                                  30, 2022
+                                                                                                                 Date
+                Budgeting & Reporting                                                                                       Waiting for further discussions
+                Examine existing policy on segmented                                                                        to formulate the plan moving
+                reporting to consider the inclusion of                                                                      forward of carving out
+                Saskatoon Land as a unique operating                                                                        Saskatoon Lands budget from
+    Saskatoon
+1               segment in light of segmented reporting and     Initial Stage     May 2017   O: Dec 2024       Not due      the main City budget.
+    Land
+                segmented reporting practices in place at
+                comparable municipalities with land
+                development activities.
+
+                Budgeting & Reporting
+    Saskatoon   Examine existing budgeting and include
+2                                                               Initial Stage     May 2017   O: Dec 2024       Not due             Same as above.
+    Land        further details on its land development
+                activities.
+
+
+
+
+                                                                                                                                                Page 15 of 16
+                                                                                                                              Appendix 1
+
+
+
+AUDIT RISK RATING GUIDE
+
+
+The Independent Office of the City Auditor has introduced a risk rating to prioritize the audit recommendations in the report. The benefits
+of the rating are to:
+
+   •   Help Administration and the City Council to assess results quickly.
+   •   Help Administration to prioritize implementation of the recommendations.
+   •   Provides the basis for prioritizing internal audit follow-up.
+   •   Makes cross-organizational comparison easier.
+
+                                                     Criteria                                                           Risk Rating
+
+Corporate level loss, material reporting misstatement, critical reputation, or financial impact; critical impact on
+operational performance, the occurrence of fraudulent activities, critical unethical conduct, or a critical breach        Critical
+in laws and regulations/policies and procedures. Remediation of the finding should be immediately prioritized.
+
+Significant impact on the achievement of objectives. Significant risk of service disruption, a threat to timely
+and effective service delivery affecting clients or a high possibility of occurrence of fraud. High-risk impact on          High
+reputation, financial, or operations. A significant breach in laws and regulations and policies and procedures.
+
+Moderate impact on the achievement of objectives. Moderate risk of service disruption, a threat to timely and
+effective service delivery affecting clients or occurrence of fraud. Moderate risk impact on reputation, financial,
+                                                                                                                          Medium
+or operations. A moderate breach in laws and regulations/policies and procedures. Requiring process
+change/improvement to reduce the likelihood or impact of the risk in the future.
+
+Minor impact on the achievement of objectives. Low/minimal risk of service disruption, a threat to timely and
+effective service delivery affecting clients. Low-risk impact on reputation, financial, or operations or
+                                                                                                                            Low
+occurrence of fraud. A minor breach in laws and regulations/policies and procedures with limited
+consequences. Value-added process improvement or enhancement.
+
+
+
+
+                                                                                                                                     Page 16 of 16
+

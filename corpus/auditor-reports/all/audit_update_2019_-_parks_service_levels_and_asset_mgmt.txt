@@ -1,0 +1,327 @@
+www.pwc.com/ca
+
+
+
+
+City of Saskatoon
+Internal Audit Follow-Up: Parks Service Levels and Asset Mgm’t
+
+
+Submitted on:
+November 26, 2019
+
+
+
+
+                                                                         Creating leaders, inspiring people, bringing
+                                                                 perspectives together to achieve what matters most.
+November 26, 2019
+
+City of Saskatoon SPC on Finance
+222 Third Avenue North
+Saskatoon, Saskatchewan S7K 0J5
+
+
+Internal Audit Follow-up: Parks Service Levels and Asset Management Update
+
+Recommendation:
+
+  That the enclosed Internal Audit Follow-Up Report re: Parks Service Levels and Asset Mgm’t be received as information.
+
+
+
+Please find enclosed our report and status update on the City’s progress in implementing the internal audit recommendations outlined in
+the aforementioned report, originally presented to this Committee in September 2018.
+
+Yours truly,
+
+
+
+
+Jesse Radu, CPA, CA
+Partner
+PricewaterhouseCoopers LLP
+
+
+
+
+PricewaterhouseCoopers LLP
+128 4th Avenue South, Suite 600, Saskatoon SK S7K 1M8
+T: +1 306 668, F: +1 306 852 1315, www.pwc.com/ca
+
+“PwC” refers to PricewaterhouseCoopers LLP, an Ontario limited liability partnership, which is a member firm of PricewaterhouseCoopers International Limited, each member firm of which is a separate legal entity.
+1. Background
+This internal audit project, reported to SPC on Finance in September 2018, addressed the risk that “The City may not be investing sufficient
+funds in its park infrastructure to maintain an acceptable condition and level of service”. Two primary root causes of that risk statement were
+the absence of an established asset management plan/life cycle costing process and the absence of approved service level objectives.
+Leading up to this internal audit project, the City had taken formal measures with respect to both asset management and the identification of
+service levels. For Parks, this culminated in reporting to City Council in the fall of 2017 on both subject matter areas. This process and the
+final reporting resulting from it were significant risk management activities that were undertaken by Parks to address the risk statement.
+The primary objectives of this internal audit project were: 1) to review Parks’ reported service levels relative to actual performance and
+assess the ability of Parks’ processes, procedures and controls at the time to capture accurate service level information and 2) to review the
+effectiveness of Park’s processes, procedures and controls at the time related to asset management/life cycle decision making (i.e.
+planning, acquisition, operation, maintenance, rehabilitation and replacement/disposal). As part of reviewing service levels, we also
+examined individual topic areas that could currently impact the cost of providing acceptable service levels, for example new parks inventory.
+Our conclusions from this 2018 project 1were that there was room for improvement in terms of establishing processes, procedures and
+controls to capture accurate service level information and to monitor it regularly for purposes of facilitating the periodic reporting of service
+delivered compared to service delivery targets. We also concluded that at the time, there were inherent obstacles in terms of available
+resources (both human and technological) to populate and maintain the various asset listings required to facilitate asset management.
+Two key focus areas identified were to improve the accuracy and completeness of asset listings used for asset management exercises and
+to develop key performance indicators that fully align with the targets and measures established for 2018 and beyond, with tracking and
+reporting mechanisms to monitor and evaluate their progress relative to those key performance indicators.
+
+
+2. Update
+Of the eleven (11) recommendations originally made in our report, 10 are either completed or on-track for their original implementation
+timeline. One (1) recommendation has been slightly delayed but still remains scheduled for completion prior to December 31, 2019.
+
+Please refer to the attached Administration Response document which contains full details of the original recommendations as well as a
+summary of timelines, actions taken to-date, and remaining actions to implement.
+
+
+
+
+PwC | Operating & Lifecycle Costs Update                                    3                                                         2019 Internal Audit Follow-up
+2019 Update - Parks Service Levels and Asset Management Audit
+Report
+
+#                         Recommendation                                   Administrative    Planned     Revised Planned Actions Completed            Actions Planned
+                                                                             Response     Implementation Implementation
+                                                                                               Date           Date
+    Parks should develop a set of key performance indicators (KPIs)
+    against which it assesses its performance relative to existing
+    service level targets and customer performance measures.
+                                                                                                                         Metric identification and Finalization of the Parks
+    Potential types of indicators that Parks could be mindful of as it
+                                                                                                                        data analysis is underway, Performance Metrics
+    develops its KPIs are service quality (citizen satisfaction measured
+1                                                                              Agree         Q4 2020        Q1 2020          led by the Parks       Report which includes
+    by survey responses), operating cost (per capita measure of
+                                                                                                                        Performance Improvement analysis, targets, and
+    operating cost on a per resident and/or per park basis), and other
+                                                                                                                               Coordinator.                 actions.
+    KPIs which could be set to measure productivity of staff (operators)
+    relative to the expected level of effort to deliver services and the
+    actual effort (measured in time) taken to deliver the services.
+                                                                                                                         a) Additional, formalized
+                                                                                                                               communication on
+                                                                                                                        appropriate activity coding
+                                                                                                                               implemented. For
+                                                                                                                           example, an Operating
+    Parks should review and correct data input procedures for jobs,                                                        Impact Kickoff meeting
+    costs, and revenues to ensure they are appropriate and sufficiently                                                  was held with supervisors
+    capture accurate information needed to monitor progress against                                                         at the beginning of the
+    KPIs and budgets. More specifically,                                                                                       season, where the
+                                                                                                                          importance and value of
+    a) communicate to staff the need to use appropriate activity coding                                                      accurate coding and
+    in time sheets and implement a monitoring process to ensure time                                                      monitoring is reiterated.
+    is coded to the appropriate activity code;                                                                          This will occur annually. A
+                                                                                                                              monthly monitoring
+                                                                                                                                                      b), c), and d) will be
+    b) determine the level of detail required to be recorded in                                                                process by Parks
+2                                                                              Agree         Q4 2020        Q4 2020                                    resolved through
+    Timberline and TMA to provide meaningful reports and establish a                                                    accounting staff has been
+                                                                                                                                                      migration to Fusion.
+    monitoring process to ensure staff are consistently entering all the                                                         implemented.
+    required details;                                                                                                        b) The level of detail
+                                                                                                                             captured in TMA and
+    c) implement a formal monthly reconciliation between the                                                               Timberline is adequate;
+    Timberline system and the general ledger; and                                                                       improving TMA's reporting
+                                                                                                                              function is ongoing.
+    d) enter all work activities into TMA (including special/unplanned                                                    c) Attempts to reconcile
+    work, for example to address citizen complaints) in order to capture                                                  between Timberline and
+    the full effort and cost of service delivery.                                                                        general ledger have been
+                                                                                                                                     made.
+                                                                                                                         d) A portion of unplanned
+                                                                                                                                work and citizen
+                                                                                                                           complaints are entered
+                                                                                                                                   into TMA.
+    a) Parks should establish and document a formal procedure for
+    tracking, monitoring, and reporting on progress against KPI's during
+    the year and as part of an annual review process. For tracking and
+                                                                                                                             A formal procedure for
+    monitoring, consideration should be given to how the measure will
+                                                                                                                           tracking, monitoring, and
+    be tracked and who will track it (i.e. Parks or Finance), who will
+                                                                                                                          reporting KPIs on a regular Finalization of the Parks
+    monitor process against the KPI, who will receive the information
+                                                                                                                           basis will form part of the  Performance Metrics
+    once tracked, and what actions should be taken based on the
+3                                                                                    Agree            Q4 2020   Q1 2020         upcoming Parks         Report which includes
+    tracked information.
+                                                                                                                              Performance Metrics      analysis, targets, and
+                                                                                                                            Report; this will include          actions.
+    b) For reporting on performance, consideration should be given to
+                                                                                                                             explanations and trend
+    how often the reporting should occur and to whom, the inclusion of
+                                                                                                                                    analysis.
+    explanations for significant variation between targets and actuals
+    (with potential corrective action plans if necessary), and the style of
+    reporting to clearly illustrate trends from year-to-year.
+    Parks should perform a thorough review of its inventory to ensure                                                                                     Continuation of a
+    that proper equipment (and the proper quantities of each type of                                                                                    strengthened annual
+                                                                                                                               This review was
+4   equipment) is in place and that proper consideration be given to                 Agree            Q4 2019   Q3 2019                               process and increased
+                                                                                                                            completed in Q3 2019.
+    removing underutilized and less essential equipment in exchange                                                                                   focus on leveraging M5
+    for more essential, currently overutilized equipment.                                                                                                       data.
+    Parks should implement a process to monitor irrigation trouble
+                                                                                                                                                        TMA adjustments to
+    reports to determine if they are addressed within 48 hours. Also,
+                                                                                                                                                      ensure proper irrigation
+    Parks should implement a process to re-prioritize other work,                                                            Development of this
+5                                                                                    Agree            Q2 2020   Q2 2020                                work order data is on
+    where needed and when possible, in order to ensure that the 48                                                           process is ongoing.
+                                                                                                                                                      track for completion by
+    hour target for responding to irrigation trouble reports is
+                                                                                                                                                             Q2 2020.
+    consistently met.
+
+                                                                               Agree - A service
+                                                                               review specifically
+                                                                                    related to
+                                                                                  maintenance of
+                                                                              Parks equipment is                          Significant progress was Leveraging M5 data to
+    Parks should coordinate with Fleet Services to implement the use
+                                                                                  currently being                           made in 2019. Parks        move towards a
+    of a formal work order system for the repair and maintenance
+                                                                                conducted by the                          worked closely with Fleet  proactive repair and
+6   process, with some central oversight, in order that the risk of                                   Q4 2020   Q4 2020
+                                                                              Fleet Services area                           to begin using M5 for   maintenance model will
+    negative service delivery resulting from delays and improper
+                                                                                  and will identify                         equipment inventory,     be a major focus in
+    prioritization of repair and maintenance activities is minimized.
+                                                                                  resources and                           repair, and maintenance.          2020.
+                                                                                     process
+                                                                                 improvement for
+                                                                                improved service
+                                                                                     delivery.
+
+    Parks should further define its own requirements for maintaining
+    and supporting asset management within Parks from both a human                                                          A detailed inventory of
+                                                                                                                                                        Work will continue to
+    capital and technology perspective, in order to position itself to                                                     Parks assets, including
+                                                                                                                                                       improve detail for non-
+7   implement and support corporate asset management practices. In                   Agree            Q2 2019   Q2 2019      site inspections and
+                                                                                                                                                        park open landscape
+    particular, non-park open landscape areas that are included in                                                         condition assessments,
+                                                                                                                                                               areas.
+    Parks' AMP need to be better identified for asset management                                                           was completed in 2019.
+    planning.
+                                                                                                                              Parks has been working
+                                                                                                                             closely with the Corporate
+                                                                                                                                 Asset Management
+    The Administration should work across operating divisions,
+                                                                                                                                Coordinator to further
+    including and starting with Parks, to establish a cross-functional                        Asset management
+                                                                                                                                define and support our
+    working group for asset management. This would ensure                                        is an ongoing
+                                                                                                                                 Asset Management
+    coordination between corporate asset management activities and                             process that will
+                                                                                                                               requirements. The 2019       This work will be
+8   those taking place within individual functional areas. Given the          Agree           require continuous   Ongoing
+                                                                                                                              Allocation for the Building       ongoing.
+    significance of the assets being managed within Parks, it would be                         development and
+                                                                                                                                  Better Parks Asset
+    a logical starting point for the cross-functional working group and                       improvement over
+                                                                                                                                Management Plan was
+    once established could be implemented in order areas of the                                       time.
+                                                                                                                              prioritized using a cross-
+    organization.
+                                                                                                                              divisional team including
+                                                                                                                             Facilities and Recreation &
+                                                                                                                             Community Development.
+    Parks should establish controls over the completeness, accuracy,
+    reliability and validity of their asset information and data. As a
+9
+    starting point, there are three specific items that would represent
+    positive significant developments on this front:
+                                                                                                                                                          Parks will continue to
+    a) Parks in coordination with Fleet Services, should perform a                                                                                      work with Fleet Services
+    physical inventory count of Parks' vehicles and equipment in order                                                         Complete - a physical     to confirm on a period
+    to update/validate the current data in the M5 system. Going                                                                 inventory count was        basis the quantity,
+                                                                              Agree                Q3 2019         Q3 2019
+    forward, Parks should coordinate with Fleet Services to confirm on                                                        completed at the start of  condition and storage
+    a period basis the quantity, condition and storage location of its                                                            the 2019 season.            location of its
+    equipment and vehicles.                                                                                                                                  equipment and
+                                                                                                                                                                vehicles.
+                                                                       Agree - This will be                                   Signifcant progress was Leveraging M5 data to
+    b) Parks, in coordination with Fleet Services, should implement a
+                                                                          addressed via                                        made in 2019. Parks        move towards a
+    process for having all information regarding repairs and
+                                                                       Recommendation                                        worked closely with Fleet  proactive repair and
+    maintenance (both cost of time and parts) recorded in the M5                                   Q4 2020         Q4 2020
+                                                                       #6 implementing a                                       to begin using M5 for   maintenance model will
+    system for each individual asset as repair and maintenance work is
+                                                                        formal work order                                      equipment inventory,     be a major focus in
+    performed on that asset.
+                                                                            system.                                          repair, and maintenance.          2020.
+
+    c) Whether Parks uses Excel or Access to record and maintain                                                              Complete - the inventory
+    the Parks and Open Space inventory listing, data loss prevention                                                           listing is now password
+    and protection controls need to be implemented to ensure the                                                               protected and read-only
+                                                                                                                                                            No further actions
+    integrity of the data. For example, there should be password              Agree                Q4 2019         Q3 2019    for non-administrators. A
+                                                                                                                                                                required.
+    requirements to prevent users without a business need from                                                               backup is made regularly
+    accessing the listing and a backup process should exist to protect                                                       to prevent accidental loss
+    the accidental loss of data.                                                                                                         of data.
+                                                                                                                             Complete - verification and
+    d) Parks, in coordination with Finance, should implement a                                                                checklists are conducted Continued adjustments
+    method of verifying all counts are actually performed by staff at the                                                      in conjunction with the   and strengthening to
+                                                                              Agree                Q3 2019         Q3 2019    Operating Impact Kickoff this process will occur
+    start of the season and that all completed checklists are provided
+    to Finance.                                                                                                               meeting at the beginning         in 2020.
+                                                                                                                                   of the season.
+     e) Parks, in coordination with Major Projects and Preservation,                                    In progress. ESRI linework
+     should consider transitioning data into the SQL Server/ESRI                                           and polygon/point data
+                                                                                                                                       Work will continue with
+     system currently being utilized by Major Projects and Preservation,                                     has updated, and
+                                                                            Agree   Q4 2020   Q4 2020                                   IT to complete the
+     which will allow for a more reliable tracking mechanism until such                                   discussions have begun
+                                                                                                                                        transition in 2020.
+     time as asset management improvements can be considered from                                        with IT for transition to the
+     the new forthcoming ERP system.                                                                    SQL Server/ESRI system.
+     Parks should review and refine landscape amenity levels and
+     approval processes associated with Landscape Design and
+     Development Standards. This review will require the involvement of
+     various internal and external stakeholders and should include
+                                                                                                         A consultant will be hired
+     updating the Landscape Design and Development Standards to
+                                                                                                         in Q4 2019 to review and
+     reflect community needs and best practices. Within this review,                                                                Initial implementation of
+                                                                                                         refine landscape amenity
+10   consideration should be given to develop a process to limit risk and   Agree   Q3 2020   Q3 2020                                the recommendations
+                                                                                                        levels and engage various
+     additional costs associated with developers requests to exceed                                                                  will begin by Q3 2020.
+                                                                                                            internal and external
+     City standards and/or park development schedules. This will assist
+                                                                                                                stakeholders.
+     in holding developers accountable for adhering to existing City
+     standards and also reduce the risk of Parks incurring cost overruns
+     to maintain required service delivery standards at new parks once
+     transitioned to Parks from developers.
+     Parks' operating impact calculations have historically been
+     calculated on an annual basis, using a three-year rolling average,
+     for purposes of the budget request process. A risk exists that this
+                                                                                                                A review for
+     calculation may underestimate the actual costs in a given year due
+                                                                                                            appropriateness and
+     to the basis for the calculation being historical information. Parks
+                                                                                                             reasonableness is
+     has an opportunity for manual override if it is determined that the
+                                                                                                              conducted at the      An annual review of all
+     figure rendered by the calculation is misrepresentative of potential
+11                                                                          Agree   Q2 2019   Q4 2019    Operating Impact kickoff; rolling averages will be
+     actual cost, however an annual review of all rolling averages for
+                                                                                                          for example, shrub bed    completed in Q4 2019.
+     appropriateness would reduce the risk of underestimating the
+                                                                                                         calculations are adjusted,
+     budget request (particularly for new parks which typically have
+                                                                                                           and all information is
+     higher costs in their first years). This annual review and re-
+                                                                                                        reviewed with supervisors.
+     calculation becomes particularly important to Parks ability to
+     maintain parks to service level expectations as the City moves
+     toward multi-year budgeting.
+

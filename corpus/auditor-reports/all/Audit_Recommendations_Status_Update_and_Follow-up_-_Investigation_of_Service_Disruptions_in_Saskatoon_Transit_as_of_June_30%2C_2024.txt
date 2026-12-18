@@ -1,0 +1,231 @@
+                                           Appendix 1
+
+
+
+
+INVESTIGATION OF SERVICE DISRUPTIONS IN SASKATOON
+TRANSIT - STATUS UPDATE AND FOLLOW-UP DASHBOARD
+
+                  As of June 30, 2024
+                   Audit Recommendations Implementation Status Overview
+
+20
+
+
+18
+
+
+16
+          19
+
+
+14
+
+
+12
+
+
+10
+
+
+8
+
+
+6
+
+
+4
+                                                                 1
+                                         2
+2
+
+
+0
+     Fully Implemented               Substantially Implemented       Partially Implemented
+
+
+
+
+                                                                                             Page 2 of 7
+                           Summary of Fully Implemented Recommendations
+                                                                                                                                           Implementation
+#            Theme                                                Recommendations Summary
+                                                                                                                                               Status
+                                Develop and implement policies and procedures for management of Stores Operations in
+    Ineffective Stores                                                                                                                           Fully
+1                               Saskatoon Transit and ensure compliance.
+    Operations                                                                                                                               Implemented
+                                Streamline the inventory management issues within Stores Operations which includes having
+                                correct inventory levels set for parts in the system based on demand, correct parts numbers
+    Ineffective inventory       assigned to avoid any confusion, parts placed in the right bins to reduce the time it takes to search            Fully
+2
+    management                  the parts when required, full inventory counts conducted and regular parts always available in               Implemented
+                                stock to meet demands.
+
+                                Implementing the inventory and procurement features within SAP to improve process efficiencies,
+    New processes were          for e.g., automating the inventory levels for parts based on demand, automating the procurement                  Fully
+3   not fully utilized in the   of parts, implementing approval process flow for any changes to key fields such as re-order points           Implemented
+    new SAP system              within inventory management.
+
+                                Develop contracts with vendors for obtaining high demand bus parts to reduce the overall time it
+    Ineffective inventory                                                                                                                        Fully
+4                               takes to procure the parts.
+    management                                                                                                                               Implemented
+                                Strengthening the management oversight of Store Operations to ensure that resourcing and
+    Ineffective inventory                                                                                                                        Fully
+5                               performance aspects are well managed.
+    management                                                                                                                               Implemented
+    Inadequate support          Continuing and enhancing support to the Stores Operations staff in the use of the new SAP
+    provided to Stores          system to make staff more effective in their day-to-day operations. A formal assessment should be
+                                                                                                                                                 Fully
+6   Operation staff in the      made on the skill sets of the Stores Operations staff in using the new SAP system and actions
+                                                                                                                                             Implemented
+    use of the new SAP          should be taken accordingly.
+    system
+                                Enhancing monitoring of number of buses that are booked out every day compared to the service
+                                demand and identifying trends of actual service levels, reasons for bus shortages or when the spare
+    Lack of data-driven         buses are running low and implementing measures to increase the spare buses to an acceptable level.              Fully
+7                               Identifying roles and responsibilities within Saskatoon Transit of who would be responsible for
+    decision making                                                                                                                          Implemented
+                                monitoring and implementing measures to meet the service demand.
+
+    Ineffective governance      Building strong stakeholder relationships with unions, Saskatoon Transit staff, Bus Riders of Saskatoon,
+    processes                   and City's leadership by conducting regular meetings and communication on transit issues and working             Fully
+8                               together to resolve such issues.                                                                             Implemented
+
+    Ineffective governance      The City's leadership should strengthen the oversight of Saskatoon Transit operations by probing into
+                                                                                                                                                 Fully
+9   processes                   transit issues and obtaining regular reporting on the performance of Saskatoon Transit.
+                                                                                                                                             Implemented
+
+                                                                                                                                                 Page 3 of 7
+                           Summary of Fully Implemented Recommendations
+                                                                                                                                        Implementation
+#            Theme                                                Recommendations Summary
+                                                                                                                                            Status
+     Ineffective governance    Expediting efforts in hiring a permanent Director of Saskatoon Transit and in the meantime, explore            Fully
+10   processes                 opportunities to appoint a full-time interim Director to lead transit operations.                          Implemented
+
+     Ineffective governance    Developing a triage process that would assist in prioritizing work on buses with less or complex               Fully
+     processes                 maintenance issues to meet the service demand. Administration may explore the option of hiring a           Implemented
+11
+                               planning scheduler in the maintenance area to streamline the prioritization of repairs.
+
+     Lack of data-driven       Implementing measures to obtain accurate and timely data related to preventative maintenance, buses
+                                                                                                                                              Fully
+13   decision making           waiting for parts, etc. for timely decision making.
+                                                                                                                                          Implemented
+     Ineffective               Developing strong communication and accountability processes so available buses are always booked              Fully
+     communication             out to meet the service demand.                                                                            Implemented
+14
+     processes
+
+     Lack of adherence to PM   Defining clear roles and responsibilities and accountability processes for managing the program.               Fully
+15   schedule                                                                                                                             Implemented
+
+     Gap in communication      Saskatoon Transit Administration should carefully review and analyze transit information before making
+                                                                                                                                              Fully
+18   and reporting             a public disclosure to ensure accuracy of information.
+                                                                                                                                          Implemented
+     Gap in communication      Developing and implementing formal communication timelines for reporting of service disruptions to             Fully
+19   and reporting             public and ensure that adequate lead time is provided to riders to allow for alternative travel plans.     Implemented
+
+     Gap in communication      Revising the wording for service disruption alerts and news release for better clarity.                        Fully
+20   and reporting                                                                                                                        Implemented
+
+     Gap in communication      Maintain record of times when the service alerts are posted.                                                   Fully
+21   and reporting                                                                                                                        Implemented
+
+                               Saskatoon Transit Administration should conduct a workplace culture audit t and develop and
+     Workplace culture                                                                                                                        Fully
+22                             implement strategies to improve the workplace culture.
+                                                                                                                                          Implemented
+
+
+
+
+                                                                                                                                              Page 4 of 7
+        Summary of Partially and Substantially Implemented Recommendations
+                                                                      Implementation             Administrative Comments                      Updated
+#         Theme             Recommendations Summary
+                                                                          Status                                                              Timeline
+     Lack of key          Developing key performance indicators                         Standard Repair Time (SRT) project completion is      Dec 2025
+     performance          or standard repair times and track and                        dependent on the continued evaluation and
+     indicators for Bus   measure bus repair times against the                          feasibility of M5 or other Enterprise Asset
+     repairs.             standard repair times to align with other                     Management systems that more closely match
+                          municipalities and private sector.                            transit needs with system abilities. Further items
+                          Develop comprehensive policies and                            to complete:
+                          procedures at Saskatoon Transit and                           a. Plan to finalize and input new M5 job codes.
+                          communicate widely to staff.                                  b. Plan to establish a baseline SRT of very
+                                                                          Partially
+12                                                                                      common repairs for first phase.
+                                                                        Implemented
+                                                                                        c. Plan to communicate SRTs and why we are
+                                                                                        doing that with the staff and union.
+                                                                                        d. Plan to develop robust SRT tracking process.
+                                                                                        e. Plan to learn analyse and coach staff to meet
+                                                                                        SRTs.
+                                                                                        f. Plan to establish SRT for remaining job codes
+                                                                                        for the phase 2 repairs.
+
+     Lack of adherence    Tracking and monitoring the performance                       Report link needs to be refreshed and data will be    Dec 2024
+                                                                        Substantially
+     to PM schedule       of the program against the preventative                       reviewed weekly.
+16                                                                      Implemented
+                          maintenance schedule.
+
+     Lack of adherence    Identifying reasons for non-conformance                       Report link needs to be refreshed and data will be    Dec 2024
+     to PM schedule       to the preventative maintenance                               reviewed weekly.
+                          schedule and developing strategies and        Substantially
+17                        actions to ensure conformance to the          Implemented
+                          schedule.
+
+
+
+
+                                                                                                                                             Page 5 of 7
+AUDIT REMARKS:
+Out of a total of 22 audit recommendations in the Saskatoon Transit investigation report, 19 have been fully implemented, 2 have been
+substantially implemented, and 1 has only been partially implemented.
+The Administration is working on the remaining 3 recommendations and the Independent Office of the City Auditor will keep following up until
+100% implementation of all recommendations is achieved.
+
+
+
+
+                                                                                                                                 Page 6 of 7
+AUDIT RISK RATING GUIDE
+
+
+   •   Help Administration and the City Council to assess results quickly.
+   •   Help Administration to prioritize implementation of the recommendations.
+   •   Provides the basis for prioritizing internal audit follow-up.
+   •   Makes cross-organizational comparison easier.
+
+
+                                                            Criteria
+                                                                                                                                  Risk Rating
+
+Corporate level loss, material reporting misstatement, critical reputation, or financial impact; critical impact on operational
+performance, occurrence of fraudulent activities, critical unethical conduct, or critical breach in laws and regulations /          Critical
+policies and procedures. Remediation of the finding should be immediately prioritized.
+
+Significant impact to the achievement of objectives. Significant risk of service disruption, threat to timely and effective
+service delivery affecting clients or high possibility of occurrence of fraud. High risk impact on reputation, financial, or         High
+operations. Significant breach in laws and regulations and policies and procedures.
+
+Moderate impact to the achievement of objectives. Moderate risk of service disruption, threat to timely and effective
+service delivery affecting clients or occurrence of fraud. Moderate risk impact on reputation, financial, or operations.           Medium
+Moderate breach in laws and regulations / policies and procedures. Requiring process change/improvement to reduce the
+likelihood or impact of the risk in the future.
+
+Minor impact to the achievement of objectives. Low/minimal risk of service disruption, threat to timely and effective
+service delivery affecting clients. Low risk impact on reputation, financial, or operations or occurrence of fraud. Minor            Low
+breach in laws and regulations / policies and procedures with limited consequences. Value added process improvement
+or enhancement.
+
+
+
+
+                                                                                                                                      Page 7 of 7
+

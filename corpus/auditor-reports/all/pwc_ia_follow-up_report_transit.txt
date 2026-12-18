@@ -1,0 +1,207 @@
+www.pwc.com/ca
+
+
+
+
+City of Saskatoon
+Internal Audit Follow-Up: Transit Resource Scheduling Update
+
+
+Submitted on:
+October 28, 2019
+
+
+
+
+                                                                       Creating leaders, inspiring people, bringing
+                                                               perspectives together to achieve what matters most.
+October 28, 2019
+
+City of Saskatoon SPC on Finance
+222 Third Avenue North
+Saskatoon, Saskatchewan S7K 0J5
+
+
+Internal Audit Follow-up: Transit Resource Scheduling Update
+
+Recommendation:
+
+  That the enclosed Internal Audit Follow-up Report for the Review of Transit Resource Scheduling be received as information
+
+
+
+Please find enclosed our report and status update on the City’s progress in implementing the internal audit recommendations outlined in
+the aforementioned report, originally presented to this Committee in May 2017.
+
+Yours truly,
+
+
+
+
+Jesse Radu, CPA, CA
+Partner
+PricewaterhouseCoopers LLP
+
+
+
+
+PricewaterhouseCoopers LLP
+128 4th Avenue South, Suite 600, Saskatoon SK S7K 1M8
+T: +1 306 668, F: +1 306 852 1315, www.pwc.com/ca
+
+“PwC” refers to PricewaterhouseCoopers LLP, an Ontario limited liability partnership, which is a member firm of PricewaterhouseCoopers International Limited, each member firm of which is a separate legal entity.
+1. Background
+At the time of our internal audit project, Saskatoon Transit had been experiencing challenges in providing transit services in an efficient and
+effective manner. During 2015, a new leadership team was established at Saskatoon Transit with the objective to rebuild relationships with
+employees and customers. Our review was conducted to examine Saskatoon Transit’s resource management, including the scheduling of
+operators and the scheduling of spareboards, and to identify improvements with respect to how to more efficiently utilize available
+technology and/or enhance current processes to realize efficiencies in operating costs.
+During 2015, Saskatoon Transit had developed a 5-year strategic plan and developed performance measures to improve its ability to self-
+assess the efficiency and effectiveness of services provided and to make improvements where needed. Saskatoon Transit was in the
+process of making efforts to further integrate technology into its operations in an attempt to enhance the customer experience and introduce
+further efficiencies internally.
+Our report concluded Saskatoon Transit had significant opportunities to improve its efficiency and effectiveness with respect to resource
+management, particularly with the utilization of available, paid-for technology and by eliminating manual processes and instead relying more
+heavily on data-based decision making. 1Our internal audit report was presented to SPC Finance on May 1, 2017, and included thirteen (13)
+recommendations.
+
+
+
+
+2. Update
+The current status of the thirteen (13) recommendations originally made to Saskatoon Transit, as of October 2019, is as follows:
+
+    -     5 recommendations have been fully addressed and completed
+    -     1 recommendation remains on track for spring 2020 completion
+    -     3 recommendations are partially complete and on-schedule
+    -     4 recommendations are delayed but either partially complete or in-progress
+
+Please refer to the attached Administration Response document which contains updates in the “Timeline for Full Implementation” column
+to provide context on the status of each individual item.
+
+
+
+
+PwC | Operating & Lifecycle Costs Update                                  3                                                        2019 Internal Audit Follow-up
+Administration Response – Current Status, Next Steps, and Timelines
+
+                       Recommendation                                            Response                                                    Timeline for
+                                                                                                                                         Full Implementation
+1a   We recommend that the administration establish a         Administration agrees with the recommendation.       By September 2017, a long-range implementation plan will
+     long-range technology implementation plan for            We have worked with IT Division to develop plans     be in place. It will become an annually updated plan, as
+     existing Trapeze modules (including FX, OPS, COM,        for how IT equipment, software (Trapeze, M5)         Saskatoon Transit and IT Division are continually refining IT
+     PASS and NOVUS) which outline short-term                 and other modules used within Transit will be        requirements and timelines in the interest of efficiency and
+     prioritized projects for each module with longer-term    researched, purchased, phased in and replaced        effectiveness of service.
+     planning in a way that maximizes benefit across the      when/if the time comes. We intend to continue
+     entire authority. The implementation plan should also    building the relationship with the IT Division to    2019 Update - Complete
+     consider broad based risk factors and                    ensure that the City of Saskatoon is getting value
+     financial/operational implications.                      for money.
+1b   We recommend that the administration appoint in-         Administration agrees with the recommendation        Individual area champions will be selected, trained and in
+     house Trapeze champions to assist the Transit staff      and have been working with the individual            place by June 2018. There will be many in place prior to
+     become well oriented with the system, particularly       sections within Saskatoon Transit to identify and    that but some of the additional modules are being activated
+     with respect to currently available but underutilised    train Champions for the various modules of           in the fall of 2017.
+     modules. These individuals will be the “go-to-person”    Trapeze and M5.
+     for Trapeze related training and questions and serve                                                          2019 Update - Complete
+     as the liaison with the system provider.
+1c   We recommend that the administration develop a           Administration agrees with the recommendation.       Individual sections will be responsible for confirming the
+     policy/user manual for Trapeze to assist in training                                                          duties required by Champions, as well as the new roles for
+     and succession planning.                                                                                      the additional modules (i.e. workforce management).
+                                                                                                                   Vendor provided manuals will be used as foundational
+                                                                                                                   documents and augmented as required. This task will be
+                                                                                                                   complete by December of 2018.
+
+                                                                                                                   2019 Update – Partially Complete – Ongoing – most have
+                                                                                                                   been documented, as functionality expands further
+                                                                                                                   documentation is being developed
+
+2    We recommend that the administration conduct a           Administration agrees with the recommendation.       Formal review of the dispatch process will be completed by
+     formal review of the dispatch process to determine       We will work to further define mandate, structure    the end of 2017.
+     dispatch workload and capacity, as well as,              and accountability in the Dispatch unit.
+     opportunities for efficiencies with the utilization of                                                        2019 Update – Delayed – In progress – dispatch staff is
+     current software.                                                                                             actively working with Trapeze to fully utilize the Ops
+                                                                                                                   Scheduling Assistant functionality
+3a   We recommend that the administration improve             Administration agrees with the recommendation.       This task will be complete by June of 2017.
+     coordination and synchronization with Planning           More liaison has already started with Planning
+     And Development. Creating transit-supportive             and Development and Transportation Divisions         2019 Update - Complete
+     communities relies on the continued effective            with the aim of ensuring that designs include
+     coordination of Planning and Development and             transit needs from the start. When the Planning
+     Saskatoon Transit so they are mutually supportive.       Engineer position is hired within Saskatoon
+     When Saskatoon Transit and Planning and                  Transit this should become even more of the
+     Development make decisions in isolation, it can lead     norm rather than the exception.
+     to patterns of development that are difficult and
+     inefficient to serve by Saskatoon Transit.
+
+                                                                                                                                                                       Page 1 of 3
+Administration Response – Current Status, Next Steps, and Timelines
+
+3b   We recommend that the administration, in conjunction     Administration agrees with the recommendation.        Timeline for this project will be developed in consultation
+     with Planning and Development, develop a standard                                                              with Transportation and Planning and Development
+     or criteria to consider when exploring expansion and                                                           Divisions. By October 2017 a framework process for
+     adjustment of transit services.                                                                                neighbourhood transit service expansion will be developed.
+
+                                                                                                                    2019 Update – Partially Complete – Transit Service
+                                                                                                                    Standards Document is in final draft and will be presented
+                                                                                                                    to the public for engagement prior to completion
+
+3c   We recommend that the administration finalize the        Administration agrees with the recommendation.        There have been initial discussions with Planning and
+     establishment of service level guidelines which                                                                Development regarding just such a policy. A draft of this
+     describe items such as neighborhood density, stop                                                              policy will be developed by October 2017 based on industry
+     locations and passenger loads.                                                                                 best practice from other Canadian Municipalities.
+
+                                                                                                                    2019 Update – Partially Complete – Transit Service
+                                                                                                                    Standards Document is in final draft and will be presented
+                                                                                                                    to the public for engagement prior to completion
+
+3d   We recommend that the administration track formal        Administration agrees with the recommendation         Saskatoon Transit will incorporate this information into the
+     ridership data by route and stop.                        and will continue to refine the data it collects to   Annual Report for 2019, to be released in Spring 2020.
+                                                              offer improved reporting abilities.
+                                                                                                                    2019 Update – On Track
+
+4    We recommend that the administration perform             Administration agrees with the recommendation.        Saskatoon Transit will incorporate this information into the
+     periodic reviews of ridership, usage, and on-time                                                              Annual Report for 2018, to be released in Spring 2019.
+     performance of the transit networks to assess their
+     efficiency and effectiveness. At-least annually,                                                               2019 Update – Partially Complete – Delayed – route and
+     Saskatoon Transit should determine the revenue-to-                                                             location based ridership data has limited portions of this
+     cost ratio of each route as well as ridership based on                                                         review for the 2018 Annual Report. It is anticipated that (as
+     stops, neighborhood and time of day                                                                            per 3d) information for 2019 will be more complete.
+
+5    We recommend that the administration establish           Administration agrees with the recommendation         Saskatoon Transit will incorporate this information into the
+     methods to collect information required to assess        and will further expand on the yearly reporting it    Annual Report for 2017, to be released in Spring 2018.
+     performance and analyse whether progress is being        provides in its Annual Report.
+     made on the 5 year plan. Performance targets should                                                            2019 – Update – Complete
+     be developed in alignment with Municipality
+     Benchmarking Network Canada (MBNCanada) and
+     Canadian Urban Transit Association (CUTA).
+6    We recommend that the administration utilize Trapeze     Administration agrees with the recommendation.        Saskatoon Transit will incorporate this information into the
+     to track and monitor service hours and determine the                                                           Annual Report for 2018, to be released in Spring 2019.
+     true cost of service per hour. More comprehensive
+     data collection and analysis would enable Saskatoon                                                            2019 Update – Partially Complete – Delayed – a review of
+     Transit to better understand the cost and level of                                                             data in 2019 has better determined actual and planned
+     service being provided to citizens, thereby ensuring                                                           service hours for 2018 and 2019. Reporting planned to be
+                                                                                                                    included in the 2019 Annual report
+
+
+                                                                                                                                                                        Page 2 of 3
+Administration Response – Current Status, Next Steps, and Timelines
+
+     adequate funds are in place to effectively achieve the
+     desired level of service.
+7    We recommend that the administration review the          Administration agrees with the recommendation.   Formal review of the spareboard rules will be completed by
+     Spareboard rules in accordance with the CBA.                                                              the end of 2017.
+
+                                                                                                               2019 Update – Delayed – reviews and discussions continue
+                                                                                                               informally and during collective bargaining sessions.
+                                                                                                               Formal reviews to begin no later than first quarter of 2020.
+8    We recommend Saskatoon Transit begin tracking and        Administration agrees with the recommendation.   Saskatoon Transit will incorporate this information into the
+     monitoring on-time performance using Trapeze with                                                         Annual Report for 2018, to be released in Spring 2019.
+     the intention of identifying the root cause of on-time
+     and/or late trips. The data should be used to plan a                                                      2019 Update – Complete
+     course of action and presented in part with strategic
+     decisions made to improve efficiency within their
+     service delivery model.
+
+
+
+
+                                                                                                                                                                  Page 3 of 3
+

@@ -112,3 +112,99 @@
 
 ---
 
+
+## Continuous Assurance Audit (Internal Auditor)
+
+*Source: Continuous_Assurance_Audit_Report.txt*
+
+- [CRITICAL] **Lack of segregation between purchasing and receiving functions**
+  Risk of fraud. Supply Chain Management should avoid segregation of duties issues.
+
+- [CRITICAL] **Purchase Orders created AFTER receipt of vendor invoice**
+  Risk of not following competitive bid process and purchasing protocols. POs created retroactively after invoices received.
+
+- [HIGH] **Vendors with only P.O. Box addresses**
+  Increase the risk of fictitious vendors. Finance should obtain physical addresses.
+
+- [HIGH] **Ineffective P-Card deactivation and split purchase prevention**
+  Processes for deactivation of P-Cards and preventing split purchases are ineffective.
+
+- [HIGH] **Large employee vacation balances**
+  Resulting in significant financial liability. HR should strengthen management.
+
+- [MEDIUM] **Timesheets not submitted/approved for hourly employees**
+  Large number of timesheets not submitted and approved.
+
+- [MEDIUM] **Network accounts for departed contractors/employees not deactivated**
+  Need to strengthen controls related to managing network accounts.
+
+- [INFO] **Audit states**: "we did not find any evidence of occurrence of fraud or material inaccurate payments" — but control weaknesses are significant.
+
+---
+
+## Fleet Services Audit (Phase 2)
+
+*Source: Fleet_Services_Phase_2_Final_Audit_Report.txt*
+
+- [CRITICAL] **Fuel management controls need strengthening — FRAUD-RELATED RISKS**
+  "Due to fraud-related risks, detailed findings and recommendations will be presented in-camera."
+  The auditor explicitly flags fraud risk in fuel management and keeps details secret.
+
+- [HIGH] **Saskatoon Fire Fleet Management**
+  No fleet management system or formal asset management plan.
+
+- [HIGH] **Compliance with vehicle inspection regulations**
+  Risk of unlicensed operators operating City fleet. Daily inspection reports not monitored.
+
+- [MEDIUM] **Service Level Agreements between Fleet Services and user groups**
+  SLAs should clearly define metrics and cost thresholds.
+
+---
+
+## Transit Internal Audit (2016)
+
+*Source: transit_internal_audit_report_final_public_version_april_25.txt*
+
+- [HIGH] **3 high-risk/impact findings, 8 total findings, 10 recommendations**
+  Resource management and scheduling inefficiencies.
+
+- [MEDIUM] **Costs per rider up 14%, ridership down 7% (2013-2015)**
+  Operator costs up 4%, total transit costs up 5%.
+
+- [INFO] **~$38.5M spent on Conventional Transit in 2015**, 43% on operator remuneration, 2% on overtime.
+
+---
+
+## Snow & Ice Management Audit
+
+*Source: internal_audit_report_-_snow_and_ice_management_-_public_spcf.txt*
+
+- [MEDIUM] **Contractor vs. employee cost mix may not be sustainable**
+  City's phased-in approach to city-wide snow removal will increase contractor costs.
+  Budget increased to $12.7M in 2016.
+
+- [INFO] **Historic cost comparison with other municipalities included** in Appendix B.
+
+---
+
+## Investigation of Service Disruptions in Saskatoon Transit
+
+*Source: Investigation_Report_-_Investigation_of_Service_Disruptions_in_Saskatoon_Transit_R.txt*
+
+- [HIGH] **Winter 2021-2022 transit disruptions caused by INTERNAL factors**
+  "Main reasons... include ineffective operations of stores in Transit, ineffective governance
+  processes and an ineffective preventative maintenance program. These disruptions were due to
+  internal factors and can be avoided in the future."
+  Publicly blamed on weather, parts shortage, and old buses — actually internal mismanagement.
+
+- [HIGH] **Ineffective stores/inventory operations within Transit**
+  Inventory management issues, wrong parts numbers, parts in wrong bins, no regular inventory counts.
+
+- [HIGH] **Ineffective governance processes**
+  Need to increase management presence, implement accountability frameworks, improve
+  supervisor-to-staff ratio, expedite recruitment for Director of Transit.
+
+- [HIGH] **Ineffective preventative maintenance program**
+  Need to track and monitor preventative maintenance against schedule.
+
+---

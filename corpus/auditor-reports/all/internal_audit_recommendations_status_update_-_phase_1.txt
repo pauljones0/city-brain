@@ -1,0 +1,461 @@
+INTERNAL AUDIT RECOMMENDATIONS STATUS UPDATE
+             DASHBOARD – PHASE 1
+
+              As of September 30, 2021
+
+
+
+
+                                           Page 1 of 11
+Internal Audit Recommendations Implementation                            Internal Audit Recommendations Implementation
+                 Status Overview                                                         Status by Project
+                                                                   Fraud Risk Program Assessment                              23             3       9          6    1
+                                                                            CO2 Reduction Initiatives   2 2 11
+            11                                                        HR Health Check Engagement            5       2
+                                  Fully Implemented / Closed
+           11%
+                                                                     Parks Service Levels and Asset… 3 1                6   1
+      17                          Substantially Implemented
+                       43                                                        Business Continuity        6
+     16%
+                      41%         Partially Implemented
+                                                                              Contract Management       2           7
+                                  Initial Stage                Infrastructure Investment Evaluation         7           1 3
+        24
+       23%                        Not Started / Deferred                          Access and Privacy 1          6       212
+                  9
+                                                                                                        0                   10        20            30              40           50
+                 9%
+                                                                       Fully Implemented / Closed       Substantially Implemented           Partially Implemented
+                                                                       Initial Stage                    Not Started / Deferred
+
+
+
+ In-Progress Recommendations by Risk Rating                                   Key In-Progress Recommendations by Theme
+                                                                               HR Technology
+
+              7                                                                                                                     CO2 Reduction Goals
+             12%
+
+                                                                                                                                           Access and Privacy
+                             24               High Risk           Parks
+                            39%                                   Service
+                                              Medium Risk         Levels
+
+                                                                                                                                              Business
+                                              Low Risk                                                                                        Continuity
+                                                               Vendor
+        30                                                     Management
+       49%
+
+                                                                 Project Budgeting                                                 Contract Change
+                                                                  and Reporting                                                    Management
+
+
+
+
+                                                                                                                                                                         Page 2 of 11
+                            Summary of Implemented / Closed Recommendations
+                                                                                                                                        Risk
+ #            Theme                   Project                             Recommendations Summary
+                                                                                                                                       Rating
+
+        HR Project Execution                            Implementation of governance structure for project delivery across HR
+ 1-2    and Change             HR Health Check          processes and upskilling employees on change management and                     High
+        Management                                      project execution
+
+        HR – Strategic                                  Identify skills for HR to be a strategic partner for business. Conduct skill
+ 3                             HR Health Check                                                                                          High
+        Partner                                         gap analysis and develop plans to close the gap
+
+        HR Organizational                               Review inefficiencies of current organizational structure and design new
+ 4                             HR Health Check                                                                                          High
+        Structure                                       model to align with the new strategy as well as people and processes
+
+        CO2 Reduction          CO2 Reduction
+ 5                                                      Develop a realistic emission reduction strategy with reasonable targets         High
+        Strategy               Initiatives
+
+        Parks Inventory        Parks Service Levels &   Review of inventory to ensure proper equipment and remove
+ 6                                                                                                                                      High
+                               Asset Management         underutilized equipment
+
+        CO2 Reduction –        CO2 Reduction            Develop Marginal Abatement Cost Curve (MAC) specific to the City's
+ 7                                                                                                                                     Medium
+        Risk Measurement       Initiatives              circumstances as a minimum tool to support decision making
+
+                               Parks Service Levels &   Implement the use of a formal work order system for the repair and
+ 8      Parks Service Levels                                                                                                           Medium
+                               Asset Management         maintenance process
+
+                               Parks Service Levels &   Conduct an annual review of all rolling averages to reduce the risk of
+ 9      New Parks                                                                                                                      Medium
+                               Asset Management         underestimating the budget request
+
+                                                        Preparation of Alternative scenarios, development of tools and
+        Project Cost and       Infrastructure
+10-13                                                   templates, inclusion of intangible benefits in the proposal and                Medium
+        Budget                 Investment Evaluation
+                                                        collaboration with cross divisional teams
+
+        Capital Project        Infrastructure           Development of decision criteria, scoring methodology and rationale
+14-15                                                                                                                                  Medium
+        Approval               Investment Evaluation    supporting the infrastructure investment decision
+
+
+
+
+                                                                                                                                         Page 3 of 11
+                             Summary of Implemented / Closed Recommendations
+                                                                                                                                     Risk
+ #            Theme                   Project                            Recommendations Summary
+                                                                                                                                    Rating
+
+        Contract Technology                            Adoption of document controls and use of central repository for storing
+ 16                            Contract Management                                                                                  Medium
+        Enablement                                     contracts. Use of workflows for contract approvals
+
+                               Access and Privacy of   Design a formalized table-top training strategy to address privacy and
+ 17     Incident Management                                                                                                         Medium
+                               Information             breach incidents (Closed)
+
+        HR Project Execution
+                                                       Update project and change management processes, tools, and
+ 18     & Change               HR Health Check                                                                                      Medium
+                                                       templates
+        Management
+
+ 19     P-card Approval        Contract Management     Implementation of a centralized P-card approval system                        Low
+
+        Risk Integration
+                               Infrastructure          Business objectives included within directional plans identify prioritized
+ 20     within Directional                                                                                                           Low
+                               Investment Evaluation   risks and appropriate risk responses to drive performance (Closed)
+        Plans
+
+                               Fraud Risk Program
+21-43   Various                                                                                In Camera
+                               Assessment
+
+
+
+
+                                                                                                                                      Page 4 of 11
+                       Summary of HIGH Risk In-Progress Recommendations
+                                                                                                                          Revised
+                                                                                                   Implementation
+#        Theme                Project                  Recommendations Summary                                         Implementation
+                                                                                                       Status
+                                                                                                                         Timelines
+
+                                                Develop a Business Continuity Program which                              Not Available.
+    Policy & Program
+1                      Business Continuity      includes establishing governance and policies        Not Started     Dependent on approval
+    Management
+                                                and procedures                                                       of permanent resource
+
+                                                Document a Business Impact Analysis to identify                          Not Available.
+    Business Impact
+2                      Business Continuity      and prioritize sensitive areas and the impact of     Not Started     Dependent on approval
+    Analysis
+                                                disruption                                                           of permanent resource
+
+    Parks Service      Parks Service Levels &   Develop KPIs against which it assesses its
+3                                                                                                    Initial Stage         Dec 2023
+    Levels             Asset Management         performance
+
+                       Parks Service Levels &   Develop a process for approval of development
+4   New Parks                                                                                        Initial Stage         Dec 2022
+                       Asset Management         of new parks
+
+                                                Develop specific emission reduction goals and
+    CO2 Reduction –    CO2 Reduction
+5                                               aligned with an environmental management             Initial Stage         Aug 2022
+    Goal Setting       Initiatives
+                                                system.
+
+                                                Establish controls over the completeness,
+    Parks Asset        Parks Service Levels &                                                          Partially
+6                                               accuracy, reliability and validity of the asset                            Dec 2023
+    Management         Asset Management                                                              Implemented
+                                                information and data.
+
+    CO2 Reduction –    CO2 Reduction                                                                   Partially
+7                                               Build a plan to address the resourcing gap                                 On-going
+    Resourcing         Initiatives                                                                   Implemented
+
+    Vendor                                      Use of KPIs in project contracts and tracking          Partially
+8                      Contract Management                                                                                 Dec 2023
+    Management                                  vendor performance in the system.                    Implemented
+
+    HR Integrated                               Implementation of an integrated technology and         Partially
+9                      HR Health Check                                                                                     On-going
+    Technology                                  standardization of processes                         Implemented
+
+
+
+
+                                                                                                                                Page 5 of 11
+                            Summary of HIGH Risk In-Progress Recommendations
+                                                                                                                              Revised
+                                                                                                      Implementation
+ #           Theme                 Project                 Recommendations Summary                                         Implementation
+                                                                                                          Status
+                                                                                                                             Timelines
+
+                                                    Implementation of tiered reporting matrix at             Partially
+ 10     Project Reporting   Contract Management                                                                               Dec 2022
+                                                    project and portfolio levels                           Implemented
+
+                            Access and Privacy of   Communicate Privacy Policies and Procedures            Substantially
+ 11     Privacy Policies                                                                                                     March 2022
+                            Information             and track employee attestation                         Implemented
+
+        Privacy Training    Access and Privacy of   Develop a mandatory privacy training and               Substantially
+ 12                                                                                                                          March 2022
+        and Awareness       Information             awareness program                                      Implemented
+
+                            Fraud Risk Program
+13-24   Various                                                                                In Camera
+                            Assessment
+
+
+
+
+                                                                                                                                   Page 6 of 11
+                       Summary of MEDIUM Risk In-Progress Recommendations
+                                                                                                                         Revised
+                                                                                                   Implementation
+#        Theme                  Project                 Recommendations Summary                                       Implementation
+                                                                                                       Status
+                                                                                                                        Timelines
+
+                                                                                                                        Not available.
+    Business                                     Develop, implement, communicate, and report                            Dependent on
+1                        Business Continuity                                                         Not Started
+    Continuity Plans                             on the Business Continuity Plans                                        approval of
+                                                                                                                     permanent resource.
+
+                                                                                                                        Not available.
+                                                 Develop a process for review of the Business
+    Monitoring and                                                                                                      Dependent on
+2                        Business Continuity     Continuity program including developing a           Not Started
+    Performance                                                                                                          approval of
+                                                 process for reporting performance
+                                                                                                                     permanent resource.
+
+                                                 Develop an environmental management system
+    CO2 Reduction –      CO2 Reduction
+3                                                that includes high level goals, objectives, and     Not Started          Dec 2023
+    Goal Setting         Initiatives
+                                                 targets
+
+    Parks Service        Parks Service Levels    Establish a procedure for tracking, monitoring,
+4                                                                                                    Not Started          Dec 2023
+    Levels               and Asset Management    and reporting on progress against KPIs
+
+                                                 Implement checklist during project checkpoints
+    Privacy Impact       Access and Privacy of
+5                                                and assess privacy controls throughout the          Not Started         March 2022
+    Assessment           Information
+                                                 project and on newly implemented projects
+
+    Third Party          Access and Privacy of   Implement a third-party onboarding and off
+6                                                                                                    Not Started         June 2022
+    Privacy Program      Information             boarding program and policies
+
+    Parks Service        Parks Service Levels    Review and correct data input procedures for
+7                                                                                                    Initial Stage        Dec 2023
+    Levels               and Asset Management    jobs, costs, and revenues
+
+    Parks Service        Parks Service Levels
+8                                                Monitor irrigation trouble reports                  Initial Stage        Dec 2023
+    Levels               and Asset Management
+
+
+
+
+                                                                                                                                 Page 7 of 11
+                           Summary of MEDIUM Risk In-Progress Recommendations
+                                                                                                                              Revised
+                                                                                                         Implementation
+ #          Theme                   Project                 Recommendations Summary                                        Implementation
+                                                                                                             Status
+                                                                                                                             Timelines
+
+                                                     Define human capital and technology
+       Parks Asset           Parks Service Levels    requirements for maintaining asset
+9-10                                                                                                       Initial Stage      Dec 2023
+       Management            and Asset Management    management and increase collaboration with
+                                                     working groups
+
+       Strategic Plan        Infrastructure          Improve timelines and focus of the Strategic
+11                                                                                                         Initial Stage   December 2025
+       updates               Investment Evaluation   Plan update process
+
+       Strategic Plan -
+                             Infrastructure          City prioritize the key performance indicators
+12     Measure and                                                                                         Initial Stage   December 2025
+                             Investment Evaluation   included within the Strategic Plan
+       Monitor outcomes
+
+       Consideration of                              Integrate risk within the Strategic Plan update
+                             Infrastructure
+13     risks in Strategy                             process and revisit as part of the next four-year     Initial Stage   December 2025
+                             Investment Evaluation
+       development                                   update.
+
+       Privacy Training      Access and Privacy of   Develop Privacy Procedures to assist business
+14                                                                                                         Initial Stage    Not Available
+       and Awareness         Information             in completing their day-to-day operations
+
+                                                     Review core HR processes to streamline,                 Partially
+15     HR Processes          HR Health Check                                                                                  On-going
+                                                     improve and document processes                        Implemented
+
+       CO2 Reduction –
+                             CO2 Reduction           Implement a system for the data management              Partially
+16     Data                                                                                                                   Dec 2021
+                             Initiatives             cycle                                                 Implemented
+       Management
+
+                                                     Develop PbD policy and procedures to ensure
+       Privacy by Design     Access and Privacy of                                                           Partially
+17                                                   privacy implications are considered at the                              March 2022
+       (PbD)                 Information                                                                   Implemented
+                                                     design stage
+
+                                                     Enhance breach protocols to include roles and
+       Incident              Access and Privacy of                                                           Partially
+18                                                   responsibilities and develop a centralized                            December 2021
+       Management            Information                                                                   Implemented
+                                                     breach management record system
+
+                                                                                                                                     Page 8 of 11
+                           Summary of MEDIUM Risk In-Progress Recommendations
+                                                                                                                            Revised
+                                                                                                       Implementation
+ #           Theme                  Project                 Recommendations Summary                                      Implementation
+                                                                                                           Status
+                                                                                                                           Timelines
+
+        Project Budget                               Enhance budget and cost monitoring to include     Partially
+ 19                          Contract Management                                                                        December 2022
+        and Cost                                     a formal monitoring template                      Implemented
+
+                                                                                                       Partially
+ 20     Project Schedule     Contract Management     Implement an overall project schedule template                     December 2023
+                                                                                                       Implemented
+
+                                                     Consider formal documentation and
+        Contract Change                                                                                Partially
+ 21                          Contract Management     implementation of procedures and templates to                      December 2023
+        Management                                                                                     Implemented
+                                                     support change management activities.
+
+                                                     Review current Risk Management policy and
+                                                                                                       Partially
+ 22     Project Risk         Contract Management     determine how it can be implemented at the                         December 2022
+                                                                                                       Implemented
+                                                     divisional and functional level
+
+        Privacy Training     Access and Privacy of   Evaluate Privacy training program to ensure key   Substantially
+ 23                                                                                                                     March 2022
+        and Awareness        Information             policies and procedures are included              Implemented
+
+        Privacy Program      Access and Privacy of   Appoint privacy champions to act as liaisons      Substantially
+ 24                                                                                                                     Dec 2021
+        and Framework        Information             with the Privacy Office.                          Implemented
+
+        Privacy Impact       Access and Privacy of   revisit new / changed risks to personal           Substantially
+ 25                                                                                                                     March 2022
+        Assessment           Information             information and update responses to such risks    Implemented
+
+        Incident             Access and Privacy of   Indicate procedures related to breaches of        Substantially
+ 26                                                                                                                     December 2021
+        Management           Information             citizen and/or employee information               Implemented
+
+                             Fraud Risk Program
+27-30   Various                                      In Camera
+                             Management
+
+
+
+
+                                                                                                                                     Page 9 of 11
+                              Summary of LOW Risk In-progress Recommendations
+                                                                                                       Implementation        Revised
+#            Theme                                        Recommendations Summary                                         Implementation
+                                    Project                                                                   Status
+                                                                                                                            Timelines
+
+1                                                   Develop a process for conducting post-                Not Started        Not Available.
+      Evaluation and
+                              Business Continuity   incident assessments including follow-up on                         Dependent on approval
+      Improvement
+                                                    corrective actions                                                  of permanent resource
+
+2                                                                                                         Not Started        Not Available.
+      Awareness and                                 Raise awareness, provide training, and
+                              Business Continuity                                                                       Dependent on approval
+      Training                                      integrate Business Continuity into projects
+                                                                                                                        of permanent resource
+
+3     Strategic Plan -                                                                                      Partially
+                              Infrastructure
+      Long-term financial                           City directional plans demonstrate                    Implemented
+                              Investment                                                                                      On-going
+      sustainability within                         consideration of all strategic goals
+                              Evaluation
+      directional plans
+
+4                                                   Enhance practice for transferring capital               Partially
+                              Contract
+      Contract Close Out                            projects to programs as part of the close-out         Implemented      December 2023
+                              Management
+                                                    process.
+
+5-7                           Fraud Risk Program                                                  In Camera
+      Various
+                              Assessment
+
+
+
+
+                                                                                                                                         Page 10 of 11
+INTERNAL AUDIT RISK RATINGS GUIDE
+
+Internal Audit has introduced risk rating to prioritize the internal audit recommendations in the report. The benefits of the rating are to:
+
+      Help Administration and the City Council to assess results quickly.
+      Help Administration to prioritize implementation of the recommendations.
+      Provides the basis for prioritizing internal audit follow-up.
+      Makes cross-organizational comparison easier.
+
+                                                     Criteria                                                              Risk Rating
+
+Corporate level loss, material reporting misstatement, critical reputation or financial impact; critical impact on
+operational performance, occurrence of fraudulent activities, critical unethical conduct, or critical breach in               Critical
+laws and regulations / policies and procedures. Remediation of the finding should be immediately prioritized.
+
+Significant impact to the achievement of objectives. Significant risk of service disruption, threat to timely and
+effective service delivery affecting clients or high possibility of occurrence of fraud. High risk impact on                    High
+reputation, financial, or operations. Significant breach in laws and regulations and policies and procedures.
+
+Moderate impact to the achievement of objectives. Moderate risk of service disruption, threat to timely and
+effective service delivery affecting clients or occurrence of fraud. Moderate risk impact on reputation, financial,
+                                                                                                                              Medium
+or operations. Moderate breach in laws and regulations / policies and procedures. Requiring process
+change/improvement to reduce the likelihood or impact of the risk in the future.
+
+Minor impact to the achievement of objectives. Low/minimal risk of service disruption, threat to timely and
+effective service delivery affecting clients. Low risk impact on reputation, financial, or operations or
+                                                                                                                                Low
+occurrence of fraud. Minor breach in laws and regulations / policies and procedures with limited
+consequences. Value added process improvement or enhancement.
+
+
+
+
+                                                                                                                                         Page 11 of 11
+

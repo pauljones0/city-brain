@@ -1,0 +1,415 @@
+AUDIT RECOMMENDATION
+FOLLOW-UP & STATUS
+UPDATE
+As of March 31, 2026
+Independent Office of the City Auditor
+May 6, 2026
+CONTENTS
+Executive Summary ................................................................................................................... 3
+Detailed Report .......................................................................................................................... 6
+   Fusion Wave 1 Implementation – August 2025....................................................................... 6
+   Financial Review – January 2025 ........................................................................................... 6
+   Project Management Processes – May 2024.......................................................................... 7
+   Fleet Services (Saskatoon Fire Department) – April 2023 ...................................................... 7
+   Parks Service Levels & Asset Management – September 2018 ............................................. 7
+   Carbon Dioxide (CO2) Reduction Initiatives – June 2018 ....................................................... 8
+   Business Continuity – June 2018............................................................................................ 8
+Appendices ...............................................................................................................................10
+   Appendix A – Audit Reports Excluded from this Status Update .............................................10
+   Appendix B – Implementation Status Guide ..........................................................................11
+   Appendix C – Risk Rating Guide ...........................................................................................12
+
+
+
+
+                                                                                                                              Page 2 of 12
+EXECUTIVE SUMMARY
+Background
+In accordance with the approved Internal Audit Charter, the Independent Office of the City
+Auditor (Office) obtains regular updates from the Administration on the implementation status of
+prior audit recommendations and performs follow-up procedures to assess effectiveness of
+implementation.
+The last Audit Recommendation Follow-up & Status Update was reported to the Standing Policy
+Committee on Finance on April 2, 2025.
+
+Objective and Scope
+The objective of the follow-up procedures was to assess the effectiveness of the actions taken
+by the Administration to address previous audit recommendations.
+The scope of the status update includes the following 13 audit reports (sorted by report date) as
+of March 31, 2026:
+
+   •   Fusion Wave 1 Implementation – August 2025
+   •   Financial Review – January 2025
+   •   Project Management Processes – May 2024
+   •   Staffing Review – November 2023
+   •   Continuous Assurance – October 2023 (Public and In Camera)
+   •   Fleet Services – April 2023 (Public and In Camera)
+   •   Investigation of Service Disruption in Saskatoon Transit – November 2022
+   •   Fraud Risk Program Assessment – March 2020 (In Camera)
+   •   Infrastructure Investment Evaluation – June 2019
+   •   Access & Privacy of Information – March 2019
+   •   Parks Service Levels & Asset Management – September 2018
+   •   Carbon Dioxide (CO2) Reduction Initiatives – June 2018
+   •   Business Continuity – June 2018
+
+Appendix A includes a list of prior audit reports that are excluded from this status update.
+
+Approach
+Status updates were requested from the Administration related to the audit recommendations
+and corresponding action plans. The Administration provided explanations and a self-
+assessment of the implementation status, as defined in Appendix B. Documentation was
+requested and reviewed to support any recommendation assessed as Fully Implemented.
+Additional inquiry and/or discussion took place, as needed, to conclude whether the Fully
+Implemented items were appropriately addressed prior to being considered closed.
+
+
+
+
+                                                                                          Page 3 of 12
+Summary of Follow-up Status
+The 13 audit reports in scope included a total of 158 recommendations, of which 130 (82%)
+were confirmed to be Fully Implemented (Closed) with the remaining 28 (18%) being in progress
+(Open). The following chart provides a further breakdown of the 158 recommendations by
+Implementation Status, as defined in Appendix B.
+                     Total Audit Recommendations by Implementation Status
+
+
+
+
+                                    6%
+                               9%
+                          3%
+                                                                         Fully Implemented / Closed
+                                                                         Substantially Implemented
+                                                                         Partially Implemented
+                                           82%
+                                                                         Initial Stage / Not Started
+
+
+
+
+Based on the follow-up procedures performed, the following four audit reports with 52
+recommendations were assessed as Fully Implemented and are considered closed. No further
+follow-up is planned for these items, and no details are included in this report:
+     • Staffing Review – November 2023
+     • Investigation of Service Disruption in Saskatoon Transit – November 2022 1
+     • Access & Privacy of Information – March 2019
+     • Infrastructure Investment Evaluation – June 2019
+
+
+
+
+1 Status update reported to the Standing Policy Committee on Transportation (January 13, 2026)
+
+
+
+
+                                                                                                  Page 4 of 12
+The following table summarizes the recommendation implementation status for the remaining
+nine audit reports in scope with breakdown of the 28 open recommendations by Risk Rating as
+defined in Appendix C.
+       Implementation Status Summary for Audit Reports with Open Recommendations
+
+
+
+
+The detailed report includes more information on the open recommendations, except for the In
+Camera items which are reported separately. No details are included for the 78
+recommendations determined to be closed.
+
+Next Steps
+The Office will continue to follow-up on the open recommendations with Administration until their
+action plans are Fully Implemented and/or the risks have been appropriately mitigated.
+
+
+
+
+                                                                                       Page 5 of 12
+DETAILED REPORT
+Risk            Recommendation                   Status 3        Target      Comments
+  2
+                   Summary                      Prior / Mar/26
+                                                                 Date 4
+
+                          Fusion Wave 1 Implementation – August 2025
+ M     Improve the overall training strategy n/a PI O: Dec-25 A new Organizational Change
+       and materials for future SAP                  R: TBD Management resource was to
+       upgrades / implementations.                            lead this work but was not
+                                                              hired. A temporary
+                                                              Communications employee
+                                                              was engaged to support the
+                                                              2025 SAP upgrade.
+                                                              Training materials will be
+                                                              updated as needed and as
+                                                              resources are available. This
+                                                              is expected to be a long-term
+                                                              and ongoing initiative.
+ M     Continue efforts to resolve open          n/a SI O: Dec-25 A stabilization project is in
+       issues including the use of external             R: Jun-27 progress and is expected to be
+       service providers for long-standing                        completed in early 2027.
+       items.                                                     Weekly issues reporting/
+                                                                  meetings and staff upskilling
+                                                                  are both ongoing activities.
+  L    Opportunity to improve usability of       n/a PI O: Dec-26 Improvements will be as
+       and access to process documents.                  R: TBD needed and as resources are
+                                                                  available. This is expected to
+  L    Opportunity to automate periodic          n/a PI O: Aug-26
+                                                                  be a long-term and ongoing
+       user access reviews.                              R: TBD initiative.
+
+                                Financial Review – January 2025
+ n/a Consider process automation such n/a PI O: Dec-27 Improvements have been
+  5  as Python integration for financial               made to the City’s reporting
+     data extraction, direct SAP                       and Power BI initiatives.
+     integration to reduce manual work,                Improved Power BI variance
+     and a modern financial planning tool              and capital reporting have
+     for long-term efficiency.                         been implemented which
+
+
+
+
+2 Risk Ratings defined in Appendix C
+3 Implementation Status defined in Appendix B
+4 O = Original / R = Revised
+5 Financial Review Report did not include Risk Ratings for the Findings.
+
+
+
+
+                                                                                         Page 6 of 12
+Risk           Recommendation                 Status 3        Target          Comments
+ 2
+                  Summary                    Prior / Mar/26
+                                                              Date 4
+
+n/a Adopt a driver-based model using          n/a PI O: Dec-26 integrates into SAP improving
+    integrated Excel templates and                   R: Dec-27 data access and usability. In
+    automation tools like Python, with a                       addition, the City is working
+    long-term goal of transitioning to                         with the Government Finance
+    modern planning software.                                  Officers Association to further
+                                                               review the recommendations
+                                                               and determine next steps.
+                         Project Management Processes – May 2024
+ M     Assess cost/benefit of implementing n/a PI O: Mar-26 Enterprise Project
+       a project management system.               R: Dec-26 Management System (EPMS)
+                                                            project initiated in 2025 and
+                                                            implementation expected by
+                                                            Q4 2026.
+ M     Enhance compliance with project        n/a PI O: Jun-25 Project Management Office
+       management standard and                       R: Dec-26 (PMO) structure and Project
+       framework through awareness,                            Tiers were approved and
+       training and monitoring procedures.                     established in 2025. PMO will
+                                                               assemble required Tier 1 and
+                                                               2 project documentation.
+                  Fleet Services (Saskatoon Fire Department) – April 2023
+ H     Implement the Fusion Enterprise        PI      PI O: Jun-24 The SFD has a general
+       Asset Management (EAM) module                      R: TBD direction established for how
+       to digitize workflows for asset                             to proceed, but the Asset
+       management and maintenance                                  Manager is required to
+       scheduling.                                                 complete this work effectively.
+ H     Once EAM is implemented, gather        PI      PI O: Sep-24 The Asset Manager position
+       and analyze data over a sufficient                 R: TBD was deferred until the 2025
+       period to assess resources required                         Budget. It is currently in the
+       to maintain Fire fleet.                                     final stages of negotiation
+                                                                   between the Administration
+ H     Develop a formal Asset                 PI      PI O: Sep-24
+                                                                   and the IAFF and is expected
+       Management Plan.                                   R: TBD to be hired in the next few
+ H     Ensure key assumptions (ex.            PI      PI O: Sep-23 months.
+       inflation, exchange rate) are                      R: TBD Once hired, it is expected to
+       considered when developing long-                            take approximately 18 months
+       term capital asset requirements.                            to implement these
+                                                                   recommendations.
+                Parks Service Levels & Asset Management – September 2018
+ H Develop a process to escalate and          IS      SI O: Sep-20 The Parks Department
+   obtain approval of development of                     R: Jun-27 currently operates using the
+   new parks.                                                      existing Park Development
+
+                                                                                          Page 7 of 12
+Risk            Recommendation                  Status 3        Target            Comments
+  2
+                   Summary                     Prior / Mar/26
+                                                                Date 4
+                                                                         Guidelines, Landscape
+                                                                         Development Guidelines and
+                                                                         the Standard Construction
+                                                                         Specifications for parks. They
+                                                                         are developing an overarching
+                                                                         document – the Park
+                                                                         Development Standards – that
+                                                                         will consolidate these existing
+                                                                         resources. Additionally, this
+                                                                         comprehensive document will
+                                                                         formalize the process to
+                                                                         escalate and obtain approval
+                                                                         for the development of new
+                                                                         parks.
+                    Carbon Dioxide (CO2) Reduction Initiatives – June 2018
+ M Develop an environmental                     IS      IS O: Dec-18 Implementation plan is
+   management system (EMS) that                            R: Dec-27 drafted. Rollout phase is being
+   includes high level goals, objectives                             scoped in coordination with
+   and targets, including those related                              other corporate activities. A
+   to deep decarbonization.                                          new Environmental Protection
+                                                                     Program Plan is being
+                                                                     developed to support EMS
+                                                                     integration.
+                                 Business Continuity – June 2018
+  H Develop a Business Continuity       NS 6 IS O: Dec-19 Implementation of these
+    Management System (BCMS)                    R: Mar-27 action items were delayed due
+    including governance (Charter,                        to lack of dedicated resources.
+    Sponsor and Committee) and                            The Corporate Service
+    supporting policies and procedures.                   Continuity Lead position was
+                                                          filled in July 2025.
+                                                          A decision report for the
+                                                          implementation of a Business
+                                                          Continuity Steering Committee
+                                                          will be taken to the Operations
+                                                          and Services Standing
+                                                          Committee in Q2 2026. If
+                                                          approved, the Committee will
+                                                          begin in Q3 2026.
+
+
+
+6 Status of the Business Continuity Audit was last reported as of September 30, 2021.
+
+
+
+
+                                                                                               Page 8 of 12
+Risk           Recommendation               Status 3        Target    Comments
+ 2
+                  Summary                  Prior / Mar/26
+                                                            Date 4
+
+ H Document and maintain Business        NS IS O: Dec-20 BIA process will be
+   Impact Analysis (BIA) to identify and       R: Jun-27 implemented pending the
+   prioritize sensitive areas, impact of                 creation of the above items.
+   disruption and continuity resource
+   requirements.
+ M Develop and implement Business           NS NS O: Dec-21 The timing and progress of the
+   Continuity Plans (BCP) including:               R: TBD remaining actions are
+   - Recovery strategy and costing                          dependent on the completion
+   - Stakeholder communications                             of the above items.
+   - Spending and cost-tracking
+   - Change and version control
+   - Status reporting
+   - BCP exercises
+ M Develop a performance monitoring   NS NS O: Dec-23
+   and reporting process for the BCMS        R: TBD
+   including independent reviews.
+ L     Develop a process for conducting    NS NS O: Dec-21
+       post-incident assessments including        R: TBD
+       follow-up on corrective actions.
+ L     Raise awareness, provide training    NS NS O: Dec-20
+       and integrate into projects.                R: TBD
+
+
+
+
+                                                                                  Page 9 of 12
+APPENDICES
+Appendix A – Audit Reports Excluded from this Status Update
+The following table summarizes the previous audit reports that are excluded from this update
+(sorted by report date):
+
+                                 Report
+        Audit Report                                           Explanation
+                                  Date
+
+                                           Administration’s action plans include target dates
+                                           throughout 2026 and 2027 with one item targeted for
+                                           completion in Q1 2028. Follow-up of relevant
+ Cybersecurity Controls Audit
+                                 Mar-26    recommendations will commence in late 2026 or
+ (In Camera)
+                                           early 2027 and will continue in the future based on
+                                           the target timelines. Status updates will be provided
+                                           In Camera when appropriate.
+                                           Most of Administration’s action plans include target
+                                           dates throughout 2026 and into 2027. Follow-up of
+ Risk Management Program         Oct-25    relevant recommendations will commence in late
+                                           2026 or early 2027 and will continue in the future
+                                           based on the target timelines.
+
+
+
+
+                                                                                     Page 10 of 12
+Appendix B – Implementation Status Guide
+The Independent Office of the City Auditor (Office) obtains regular updates from the
+Administration on the implementation status of prior audit recommendations. The Administration
+provides a self-assessment of the remediation status based on the guidance in the table below.
+Prior to considering them Closed, the Office reviews supporting evidence for Fully Implemented
+recommendations to verify that appropriate action was taken.
+
+
+    Audit Report                       Definition                       Audit Verification
+
+                   Administration has addressed the risk          Administration provides
+                   and recommendation by completing               evidence to support the action
+ Fully Implemented the agreed upon action plan or, upon           taken. To be considered Closed,
+      (Closed)     further evaluation, taken alternative          the Office must review evidence
+                   action to appropriately address the            and agree that the action taken
+                   risk.                                          mitigates the risk.
+
+   Substantially        Administration is nearing completion
+ Implemented (SI)       of the agreed upon action plan.
+                        Administration has initiated the action   Inquiry only. No verification
+     Partially
+                        plan and implementation is in             performed on Open items until
+ Implemented (PI)
+                        progress.                                 assessed by Administration as
+                                                                  Fully Implemented.
+                       Administration has not initiated the
+ Initial Stage (IS) or
+                       action plan or are in the initial stages
+  Not Started (NS)
+                       of implementation.
+
+
+
+
+                                                                                      Page 11 of 12
+Appendix C – Risk Rating Guide
+The Independent Office of the City Auditor has introduced a risk rating to prioritize the audit
+recommendations in the report. The benefits of the rating are to:
+
+   •   Help Administration and the City Council to assess results quickly.
+   •   Help Administration to prioritize implementation of the recommendations.
+   •   Provides the basis for prioritizing audit follow-up.
+   •   Makes cross-organizational comparison easier.
+
+
+                                    Criteria                                         Risk Rating
+
+ Corporate level loss, material reporting misstatement, critical reputation, or
+ financial impact; critical impact on operational performance, the
+ occurrence of fraudulent activities, critical unethical conduct, or a critical        Critical
+ breach in laws and regulations/policies and procedures. Remediation of
+ the finding should be immediately prioritized.
+ Significant impact on the achievement of objectives. Significant risk of
+ service disruption, a threat to timely and effective service delivery affecting
+ clients or a high possibility of occurrence of fraud. High-risk impact on              High
+ reputation, financial, or operations. A significant breach in laws and
+ regulations and policies and procedures.
+ Moderate impact on the achievement of objectives. Moderate risk of
+ service disruptions, a threat to timely and effective service delivery
+ affecting clients or occurrence of fraud. Moderate risk impact on
+ reputation, financial, or operations. A moderate breach in laws and                   Medium
+ regulations/policies and procedures. Requiring process
+ change/improvement to reduce the likelihood or impact of the risk in the
+ future.
+ Minor impact to the achievement of objectives. Low/minimal risk of service
+ disruption, threat to timely and effective service delivery affecting clients.
+ Low risk impact on reputation, financial, or operations or occurrence of
+                                                                                         Low
+ fraud. Minor breach in laws and regulations / policies and procedures with
+ limited consequences. Value added process improvement or
+ enhancement.
+
+
+
+
+                                                                                          Page 12 of 12
+

@@ -1,0 +1,2154 @@
+INDEPENDENT OFFICE OF THE CITY AUDITOR
+
+
+
+
+                  Staffing Review
+
+                     Audit Report
+
+
+
+                                         November 02, 2023
+
+
+
+
+                                                  Page 1 of 49
+Report Summary
+The Standing Policy Committee (SPC) on Finance, in its August 9, 2023, meeting passed a
+motion that the Independent Office of the City Auditor (Office) should review and assess the
+ratio of Full Time Equivalents (FTEs) to management positions and the cost of supervisors per
+FTE (overall and by each department) over the last five years and in comparison, with other
+cities and best standard metrics, if available. The report should be presented to SPC on Finance
+prior to the November 2024-25 multi-year budget.
+
+In accordance with the approved motion, the Office has conducted a review of FTEs at the City
+of Saskatoon (City). Where possible, we have included a comprehensive analysis to understand
+the context. The review was limited to providing an assessment of FTE growth overall and in
+relation to management positions.
+
+The analysis was largely based on the budgeted FTE information and temporary employees’
+data received from Administration. In most cases, detailed FTE comparison with other
+municipalities and best standard metrics were not possible due to lack of availability to public
+data. However, where possible, comparisons were shown. The review was largely internally
+focused, and trends were identified through analysis of FTE data over the last five years.
+The review focused on assessing the FTEs per thousand of Saskatoon residents, FTE growth
+by number and cost in the last five years, FTE growth in comparison with growth in Saskatoon’s
+population, change in FTEs by business line and service line, non-supervisory to supervisory
+ratios, supervisor cost per FTE overall and by each business line, management to non-
+management FTE comparison and review of temporary employees at the City.
+The following are the key highlights of the report:
+   1. The City’s FTEs grew at a consistent rate when compared with the population of
+        Saskatoon. The FTE per thousand residents stayed in the range of 10.6 – 10.7 from
+        2018 to 2022.
+   2. In the last five years, the FTE cost per resident increased from $ 891.4 to $ 989.3, which
+        equates to a cumulative increase of 11%. However, when adjusted for inflation, the FTE
+        cost per resident equates to a cumulative decrease of 2.1%.
+   3. From 2018 to 2022, FTEs have grown by 7.5% (2,874 to 3,090), which closely aligned
+        with the growth of Saskatoon’s Population, which grew by 7.2%. If the Saskatoon’s
+        population grows at the same rate as in 2022, we estimate that the budgeted FTEs
+        increase will closely match Saskatoon’s population growth.
+   4. The City’s operating FTEs per thousand residents for 2022 fell slightly below the mid-
+      range when compared to some other municipalities.
+   5. Currently, the ratio of non-supervisors to supervisors is 7.4: 1, which means that for
+      every supervisor, there are 7.4 non-supervisors. The supervisor cost per non-supervisor
+      FTE is around $ 18,010 which has increased by 14% in the last five years. This is
+      primarily due to increase in the number of supervisors in higher roles and increase in
+      compensation for supervisors both in the union and exempt roles. When adjusted for
+      inflation, the supervisor cost per non-supervisor FTE equates to a cumulative decrease
+      of 3.3%.
+   6. The supervisor FTEs increased at a slightly higher rate (11.4%) in the last five years
+      when compared to non-supervisor FTEs, which increased by 9.2%
+
+                                                                                          Page 2 of 49
+   7. In the last five years, 57 management FTEs were added, while 213 non-management
+       FTEs were added in the same period.
+   8. Out of the 57 management FTEs added in the last five years, 3 FTEs were top
+       management, 40 FTEs were middle management, and 14 FTEs were front-line
+       supervisors.
+   9. Temporary employees are added by Administration for a specific period or limited
+       duration of time. The temporary employees decreased from 180 FTEs at the end of 2021
+       to 159 FTEs at the end of 2022. As of July 2023, there were 206 temporary FTEs.
+   10. The annual temporary staff costs decreased from $ 12.79 million in 2021 to $ 11.08
+       million in 2022. For 2023, the annual temporary staff cost is around $ 10.15 million, out of
+       which 85% of the cost relates to temporary employees less than three years, while 15%of
+       the staff cost relates to temporary employees with over three years of service.
+   11. The breakdown of temporary positions into management and non-management
+       categories shows that as of July 2023, there are 18 management temporary employees
+       and 188 non-management temporary employees.
+   12. Out of the 206 temporary employees as of July 2023, 61.7% are less than one year, 29%
+       are between one and three years, 6.8% are between three and five years and 2.5% are
+       over five years.
+   13. The Statistics Canada Labour Force Survey on Job Permanency for all industries shows
+       that for 2022, temporary employees account for 11.9% of total employees. As of July
+       2023, the City’s temporary employees account for 5.94% of total employees.
+
+Recommendations Summary:
+Based on the review and analysis of FTEs at the City, we recommend that Administration
+should:
+   1. Closely monitor the growth of FTEs in relation to the growth of Saskatoon’s population to
+        ensure that the overall FTE growth continues to stay in alignment with the future growth
+        of the Saskatoon’s population.
+   2. Considering various analysis in the report as a starting point, conduct a business line-by-
+        business line review to assess and identify staffing efficiencies within the City. The
+        efficiency review should compare business lines with other municipalities as well as with
+        other business lines within the City. The value-for-money audits planned by the
+        Independent Office of the City Auditor in the future will also aid in assessing staffing
+        efficiencies.
+   3. Ensure that the organizational structure is accurately and timely updated in the system
+      to avoid the manual process of obtaining organizational structures from departments.
+   4. Closely monitor temporary positions to ensure they are required and add new temporary
+      positions based on operational needs and cost benefit analysis. Detailed analysis of
+      temporary positions by division and department, cost and length of service should be
+      shared with the Executive Leadership Team on a periodic basis for trends and decision-
+      making purposes.
+
+
+
+
+                                                                                        Page 3 of 49
+Administrative Response and Action Plan
+Section 1: City of Saskatoon FTE Growth in Comparison with the City’s
+Population Growth
+The Administration is supportive of the analysis outlined in the Audit report for this
+section. Specifically, that the City has added staff resources in line with the growth of
+the City. It is important to note that within this staff growth not only has the City
+addressed the needs of a growing City such as a growing network of roads, sidewalks
+and park spaces, resources have also been added to address new and emerging
+portfolios such as in Sustainability, Leadership Development, Indigenous Initiatives,
+REDI and cyber security.
+While the linkage to population growth makes some sense for many of the services
+provided by the City such as Parks, Roadways, Development, etc. there are many other
+factors that are contributing to FTE growth such as changing laws and compliance
+requirements and the addition of services and program for the existing population and
+resources to deliver on initiatives in the City’s strategic plan.
+Adding these portfolios in addition to servicing the needs of a growing City while
+remaining within population growth parameters is due to the City’s ongoing efforts to do
+more with less. While there is more work to do to ensure the City is the most efficient
+City possible, this analysis supports the fact the employee growth at the City has not
+been excessive.
+The Administration agrees with Recommendation #1 and has historically evaluated
+new FTE requests with population and network growth in mind and will continue to do
+so to with a target that FTE growth is equal to or less then population growth.
+Section 2: Comparison of FTE’s with other Municipalities
+The Administration is supportive of the analysis outlined in the Audit report for this
+section. The Administration presented a similar Full-Time Equivalent Municipal Comparison
+report to the July 25, 2023 Governance and Priorities Committee. As indicated by the
+City Auditor an apples-to-apples comparison is difficult between municipalities for a
+variety of reasons (service levels, outsourced vs. insourced, provincial jurisdiction, etc.)
+but both the City Auditor and previous Administrative report reach a similar conclusion
+that the City’s FTE’s are within or below the norm for staffing levels as compared to
+other municipalities.
+While analysis is helpful in illustrating the City’s resource requirements, the
+Administrations perspective is that this analysis provides little insight into the actual
+efficiency of a particular City. For example, a municipality who outsources all services
+would appear favourably in this analysis however, the cost to deliver those services
+could be significantly more. More in depth analysis surrounding business line by
+business line efficiency and value for money audits would be beneficial to continue to
+improve the City and ensure we are achieving the best value for taxpayer money.
+                                                                                   Page 4 of 49
+Section 3: City of Saskatoon FTE Change by Business and Service Line
+This section of the Audit report provides an overview of FTE’s that have been added
+since 2018. The Administration supports the analysis within this section of the report
+and notes that every FTE that has been added since 2018 were transparently presented
+and approved as part of the annual budget deliberations process.
+Section 4: Non-Supervisor to Supervisor Ratio
+This section of the Audit Report concludes that the City’s supervisor to non-supervisor
+ratios have stayed consistent over the period, from 7.5:1 in 2018 to 7.4:1 in 2023.
+Most supervisors at the City are not solely responsible for supervision duties. For
+example, a Fire Captain, Foreman or Accounts Payable Supervisor may have varying
+supervisory responsibilities, but a significant portion of their work requires them to
+perform other critical front line tasks such as responding to emergencies, service
+disruptions or performing more complex front line tasks.
+As the Auditor’s report notes there is no optimal supervisor to non-supervisor ratio.
+However, as the audit report mentions, the City of Edmonton completed a similar audit
+in 2019 (Edmonton FTE Review) which outlined their supervisor to non-supervisory ratio
+being 5.2:1 in 2020. The City of Edmonton Audit report also states:
+“The City has added supervisors at a higher rate than staff. While non-supervisory staff
+declined by 1% between 2017 and 2020, supervisors increased by 21%.”
+This has not been the case in Saskatoon as evidenced by our consistent supervisor to
+non-supervisory ratios (7.5:1 to 7.4:1 over five years).
+As per previous sections, a more in-depth analysis surrounding business line by
+business line efficiency and value for money audits would be beneficial to continue to
+improve the City and ensure we are achieving value for taxpayer money.
+Section 5: Management to Non-Management FTE Comparison
+From the Administration’s perspective it is important to highlight that this section of the
+report has included both People Managers and Program Managers within the analysis.
+Emerging portfolios such as Indigenous Initiatives, Cyber Security, REDI, Sustainability
+and Performance Improvement to name a few have all required the introduction of
+Professional Program Manager Level Positions. These positions have little to no
+supervisory responsibilities and are mainly tasked with delivering projects, programs,
+and services for the City but have been included in the analysis based on the City
+Auditor definition of a Manager.
+It is important that users of this report do not confuse the previous section of the report
+focused on supervisors with this section of the report focused on both people and
+program/project managers.
+
+                                                                                   Page 5 of 49
+The Administration agrees with Recommendation #2 that more in depth business line
+by business line reviews would provide valuable insight to ensure that the City is
+operating as effectively and efficiently as possible.
+In terms of Recommendation #3 the City’s organizational charts designed within the
+system reflect the City’s delegation of authority structure for approval items such as
+purchase requisitions and timesheets which does not always reflect the operating
+organizational structure. The Administration agrees that organizational structure should
+be kept up to date, however, based on the design of the system and other system
+related priorities the Administration’s goal is to keep these up to date via a manual
+process.
+Section 6: Temporary Positions
+The Administration supports the analysis completed by the City Auditor regarding
+temporary positions. City Administration has previously reported on Temporary Workforce
+Report at the July 25, 2023 Governance and Priorities Committee. Temporary workers
+are a common tool used across municipalities and business in Canada. The City’s use
+of temporary workers is consistent with national trends and fills a required gap at the
+City of Saskatoon to predominantly to complete temporary projects, casual or seasonal
+work.
+In terms of Recommendation #4, the Administration agrees that temporary positions
+should continue to be reviewed by the Leadership Team and re-evaluated on a regular
+basis to ensure that they are still required.
+
+
+
+
+                                                                                Page 6 of 49
+Detailed Report
+Background and Purpose
+The Standing Policy Committee on Finance, at its meeting held on August 9, 2023,
+approved that:
+The Independent Office of the City Auditor reviews and assesses the ratio of FTEs to
+management positions and the cost of supervisors per FTE (overall and by each
+department) over the last five years and in comparison with other cities and best
+standard metrics, if available. The report should be presented to Council prior to the
+November 2024-25 multi-year budget.
+In accordance with the approved motion, the Independent Office of the City Auditor
+(Office) has completed a review of staffing at the City of Saskatoon (City).
+
+Review Scope and Approach
+The review included analyzing and assessing the budgeted Full-Time Equivalents
+(FTEs) number and cost to management positions at the City. The Office also reached
+out to other municipalities and requested their FTE data. In most instances, we were
+directed to high-level budgeted FTE information that was publicly available. Data
+available from other municipalities was then used for comparison purposes, where
+possible.
+The City of Edmonton’s City Auditor’s Office conducted a Management Staffing
+Analysis Review in 2020, which included similar analysis shown in this report. Where
+possible, we have shown comparisons between both cities for 2020.
+The review focused on assessing the FTEs per thousand of Saskatoon residents, FTE
+growth by number and cost in the last five years, FTE growth in comparison with the
+growth in the Saskatoon’s population, change in FTEs by business line and service line,
+non-supervisory to supervisory ratio, increase in supervisors and non-supervisors
+overall and by each business line, supervisor cost per FTE overall and by each
+business line, management to non-management FTE comparison and review of
+temporary employees at the City.
+The review was limited to the City of Saskatoon employees, and as such Controlled
+Corporation and Statutory Board employees were excluded when conducting the
+analysis and review.
+The following approach was used in the conduct of the review:
+   - Obtained budgeted FTE data from Administration and reviewed the data to
+       assess if it seems reasonable. However, we did not verify the accuracy of the
+       data provided to us.
+
+
+
+                                                                                Page 7 of 49
+   -   Obtained FTE data from other municipalities, where available and used the data
+       for comparison purposes,
+   -   Obtained updated organizational structures to identify the supervisory positions
+       at the City.
+   -   Met with Human Resources, Finance, user department staff and other municipal
+       auditors during the conduct of this review to discuss the FTE data.
+   -   Completed a detailed review of FTE data and other documentation, as well as
+       conducted detailed analysis and comparison to assess and conclude on the
+       FTEs. The report provides detailed analysis, conclusions, as well as findings and
+       recommendations.
+   -   Met with Administration to discuss the results, findings and recommendations
+       arising from the audit.
+
+It is important to note that when conducting an analysis of supervisory and non-
+supervisory FTE numbers and costs over a period of time, no assumptions were made
+that the numbers at the beginning of the review period are ideal. The analysis shows the
+trends and changes in FTE numbers and costs over a period of time.
+
+Reliability of Available Data
+The detailed budgeted FTE data provided to us was in manual spreadsheets as FTE
+data is not captured in the legacy or new system. With respect to identifying the
+supervisory information, we relied on manual organizational structures and supervisory
+titles in the FTE data. Currently, the reporting structure in the Fusion system is based on
+timesheet approvals and, therefore, does not demonstrate accurate reporting
+relationships for some departments. Although the recent manual organizational
+structures provided to us may have resolved this issue, it is still possible that some
+manual organizational structures may not capture accurate reporting structure. In such
+cases, the number of supervisors/management staff number may be reported low, while
+the number of non-management staff may be reported higher. We expect an error rate
+of 2% - 5% due to the availability and use of manual FTEs and supervisory data.
+
+Definitions
+Full-Time Equivalents (FTEs): It is a metric used to determine the total number of full-
+time workers in an organization. It is a way of adding up the hours of full-time and part-
+time employees into measurable ‘full-time’ units.
+For example, if an organization considers 40 hours per week as full-time and four
+employees work 10 hours each per week, then the hours for these four employees
+would add up together to make 1.0 FTE.
+
+Budgeted FTE and Cost: All FTE numbers and costs are budgeted and not actuals.
+
+
+
+                                                                                  Page 8 of 49
+Temporary Employees: Temporary employees are added by Administration for a
+specific period or limited duration of time. The data reflects the temporary staff at a point
+in time.
+Supervisor: Any employee who has at least one employee reporting to them.
+Management Staff: Includes employees who are either supervisors or are at the
+management level within the City.
+
+Top Management: Includes employees at the highest level in the organizational
+hierarchy. These include the City Manager and the General Managers / Chiefs.
+
+Middle Management: Includes directors and managers in the organizational hierarchy.
+It also includes program managers who don’t manage any staff.
+
+Front Line Supervisors: These include supervisors and superintendents.
+
+
+City of Saskatoon FTE growth in comparison with the
+City’s Population Growth
+Budgeted FTE per thousand City of Saskatoon Residents
+The City of Saskatoon budgeted FTEs grew at a consistent rate when compared with the
+population of the City of Saskatoon. The FTE cost per resident increased by 11% over the last
+five years.
+
+                Budgeted FTE Per Thousand City of Saskatoon Residents per Year
+
+
+
+
+                            10.6             10.6             10.6
+         10.7                                                                    10.7
+
+
+
+
+         2018               2019             2020            2021                2022
+
+
+
+                                                                                        Page 9 of 49
+*Include Budgeted FTEs only for City of Saskatoon employees. Excludes Statutory Boards and Controlled
+Corporations
+
+
+           Budgeted FTE Cost Per Resident Per Year (Unadjusted for Inflation)
+
+
+
+
+                                                                                        $989.3
+                                                                   $934.2
+                                                $904.3
+          $891.4              $891.4
+
+
+
+
+          2018               2019               2020                2021               2022
+
+
+Analysis:
+The City’s budgeted FTEs are approved by the City Council through budget
+deliberations that occur annually in November. The budgeted FTE cost includes
+budgeted payroll cost, including benefits. As shown in the above graphs, the budgeted
+FTEs per thousand residents grew consistently with the population of Saskatoon. The
+budgeted FTE per thousand residents stayed in the range of 10.6 – 10.7 from 2018 –
+2022.
+The unadjusted FTE cost per resident of Saskatoon grew from $ 891.4 in 2018 to
+$ 989.3 in 2022, which equates to a cumulative increase of 11% in the last five years,
+and averages 2.2% increase every year. The budgeted FTE cost per resident when
+adjusted for inflation, fell by $ 21.03, which equates to a cumulative decrease of 2.1%.
+The primary reason for the increase in unadjusted budgeted FTE cost per resident is
+due to increase in salaries for union and management staff as well as cost for additional
+FTEs.
+
+
+
+
+                                                                                                    Page 10 of 49
+Budgeted FTE Growth by number
+
+                                  Budgeted FTE Number Per Year
+
+
+
+                                                                              3,090       3,144
+                                                            3,003
+    2,874          2,923              2,969
+
+
+
+
+    2018            2019              2020                  2021              2022        2023
+
+
+
+
+                 Cumulative Change in FTE Numbers from 2018 to 2023
+                                                                                        270.4
+
+
+                                                                      215.8
+
+
+
+
+                                                129.4
+
+                           95.4
+
+      49.0
+
+
+
+
+   2018 - 2019        2018 - 2020             2018 - 2021           2018 - 2022       2018 - 2023
+
+
+
+
+                                                                                                    Page 11 of 49
+                Cumulative % Change in Budgeted FTE Numbers from 2018 to 2023
+                                                                                      9.4%
+
+                                                                        7.5%
+
+
+
+                                                    4.5%
+                               3.3%
+
+         1.7%
+
+
+
+
+      2018 - 2019        2018 - 2020             2018 - 2021         2018 - 2022   2018 - 2023
+
+                                                      Year
+
+
+
+Analysis:
+The City’s workforce increased from 2,874 FTEs in 2018 to 3,144 FTEs in 2023. In total,
+270 budgeted FTEs were added in the last five years. This equates to a cumulative
+9.4% increase in the FTEs between 2018 and 2023, averaging 1.88% increase per
+year. As indicated earlier, although the FTE number increased in the last five years, the
+FTEs increase remains in alignment with the growth in the Saskatoon’s population.
+
+When conducting the analysis, we did not remove any vacant positions from the
+calculation. Because vacant FTEs are budgeted, they have been included in the report.
+
+
+Budgeted FTE Growth by Cost
+                      Budgeted FTE Cost Per Year (In millions of $)
+
+
+                                                                         $285.21   $290.75
+                                                           $263.69
+                     $245.29           $253.56
+     $239.73
+
+
+
+
+      2018            2019              2020                2021         2022      2023
+
+
+
+                                                                                                 Page 12 of 49
+            Cumulative Percentage Change in Budgeted FTE Cost
+
+
+                                                     19.0%            21.3%
+
+
+
+                                      10.0%
+
+                         5.8%
+         2.3%
+
+      2018-2019      2018-2020      2018-2021      2018-2022       2018-2023
+
+
+Analysis:
+The City’s workforce cost increased from $ 239.73 million in 2018 to $290.75 million in
+2023. This equates to a cumulative 21.3% increase in the FTE cost between 2018 and
+2023, averaging 4.26% increase per year. The factors that contributed to the increase in
+the FTE cost include:
+   1. Increase in the number of FTEs (270 in total) from 2018 to 2023;
+   2. Wages increase for unionized employees based on bargaining agreements; and
+   3. Increase in the salaries of management employees based on agreements and
+      contract terms and conditions.
+
+
+
+
+                                                                               Page 13 of 49
+Budgeted FTE growth compared to the City’s Population Growth
+From 2018 to 2022, FTEs have grown by 7.5%, which is closely aligned with the growth
+of Saskatoon’s Population, which grew by 7.2%
+
+           Relationship Between Cumulative Percentage Change in Budgeted FTE
+                              Number and City's Population
+
+                                                                                                  9.4%
+                                                                                                     9.3%
+                                                                              7.5%
+                                                                              7.2%
+
+                                                         5.0%
+                                   4.3%
+                                                         4.5%
+
+               2.3%                3.3%
+
+               1.7%
+
+
+           2018 - 2019         2018 - 2020         2018 - 2021           2018 - 2022           2018 - 2023
+            Cumulative % Change in Budgeted FTE Number           Cumulative % Change in City's Population
+
+
+
+
+Analysis
+From 2018 to 2022, FTEs have grown by 7.5%, which is consistent with the growth of
+Saskatoon’s population, which grew by 7.2%. As shown in the above graph, during the
+years 2018 to 2020, the percentage increase in the FTEs was less than the percentage
+increase in the City’s population. However, in the last two years (2021 and 2022), the
+budgeted FTEs have increased to catch up with the increase in the Saskatoon’s
+population and now sit slightly above the percentage increase in the City’s population.
+If in 2023, the City’s population increases with the same percentage increase in 2022,
+the City’s cumulative increase in FTE growth will be 9.4% compared to the 9.3%
+cumulative increase in the City’s population.
+
+ Recommendation 1:
+ We recommend that Human Resources should closely monitor the growth of FTEs in
+ relation to the growth of the Saskatoon population to ensure that the overall FTE growth
+ continues to stay in alignment with the future growth of the Saskatoon’s population.
+
+
+
+
+                                                                                                      Page 14 of 49
+Comparison of FTEs with other municipalities
+As part of the review, we also reached out to other municipalities to obtain their FTE
+data. Most municipalities directed us to their budgeted FTE information in their budget
+books, where limited FTE data was available. Due to lack of availability of
+comprehensive public FTE data for municipalities, it was difficult to do an apple-to-apple
+comparison with other municipalities in relation to FTEs. For example, we were unable
+to obtain the FTE data for municipalities by supervisory and non-supervisory
+information. In some cases, we could not find the FTE information by Business Line or
+Service Line.
+In addition, each municipality works differently in terms of what and how their services
+are provided. For example, some municipalities, such as the City of Hamilton and City
+of London, provide long-term care services, while the City of Saskatoon long term care
+services are provided by the Province. Where public FTE data was available from other
+municipalities for such services, we removed FTEs in those municipalities for services
+not provided by the City to help us do the comparison.
+Similarly, some services are provided in-house by municipalities, while some services
+are outsourced. In situations where services are outsourced, FTEs are not added by the
+municipalities to their FTE count. For example, the City of Saskatoon Recycling services
+are outsourced, and therefore FTEs are not included under the Waster Services Service
+Line, while some municipalities may provide such service in-house, and FTEs could be
+included in their FTE count. On the flip side, the City of Saskatoon provides Light and
+Power and Land services and FTEs for these departments are included in the FTE
+count, while other municipalities may not provide such services in-house or at all, and
+FTEs are not included in their FTE count. In absence of detailed and comprehensive
+FTE information from other municipalities, there are limitations when conducting
+comparison with other municipalities in relation to the FTE count.
+However, we believe that comparison with other municipalities with the FTE data
+publicly available still provides some insight on where the City stands in comparison
+with other municipalities.
+For comparison purposes, we used the operating budget FTEs and therefore, capital
+budget FTEs were excluded from the analysis.
+
+
+
+
+                                                                                Page 15 of 49
+           Operating Budgeted FTEs Per 1,000 Residents for the Year 2022
+                                                                                  11.7
+                                                                11.3
+
+          9.5                                  9.8
+
+                             8.0
+
+
+
+
+    City of Saskatoon   City of Regina   City of Edmonton   City of Ottawa   City of Winnipeg
+                                          Municipality
+
+
+Analysis
+A comparison of City of Saskatoon’s Operating FTE per thousand residents for the year
+2022 with other municipalities shows that the City’s FTEs are slightly below the mid-
+range when compared with other municipalities identified for comparison. As indicated
+earlier, although it is not an apple-to-apple comparison, it still gives some insight into
+where the City stands in their FTEs compared to other municipalities.
+
+
+
+
+                                                                                      Page 16 of 49
+City of Saskatoon FTE Change by Business and Service Line
+From 2018 to 2023, FTEs were added and reduced throughout the City. In most cases,
+FTEs were added, while in some cases, FTEs were reduced or transferred.
+
+           Change in FTE (2018 -2023) in                                                       Change in FTE (2018 -2023) in
+               Community Support                                                               Corporate Asset Management
+
+ Community Investments &… 0                                                                          Capital                                       9.35
+ Community Development          0                                                              Fleet Services                                      9.2
+                                                                                     Facilities Management                                  6.48
+              Cemeteries                                      0.5
+                                                                                   Emergency Management -1
+          Animal Services       0                                                        Corporate Support               0
+
+                            0         0.2          0.4         0.6                                              -2   0       2    4     6    8     10
+
+
+Net Change: 0.5 FTE                                                              Net Change: 24 FTE
+2023 FTE: 45                                                                     2023 FTE: 324
+
+
+
+                            Change in FTE (2018 -2023) in Corporate Governance & Finance
+
+                            Capital                                              10.65
+              Service Saskatoon                                       2.2
+               Revenue Services                     -1
+ Organization Strategy Execution                    -1
+                       Legislative                            0
+                General Services                                  1
+                   Fleet Services                  -0.2
+               Financial Services           -3.7
+              Corporate Support                                                                                                             47.25
+            City Solicitor's Office                           0
+           City Manager's Office                              0
+               City Clerk's Office                                     3
+         Assessment & Taxation                                    1
+
+                                      -10                 0                 10            20              30                 40               50
+
+
+Net Change: 59 FTE
+2023 FTE: 478
+
+
+
+
+                                                                                                                                      Page 17 of 49
+               Change in FTE (2018 -2023) in                                            Change in FTE (2018 -2023) in Saskatoon Land
+                  Environmental Health
+
+                   Capital                                      5.5
+         Waste Reduction                                  2.7
+  Waste Handling Service-8.07
+                                                                             Saskatoon Land                                                            1
+           Urban Forestry                                   4.03
+ Urban Biological Services                         0.26
+             Sustainability                                     5.2
+
+                              -10         -5   0           5
+                                                                                                       0        0.2   0.4        0.6    0.8        1       1.2
+
+Net Change: 10 FTE                                                           Net Change: 1 FTE
+2023 FTE: 120                                                                2023 FTE: 19
+
+
+                              Change in FTE (2018 -2023) in Recreation and Culture
+
+                          Capital                                                               2.51
+          Targeted Programming                                                          0
+                   River Landing                                                        0
+     Program Research & Design                                                          0
+ Playground & Recreation Areas                                                              1.49
+    Parks Maintenance & Design                                                               1.98
+            Outdoor Sport Fields                                             -1.1
+                  Outdoor Pools                                                         0.32
+                Nutrien Playland                                            -1.02
+              Marketing Services                                                            1
+        Leisure Centres - Rentals -26.03
+       Leisure Centres - Program                                                                                                       25.36
+                    Indoor Rinks                                                          1.95
+     Gordon Howe Campground                                                             0.55
+                    Golf Courses                                            -1.4
+       Forestry Farm Park & Zoo                                                                 2.9
+        Community Partnerships                                                                  3.2
+                                    -30        -20                    -10           0                      10               20            30
+
+
+Net Change: 12 FTE
+2023 FTE: 361
+
+
+
+
+                                                                                                                                   Page 18 of 49
+                                  Change in FTE (2018 -2023) in Saskatoon Fire
+
+
+
+
+                          Fire Services                                                                                 12
+
+
+
+
+              Emergency Management                                                          7
+
+
+
+
+                                            0         2                4             6           8       10        12        14
+
+
+             Net Change: 19 FTE
+             2023 FTE: 355
+
+
+
+
+                     Change in FTE (2018 -2023) in Transportation
+                      Capital                                                                                                       68.59
+      Transportation Services               -17.68
+           Transit Operations                                                               17.1
+               Street Lighting                            -6.8
+   Street Cleaning & Sweeping                                                                    19.79
+     Snow & Ice Management                                                           6.33
+            Service Saskatoon                                                  0
+           Road Maintenance                           -7.55
+                      Parking                                                      3.75
+                 Impound Lot                                  -0.25
+                 Engineering       -27.91
+            City of Saskatoon​                                    -1
+ Bridges, Subways, Overpasses                                    -0.7
+               Access Transit                                                  1.4
+
+                                 -40            -20                        0                20                40             60             80
+
+
+Net Change: 55 FTE
+2023 FTE: 799
+
+
+
+
+                                                                                                                                  Page 19 of 49
+                           Change in FTE (2018 -2023) in Urban Planning & Development
+
+                               Urban Design                                                       2
+                     Research & Mapping                                                 1
+                        Regional Planning                                                              2.5
+                 Planning Project Services                                                                                               7
+                 Neighbourhood Planning                                             0.67
+                     Long Range Planning                                                1
+                       Licenses & Permits          -2
+                    Development Review                                                                                      5
+                        Bylaw Compliance                                                    1.5
+ Building & Plumbing Permits & Standards                                    0
+                       Attainable Housing                    -0.67
+
+                                              -3        -2      -1      0           1        2          3      4        5       6    7         8
+
+
+Net Change: 18 FTE
+2023 FTE: 136
+
+
+
+
+                                      Change in FTE (2018 -2023) in Utilities
+
+                    Capital                                                                                                                  70.75
+
+              Water Utility                                     -8.29
+
+        Wastewater Utility                                                                                     33.84
+
+     Waste Services Utility                                                                            21.45
+
+              Sustainability                                                        0
+
+ Storm Water Management                                              -0.73
+
+  Saskatoon Light & Power -49.9
+
+          City of Saskatoon​                                            -1
+
+                               -60        -40                -20                0                 20               40           60             80
+
+
+Net Change: 66 FTE
+2023 FTE: 507
+
+
+
+
+                                                                                                                                     Page 20 of 49
+Non-Supervisor to Supervisor Ratio
+For the purpose of analysis, we have defined a ‘supervisor’ as any employee who has
+at least one employee reporting to them. To identify the number of supervisors, we
+reviewed the employees’ titles within the budgeted FTE information available and
+reviewed the current organizational structure provided to us by Human Resources.
+Employees who are at a management level but don’t have any supervisors reporting to
+them have been moved to the non-supervisor category in this analysis to show the
+accurate ratio of non-supervisor to supervisor.
+Supervisors at the City spend varied percentage of time managing their employees, and
+it is difficult to put a specific percentage of time spent on managing employees.
+Therefore, for the purpose of analysis, we have ignored this factor. However, it is our
+understanding that supervisors, besides managing employees, spend a percentage of
+their time on other work such as business planning, program development, report
+writing, conducting analysis, etc.
+                       RAT IO O F NO N-SU P E RV I SO R S T O SU P E RV ISO RS
+                                                                                        Total FTE   Ratio
+
+                                          2,769                                   376
+          2023                                                                             3,144     7.4:1
+          2022
+                                         2,724                                   366       3,090     7.4:1
+                                         2,650                              353
+          2021                                                                             3,003     7.5:1
+                                        2,616                              353
+          2020                                                                             2,969     7.4:1
+                                        2,576                              347
+          2019                                                                             2,923     7.4:1
+                                       2,536                              338
+          2018                                                                             2,874     7.5:1
+
+                                  Non-Supervisor FTEs   Supervisor FTEs
+
+
+
+
+Analysis
+Currently, the ratio of non-supervisors to supervisors is 7.4: 1, which means that for
+every supervisor, there are 7.4 non-supervisors. The ratio of non-supervisor to
+supervisor has slightly decreased from 7.5 to 7.4 from 2018 to 2023, which indicates
+that new supervisors have been added in the last five years. Although there is no
+standard of what an ideal non-supervisor-to-supervisor ratio is, it is important to note that
+if the ratio is very high (for example, 20:1), then there are few supervisors resulting in
+the risk that non-supervisors will not be able to receive proper level of oversight and
+supervision. On the other hand, if the ratio is too low (for example, 3:1), it is an indication
+that there are too many supervisors for the number of non-supervisors resulting in higher
+costs.
+Although, we did not find current supervisory and non-supervisory public data for other
+municipalities, we noted that the City of Edmonton’s supervisor to non-supervisor ratio
+was 5.2:1 in 2020. The City of Saskatoon’s supervisor to non-supervisor ratio was 7.4:1,
+
+                                                                                             Page 21 of 49
+at that time, which means that in 2020, the City had more non-supervisors for every
+supervisor when compared to the City of Edmonton.
+
+
+
+Non-supervisor to Supervisor Ratio by Business Line
+
+
+                                         C OMMUNITY SUP P ORT                                                                                               CORPORATE ASSET MANAGEMENT
+                                                                                                          FTEs       Ratio                                                                                                  FTEs     Ratio
+                     7.94                                              36.86                                                      2023           32.69                                      291.34
+    2023                                                                                                  45         4.6 : 1
+                                                                                                                                                                                                                            324     8.9 : 1
+                    6.00                                     32.11                                                                2018          29.39                                 270.61
+    2018
+                                                                                                          38         5.4 : 1                                                                                                300     9.2 : 1
+                                 Total Supervisor FTEs                Total Non-Supervisor FTEs                                                           Total Supervisor FTEs            Total Non-Supervisor FTEs
+
+
+
+
+                                                                                                                                                                   E NVIRONME N TA L HE ALTH
+                      C ORP ORATE GOVE RNANC E AND FINANC E
+                                                                                                  FTEs     Ratio                                                                                                            FTEs     Ratio
+
+                    92.15                                         386.24                          478      4.2 : 1               2023
+                                                                                                                                                    23.00                                            96.51                    120   4.2 : 1
+    2023
+
+
+                    86.00                                    333.19                                                                              15.00                                       94.89
+    2018                                                                                          419      3.9 : 1               2018                                                                                         110   6.3 : 1
+
+                           Total Supervisor FTEs        Total Non-Supervisor FTEs                                                                           Total Supervisor FTEs           Total Non-Supervisor FTEs
+
+
+
+
+                                         SASKATOON LAND                                                                                                          RE C RE ATION AND C ULTURE
+                                                                                                                                                                                                                            FTEs     Ratio
+                                                                                                  FTEs     Ratio
+                                                                                                                                            30.09                                      330.85
+                                                                                                                                 2023
+                   3.00                                          16.40
+   2023                                                                                                                                                                                                                       361   11 : 1
+                                                                                                  19       5.5 : 1
+                                                                                                                                             32.89                                    316.34
+                                                                                                                                 2018
+                   3.00                                        15.40
+   2018                                                                                                                                                                                                                       349   9.6 : 1
+                                                                                                  18       5.1 : 1
+                            Total Supervisor FTEs        Total Non-Supervisor FTEs                                                                           Total Supervisor FTEs            Total Non-Supervisor FTEs
+
+
+
+
+                                         SASKATOON FIRE                                           FTEs     Ratio
+                                                                                                                                                                         TRANSP ORT ATI ON
+                                                                                                                                                                                                                            FTEs     Ratio
+
+                                                                                                    355    4.1 : 1
+                   69.00                                      286.00
+   2023
+                                                                                                                                            63.61                                             735.88                          799   11.5 : 1
+                                                                                                                                 2023
+
+
+                   67.00                                 269.00
+   2018
+                                                                                                    336     4:1                             57.00                                          687.42
+                                                                                                                                 2018
+                                                                                                                                                                                                                              744   12 : 1
+                             Total Supervisor FTEs           Total Non-Supervisor FTEs
+                                                                                                                                                         Total Supervisor FTEs        Total Non-Supervisor FTEs
+
+
+
+
+                    URBAN P LANNING AND DE VE LOP ME NT                                                                                                                     UTILITIE S
+                                                                                                                                                                                                                            FTEs     Ratio
+                                                                                                  FTEs     Ratio
+
+            18.00                                            117.75
+                                                                                                                               2023
+                                                                                                                                         36.50                                    470.68                                      507   12.9 : 1
+ 2023
+                                                                                                    136    6.5 : 1
+
+           14.00                                    103.75                                                                              28.00                             413.06                                              441   14.7 : 1
+ 2018                                                                                                                          2018
+
+
+
+                          Total Supervisor FTEs        Total Non-Supervisor FTEs                    118    7.4 : 1                                          Total Supervisor FTEs           Total Non-Supervisor FTEs
+
+
+
+
+Analysis
+The above graphs show the non-supervisory to supervisory ratios by each business
+line. Departments have different types and complexities of work and may require
+different supervisory requirements resulting in different non-supervisory to supervisory
+ratios. However, it would be helpful to periodically review these ratios and understand
+
+
+                                                                                                                                                                                                                          Page 22 of 49
+the reasons why any business line has very low or high ratios and necessary actions
+should be undertaken.
+The City of Edmonton’s non-supervisory to supervisory ratios for 2020 also showed
+variations in ratios between departments. The City of Edmonton’s non-supervisory to
+supervisory ratios for departments were generally lower than the City of Saskatoon’s
+ratios by business lines.
+
+
+Supervisors Cost per Non-Supervisor FTE
+                Overall Supervisor's Cost per Non-Supervisor FTE (Unadjusted for
+                                            Inflation)
+
+
+                                                                   $17,842         $18,010
+
+                                      $16,385          $16,616
+      $15,786          $16,032
+
+
+
+
+       2018             2019          2020             2021         2022           2023
+                                                Year
+
+
+Analysis
+This measure shows how much it costs to supervise an employee. In 2018, the approx.
+cost of supervisor per non-supervisor FTE was $ 15,786. By 2023, it has increased to
+$ 18,010, which shows an increase of 14% (unadjusted for inflation). The cost of
+supervisor per non-supervisor FTE, when adjusted for inflation using 2022 adjusted
+dollars, fell by $592, which equates to a cumulative decrease of 3.3%.
+The increase in the cost of supervisors between 2017 and 2023 is primarily due to an
+increase in the number of supervisors in higher roles and an increase in compensation
+for supervisors both in the union and those in exempt roles.
+In addition, the number of FTEs one supervisor manages also impacts the cost of
+supervisors per FTE. When the cost of supervisor is not spread over a large number of
+employees, the cost of supervisor per non-supervisor FTE increases. The costs are also
+impacted by the number of levels of supervision.
+In 2020, the City of Saskatoon’s supervisor cost per non-supervisor FTE ($16,385) was
+lower than the City of Edmonton’s supervisor cost per FTE ($23,200).
+
+
+
+                                                                                      Page 23 of 49
+Supervisors Cost per Non-Supervisor FTE by Business Line
+
+
+                   Community Support                                     Corporate Asset Management
+
+
+
+                                             $26,419 $26,432                                     $12,989 $12,774
+                        $24,520 $24,973                                  $11,896 $12,224 $12,191
+                                                               $10,883
+              $21,156
+    $19,393
+
+
+
+
+                                                                2018      2019    2020          2021    2022      2023
+                                                                                         Year
+     2018      2019      2020       2021      2022     2023
+
+
+
+
+                                                                             Environmental Health
+         Corporate Governance and Finance
+
+                                                                                                                 $26,855
+                                                                                                       $21,801
+ $34,316 $33,637 $34,652 $34,930 $34,945 $35,098               $14,490 $15,546 $16,336 $16,379
+
+
+                                                                2018      2019    2020          2021    2022      2023
+  2018      2019      2020       2021       2022     2023                                Year
+                             Year
+
+
+
+
+                                                                             Recreation & Culture
+                    Saskatoon Land
+
+
+                                                               $10,192 $10,013   $9,822     $9,977     $9,977    $9,911
+
+                                           $25,470 $25,409
+ $23,325 $23,325 $23,610 $24,143
+
+
+
+                                                                2018      2019    2020          2021    2022      2023
+  2018      2019      2020      2021        2022     2023                                Year
+                          Year
+
+
+
+
+                                                                                                        Page 24 of 49
+                    Saskatoon Fire                                         Transportation
+
+
+                                       $38,470 $38,596                                        $9,911 $10,193
+  $35,143 $35,087 $34,969 $36,778                        $8,708   $8,881   $8,882    $8,964
+
+
+
+
+   2018    2019      2020       2021    2022    2023     2018     2019      2020     2021     2022     2023
+                            Year                                                Year
+
+
+
+
+       Urban Planning and Development                                         Utilities
+
+
+                                       $19,936 $19,948
+                    $18,058 $17,945
+  $15,592 $15,924                                                                             $8,984   $9,167
+                                                                  $7,942    $7,981   $7,884
+                                                         $7,291
+
+
+
+   2018    2019      2020      2021     2022    2023
+                                                         2018     2019      2020      2021     2022    2023
+                         Year
+                                                                                Year
+
+
+
+Analysis
+The supervisor cost per non-supervisor FTE by each business line shows that the
+supervisor cost varies significantly between each business line. The reason for too low
+supervisor cost may mean that there are very few supervisors managing a large pool of
+non-supervisory employees. On the other hand, a very high supervisor cost may mean
+that there are very high number of supervisors managing a small number of employees.
+Currently, the supervisor cost per non-supervisor FTE ranges from $ 9,167 (Utilities) to
+$ 38,596 (Saskatoon Fire).
+Conducting further analysis of the reasons for the differences in the cost of supervisors
+per FTE between various business lines may help identify opportunities for efficiencies.
+
+
+
+
+                                                                                                 Page 25 of 49
+Supervisor to Non-Supervisor FTE Growth Comparison
+                               Cumulative Increase in Supervisory and Non-supervisory FTEs
+                      16%
+                      14%
+                                                                                                               11.4%
+
+
+
+
+  Percentage Change
+                      12%
+                      10%                                                                                       9.2%
+                                                                                           8.5%
+                      8%                                                                   7.4%
+                      6%
+                                                      4.7%            4.8%
+                      4%                                               4.5%
+                               3.0%                    3.2%
+                      2%
+                                1.6%
+                      0%
+                                2019                 2020             2021                2022                 2023
+                                                                      Year
+
+                            Cumulative increase in Supervisory FTEs      Cumulative increase in Non-supervisory FTEs
+
+
+Analysis
+From 2018 to 2023, non-supervisor FTEs increased from 2,536 to 2,769 (233 FTEs),
+which corresponds to a cumulative increase of 9.2%. On the other hand, supervisor
+FTEs increased from 338 to 376 (38 FTEs), which corresponds to a cumulative increase
+of 11.4%. Thus, supervisor FTEs increased at a slightly higher rate when compared to
+non-supervisor FTEs. The supervisors that have been added in the past three years
+were primarily in Revenue Services, Assessment and Taxation, Corporate Support
+(Indigenous Initiatives, Cybersecurity), Environmental Health and Transit. Details of
+budgeted supervisory positions added in the last two years have been shown in
+Appendix A.
+
+
+
+
+                                                                                                                   Page 26 of 49
+           Management to Non-Management FTE Comparison
+           Management FTEs are staff that are above the front-line workers and generally fall
+           under the category of supervisors. However, there are some employees who are at a
+           management level in the organizational hierarchy but do not manage any employees,
+           for example, Project Managers. For the analysis, we have included staff who are in the
+           management category, irrespective of whether they supervise any staff or not.
+           The layers of management can be categorized as follows:
+
+
+                                                         Top Management includes City Manager, General Managers
+                               11 FTEs         Top       and Chiefs.
+                                            Management
+
+444                                                             Middle Management includes Directors, People
+FTEs
+                         178 FTEs           Middle              Managers and Program Managers
+                                          Management
+
+              255 FTEs                                                    Front Line Supervisors includes Supervisors,
+                                                                          Superintendents
+                                    Front Line Supervisors
+
+   2,700
+   FTEs                                  Non-Management                               Non-Management includes
+                                                                                      front line staff .
+
+
+           Top Management
+           At the City of Saskatoon, top management staff are at the highest level in the
+           organizational hierarchy and include the City Manager, Chief Strategy and
+           Transformation Officer, Chief of Saskatoon Fire, General Manager Community
+           Services, General Manager Transport and Construction, General Manager Utilities and
+           Environment, Chief Public Policy and Government Relations Officer, Chief Human
+           Resource Officer, Chief Financial Officer and General Manager, City Solicitor and City
+           Clerk. In total, there are 11 positions at the top management level.
+           Middle Management
+           Middle Management layer includes directors and managers as second and third layer
+           within the City of Saskatoon. Typically, the directors would report to the General
+           Managers, while the managers would report to the directors. Middle Management level
+           also includes program managers who don’t manage any staff, for example Project
+           Managers. For 2023, there are 28 directors and 150 managers, including program
+
+                                                                                              Page 27 of 49
+managers within the City. In total, there are 178 FTEs that fall under the middle
+management layer within the City. The divisions within which the Directors, People
+managers and Program Managers fall under include Transportation and Construction,
+Utilities and Environment, Community Services, Saskatoon Fire, Corporate Financial
+Services, Strategy and Transformation and Human Resources. Middle Management
+falls under the exempt staff category and SCMMA.
+Front Line Supervisors
+Front Line Supervisors layer includes supervisors and superintendents, These staff
+typically report to the managers, but in some cases, they report to another layer within
+this category. For 2023, there are 255 front-line supervisor FTEs. These FTEs generally
+fall under a collective bargaining agreement, which includes SCMMA and other unions.
+Non-Management
+Non-Management staff includes front-line workers such as bus operators, labourers,
+mechanics, firefighters, accounting clerks, cashiers etc. For 2023, there are 2,700 non-
+management FTEs. Non-Management employees generally fall under a collective
+bargaining agreement which includes ATU 615, CUPE 59, CUPE47, CUPE 859, etc.
+                               2018        2023      FTE Changes         % Increase
+ Top Management                  8          11             3                37%
+ Middle Management              138         178           40                29%
+ Front Line Supervisors         241         255           14                5.8%
+ Non-Management                2,487       2,700         213                8.6%
+ Total FTEs                    2,874       3,144         270                9.4%
+
+Analysis
+In the last five years, non-management level FTEs increased from 2,487 to 2,700, which
+shows an increase of 213 FTEs (8.6%). The management FTEs (comprising of top
+management, middle management and front-line supervisor levels) account for 14.1%
+of total FTEs (444 out of 3,144), while non-management FTEs account for 85.9% of
+total FTEs.
+We further analyzed the increase in management staff broken down by top
+management, middle management and front-line supervisors. As shown in the above
+table, in the last five years, the top management level increased by 3 FTEs, middle
+management increased by 40 FTEs, and front-line supervisors increased by 14 FTEs.
+This corresponds to a cumulative increase of FTEs at the middle management and
+front-line supervisor levels by 29% and 5.8%, respectively. It is important to note that
+the difference in FTEs between various years is a net change and not an absolute
+increase in new FTE positions.
+
+
+
+                                                                                Page 28 of 49
+Most additions in middle management FTEs pertained to increased supervisory
+positions in existing and new programs and services, as earlier highlighted in the
+supervisor to non-supervisor growth comparison. In addition, some program managers
+have been added in Corporate Support.
+Details of middle management FTEs by business line, service line and position title from
+2019 and 2023 have been included in Appendix B.
+
+
+
+ Recommendation 2:
+ Considering various analyses in the report as a starting point, conduct a business
+ line-by-business line review to assess and identify staffing efficiencies with the City.
+ The efficiency review should compare business lines with other municipalities as well
+ as with other business lines within the City. The value-for-money audits planned by
+ the Independent Office of the City Auditor in the future will also aid in assessing
+ staffing efficiencies.
+
+
+Due to lack of availability of accurate staff reporting structure in the system, we used
+manual organizational structure to identify management and non-management FTEs.
+
+ Recommendation 3:
+ Ensure that the organizational structure is accurately and timely updated in the
+ system to avoid the manual process of obtaining organizational structures from
+ departments.
+
+
+
+Temporary Employees
+Temporary employees are added by Administration for a specific period or limited
+duration of time. For the purpose of analysis, we have considered temporary positions
+which do not fall within the budget approval process and are added by Administration at
+their discretion. To obtain the temporary staff information, we compared the position
+numbers and position titles between the budgeted FTE report and the temporary
+employee report and removed duplicates.
+Temporary employees are added to meet operational needs, such as addressing
+service-level requirements or casual seasonal employment. Positions which are filled
+temporarily to backfill regular permanent positions, such as positions vacant due to
+disability leave or parenting leaves, have been removed from the analysis as these
+positions have already been included in the budgeted FTE analysis shown earlier.
+
+
+
+                                                                                 Page 29 of 49
+The current Procedures within the Multi-Year Business Plan and Budget Policy allow
+the City Manager and/or Chief Financial Officer to add temporary positions up to 60-
+month duration. Any position beyond 60 months must be included for consideration of
+approval as permanent FTE through the budget approval process. In exceptional
+circumstances and where a solid business case exists, at the end of a five-year term,
+temporary positions may be renewed with the approval of the Chief Human Resources
+Officer and Chief Financial Officer.
+Prior to April 2023, the procedures required Administration to submit positions beyond
+36 months duration for approval to City Council as a permanent FTE through the budget
+approval process. The procedure was updated in April 2023 to change the duration from
+36 months to 60 months.
+The Multi-Year Business Plan and Budget Policy allows Administration to adjust the
+Procedures to ensure compliance with the Policy except for City Council’s approval
+requirements and limits.
+For temporary employees, data prior to 2021 was not available as the City transitioned
+to a new system (Fusion) in 2021. Due to lack of availability of historical data, analysis
+was limited to the review of data for 2021 and beyond. The below tables show the
+number of temporary staff at the end of 2021, 2022 and July 2023. Thus, any temporary
+positions added and removed during the year have not been included in the data.
+The temporary employee data provided by Administration includes casual seasonal
+employment. Data at the end of 2021 and 2022 includes winter temporary staff, while
+the data as of July 2023 includes summer temporary staff. As per Administration, the
+number of summer seasonal staff are typically higher compared to the winter seasonal
+staff.
+
+
+
+
+                                                                                Page 30 of 49
+Graphical Representation
+Number and Cost of Temporary Staff
+
+            Number of Temporary Staff                                            Temporary Staff Cost Per Year
+               (2021 to July 2023)                                                    (In millions of $)
+
+                                                                                 12.79
+                                                        206
+         180
+                               159                                                                11.08
+                                                                                                                     10.15
+
+
+
+         2021                  2022                Jan - July 2023           2021              2022              2023
+
+
+
+
+                                                                           Annual Temporary Staff Cost broken down
+       Number of Temporary Staff as of July 2023
+                                                                             by length of Service ( In millions of $)
+           Categorized by years of Service
+                                                                                     4.66
+      Greater than 10 years         1                                     3.95
+
+
+    Between 5 and 10 years           4
+
+
+ Between 3 years and 5 years             14
+                                                                                               1.08
+      Between 1 and 3 Years                        60                                                     0.37
+                                                                                                                     0.09
+
+            Less than 1 year                                    127    Less than 1 Between 1 Between 3 Between 5    Greater
+                                                                          year     and 3 Years years and 5 and 10   than 10
+                                0             50        100      150                              years     years    years
+
+
+
+
+                                                                                                            Page 31 of 49
+Temporary Staff Breakdown by Division and Department – As of July 2023
+
+     No of Temporary Employee by Department                        No of Temporary Employees by Department-
+               - City's Clerk Office                                         Community Services
+                                                                                                                    99
+                            1
+                                                                           2
+                  City Clerk's Office
+                                                            Planning and Development                Recreation and Community
+                       Department                                                                         Development
+
+
+
+          No of Temporary Employees by                             No of Temporary Employees by Department-
+      Department- Corporate Financial Services                             Strategy and Transformation
+
+                                                                                                        21
+
+             7                                                   8                  10
+                                                                                                                             3
+                                           1
+                                                          Communications       Fusion Project       Information         Organization
+                                                             and Public                             Technology       Strategy Execution
+     Corporate Revenue                  Finance             Engagement
+
+
+
+          No of Temporary Employees by                             No of Temporary Employees by Department-
+          Department- Human Resources                                    Transportation and Construction
+
+                                                              13
+
+             5                                                                                                  8
+                                                                               5
+                                           3
+                                                                                                1                                1
+
+                                                          Construction   Roadways,        Saskatoon          Technical   Transportation
+       HR Operations            Occupational Health and    and Design     Fleet and        Transit            Services
+                                        Safety                             Support
+                                                                           Services
+
+
+       No of Temporary Employee by Department-
+                                                                   No of Temporary Employees by Department-
+                  Mayor and Council
+                                                                            Utilities and Environment
+
+
+                                                                                     7
+                                                                 5                                       4
+                                                                                                                             1
+                                1
+
+                                                           Facilities Saskatoon Water Sustainability                     Water and
+                                                          Management                                                       Waste
+                       Mayor and Council                                                                                 Operations
+
+
+
+
+                                                                                                         Page 32 of 49
+Temporary Staff by Management and Non-management Categories
+         Temporary staff breakdown by
+        managment and non-management                    Temporary Management Staff Breakdown
+                                                         into Middle Managment and Front Line
+                                                                      Supervisors
+JAN -
+        19          187
+JULY
+                                                         14                 14
+2023                                                                                           12
+                                                         7                  7                   7
+         21      138
+ 2022
+
+
+
+         21        159                                  2021            2022                Jul-2023
+ 2021
+
+
+        Management Staff   Non-Management Staff         Middle Management        Front Line Supervisors
+
+
+
+Analysis
+As indicated earlier, temporary employees are added by Administration for a specific
+period or limited duration of time. These temporary positions are over and above the
+budgeted FTE positions shown earlier, which are approved by City Council. The
+temporary employees decreased from 180 FTEs at the end of 2021 to 159 FTEs at the
+end of 2022. As of July 2023, the temporary FTEs are 206. The primary reason for the
+increase in the temporary employees as of July 2023 is due to the high number of
+temporary seasonal positions. This is reflected in the graph above, which shows 127
+employees who have less than one year of service (July 2022 to July 2023).
+The annual temporary staff costs decreased from $ 12.79 million in 2021 to $ 11.08
+million in 2022. Currently, the annual temporary staff costs are around $ 10.15 million,
+out of which 85% of the cost relates to temporary staff with less than three years service
+while 15% of the staff cost relates to temporary staff with over three years of service.
+Out of the 206 temporary employees as of July 2023, 61.7% (127) are less than one
+year, 29% (60) are between one and three years, 6.8% (14) are between three and five
+years and 2.5% (5) are over five years. It may be noted that a longer-term temporary
+employee (for example, greater than five years) may not be related to a single position
+that is temporary but may have moved from one temporary position to another. Details
+of temporary employees over one year have been shown in Appendix C.
+Analysis of temporary employees by division and department shows that some divisions
+have low number of temporary employees while some departments have high number
+of temporary employees.
+Breakdown of temporary employees into management and non-management categories
+shows that as of July 2023, there are 18 management temporary positions and 188 are
+non-management temporary positions. Further breakdown of management temporary
+
+                                                                                     Page 33 of 49
+positions shows that 12 are middle management staff and six are front line supervisory
+staff. Details of management temporary positions as of July 2023 is shown in
+Appendix D.
+Due to unavailability of public data for temporary employees for other municipalities, we
+were unable to conduct a comparison. However, review of Statistics Canada Labour
+Force Survey on Job Permanency for all industries shows that for 2022, temporary
+employees (seasonal, term or contract, casual, other temporary jobs), account for
+11.9% of total employees. As of July 2023, the City’s temporary employees account for
+5.94% of total employees (187 out of 3144 employees).
+
+ Recommendation 4:
+ We recommend that Administration should closely monitor temporary positions to
+ ensure that these are required and add new temporary positions based on
+ operational need and cost benefit analysis. Detailed analysis of temporary positions
+ by division and department, cost and length of service should be shared with the
+ Executive Leadership Team on a periodic basis for trends and decision-making
+ purposes.
+
+
+
+
+                                                                                Page 34 of 49
+                                                                                      Appendix A
+               Details of Key Supervisory Positions added in the last Two Years
+
+
+         Business Line                    Service Line                         Position Title
+
+
+Corporate Governance and Finance   Corporate Support         Information Management Coordinator
+Corporate Governance and Finance   Revenue Services          Utility Revenue Services Manager
+Corporate Governance and Finance   Assessment & Taxation     Assessment Manager
+Corporate Governance and Finance   City Solicitor's Office   Law Services Manager
+Corporate Governance and Finance   Revenue Services          Clerical Supervisor 12
+Corporate Governance and Finance   Corporate Support         Support Services Manager
+Corporate Governance and Finance   Corporate Support         Parks And Open Space Operations Manager
+Corporate Governance and Finance   Service Saskatoon         Customer Service Manager
+Corporate Governance and Finance   Corporate Support         Administrative Coordinator
+Corporate Governance and Finance   Corporate Support         Cybersecurity Lead
+Corporate Governance and Finance   Corporate Support         Project Managers
+Corporate Governance and Finance   Corporate Support         Director, Indigenous Initiatives
+Environmental Health               Sustainability            Education And Environmental Performance Manager
+Environmental Health               Waste Reduction           Environmental Operations Superintendent
+Environmental Health               Waste Handling Service    Environmental Operations Manager
+Environmental Health               Waste Handling Service    Environmental Operations Superintendent
+Environmental Health               Sustainability            Water Conservation Program Manager
+Environmental Health               Sustainability            Environmental Project Manager - Adaptation
+                                                             Environmental Project Manager - Green
+Environmental Health               Sustainability            Infrastructure Strategy
+Saskatoon Fire                     Emergency Management      Business Continuity Manager
+Transportation                     Transit Operations        Mechanical Shop Supervisor
+Transportation                     Transit Operations        Fleet Maintenance Superintendent
+Utilities                          Storm Water Management    Operations Superintendent
+Utilities                          Wastewater Utility        Operations Superintendent
+Utilities                          Water Utility             Operations Superintendent
+Utilities                          Water Utility             Operations Superintendent
+Utilities                          Waste Services Utility    Environmental Operations Superintendent
+Utilities                          Waste Services Utility    Supervisor IV
+
+
+
+
+                                                                                          Page 35 of 49
+                                                                                       Appendix B
+                                Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title       2019       2020          2021    2022       2023
+Community Support                                     4.74       5.54          5.54   5.54       5.54
+  Capital                                             1.74       2.54          2.54   2.54       2.54
+     Asset Preservation Manager                         1          1             1      1          1
+     Engineering Manager (Capital)                    0.35       0.35          0.35    0.35      0.35
+     Engineering Manager (Capital)                    0.39       0.39          0.39    0.39      0.39
+     Land Development Manager                           0         0.8           0.8    0.8        0.8
+  Community Development                                 3          3             3      3          3
+     Community Development Manager                      1          1             1      1          1
+     Community Initiatives Manager                      2          2             2      2          2
+Corporate Asset Management                            9.7         9.7          9.7     9.7        9.7
+  Capital                                             1.7         1.7          1.7     1.7        1.7
+     Corporate GIS Manager (Capital)                    1          1             1      1          1
+     Logistics & Procurement Manager (Capital)         0.4        0.4           0.4    0.4        0.4
+     Roadways Manager (Capital)                        0.1        0.1           0.1    0.1        0.1
+     Water And Sewer Manager (Capital)                 0.2        0.2           0.2    0.2        0.2
+  Facilities Management                                 6          6             6      6          6
+     Facilities Manager                                 2          2             2      2          2
+     Indoor Air Quality Manager                         1          1             1      1          1
+     Maintenance Support Manager                        1          1             1      1          1
+     Manager, Facilities                                1          1             1      1          1
+     Project Services Manager                           1          1             1      1          1
+  Fleet Services                                        2          2             2      2          2
+     Maintenance Manager                                1          1             1      1          1
+     Vehicle And Equipment Manager                      1          1             1      1          1
+Corporate Governance And Finance                      55.1      62.35         62.35   70.05      70.05
+  Assessment & Taxation                                 4          4             4      6          6
+     Assessment Manager                                 3          3             3      5          5
+     City Assessor                                      1          1             1      1          1
+  Capital                                                                               2          2
+     Project Manager (Information Technology)                                           2          2
+  City Clerk's Office                                   2          2             2      2          2
+     Administrative Services Manager                    1          1             1      1          1
+     Corporate Records Manager                          1          1             1      1          1
+  City Manager's Office                                 1          1             1      1          1
+     Director Of Government Relations                   1          1             1      1          1
+  City Solicitor's Office                               4          4             4      3          3
+     Director Of Legal Services                         3          3             3      2          2
+     Law Office Manager                                 1          1             1      0          0
+     Law Services Manager                                                               1          1
+
+                                                                                          Page 36 of 49
+                                Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title       2019       2020          2021    2022          2023
+  Corporate Support                                   27.1      34.35         34.35   39.05         39.05
+    Business Solutions Corporate Manager                1          1             1      1             1
+    Communications & Marketing Manager                  1          1             1      1             1
+    Communications Manager (Marketing)                  1          1             1      1             1
+    Community Engagement Manager                        1          1             1      1             1
+    Corporate Payroll Manager                           1          1             1      1             1
+    Director HR Strategy & Partnerships                 0          1             1      1             1
+    Director Labour Relations                           1          1             1      1             1
+    Director Of Aboriginal Affairs                      1          1             1      1             1
+    Director Of Communications & Public
+Engagement                                              1          1             1      1              1
+    Director Of HR Operations                           0          1             1      1              1
+    Director Of Information Technology                  1          1             1      1              1
+    Director Of Materials Management                    1          1             1      1              1
+    Director Of Sustainability                         0.1       0.1           0.1     0.1            0.1
+    Director, Organizational Strategy Execution         1          1             1      1              1
+    Director, Roadways & Operations                     1          1             1      1              1
+    Director, Transportation                            1          1             1      1              1
+    Director, Water & Waste Stream                      1        0.9           0.9     0.9            0.9
+    Governance And Strategy Manager                     1          1             1      1              1
+    HR Manager Business Partners                        0          1             1      1              1
+    HR Manager Labour Relations                         0          1             1      1              1
+    HR Manager Total Rewards                            1          1             1      1              1
+    HRIS Manager                                        0          1             1      1              1
+    Inventory And Disposal Services Manager             1          1             1      1              1
+    Manager Of Organizational Performance               1          1             1      1              1
+    Manager OH&S                                        1          1             1      1              1
+    Manager, Business Administration                    1          1             1      1              1
+    Manager, Parks                                      1          1             1      1              1
+    Media Relations Manager                             1          1             1      1              1
+    Organizational Change Manager                       1          1             1      1              1
+    Parks And Open Space Operations Manager                                             1              1
+    Printing And Mail Manager                           1          1             1      1              1
+    Project Manager                                     1          1             1      1              1
+    Project Manager                                                                     2              2
+    Project Manager (Information Technology)            0          2             2      2              2
+    Purchasing Services Manager                         1          1             1      1              1
+    SCM Governance And Optimization Manager                                             1              1
+    Support Services Manager                                                           0.7            0.7
+    Technology Infrastructure Manager                   1          1             1      1              1
+
+
+                                                                                             Page 37 of 49
+                                Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title       2019       2020          2021    2022           2023
+     Water And Sewer Engineering Manager
+     (Capital)                                         0         0.35          0.35   0.35           0.35
+  Financial Services                                   8           8             8     8               8
+     CFO and General Manager                           1           1             1     1               1
+     Corporate Accounting Manager                      1           1             1     1               1
+     Corporate Accounts Payable Manager                1           1             1     1               1
+     Corporate Budget Manager                          1           1             1     1               1
+     Manager, Corporate Risk                           1           1             1     1               1
+     Director Of Finance                               1           1             1     1               1
+     Investment Manager                                1           1             1     1               1
+     Manager, Financial Planning                       1           1             1     1               1
+  Revenue Services                                     7           8             8     7               7
+     Accounting Control & Administration
+      Manager                                          1           1             1     0               0
+     Administration And Data Support Manager           1           1             1     0               0
+     Assessment And Property Taxation
+     Administration Manager                                                            1               1
+     Banking & Revenue Operations Manager              0           1             1     1               1
+     Customer Service Manager                          0           1             1     1               1
+     Manager, Corporate Revenue                        1           1             1     1               1
+     Revenue Collection And Licensing Manager          1           1             1     1               1
+     Revenue Systems Manager                                                           1               1
+     Treasury Systems Manager                          1           0             0     0               0
+     Utility And Support Services Manager              1           1             1     0               0
+     Utility Revenue Services Manager                                                  1               1
+     Utility Systems Manager                           1           1             1     0               0
+  Service Saskatoon                                    2           1             1     2               2
+     Citizen Service Manager                           1           1             1     1               1
+     Customer Service Manager                                                          1               1
+     Director Of Service Saskatoon                     1           0             0     0               0
+Environmental Health                                  3.9        5.9           6.9    8.7            10.7
+  Capital                                              0           2             3     3               3
+     Environmental Project Manager                     0           1             2     2               2
+     Project Manager                                   0           1             1     1               1
+  Sustainability                                      2.9        2.9           2.9    4.7            6.7
+     Director Of Sustainability                       0.9        0.9            0.9   0.9             0.9
+     Education And Environmental Performance
+Manager                                                                               1.8             1.8
+     Energy And Sustainability Engineering
+Manager                                                1           1             1     1               1
+     Environmental Accounting Manager                  1           1             1     0               0
+
+
+                                                                                             Page 38 of 49
+                                 Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title        2019       2020          2021    2022           2023
+     Environmental Project Manager - Adaptation                                         0              1
+     Environmental Project Manager - Green
+     Infrastructure Strategy                                                            0               1
+     Water Conservation Program Manager                                                 1               1
+  Waste Handling Service                                 1          1             1    0.8             0.8
+     Environmental Operations Manager                    1          1             1    0.8             0.8
+  Waste Reduction                                                                      0.2             0.2
+     Environmental Operations Manager                                                  0.2             0.2
+Land Development                                         6          6             6     6               6
+  Saskatoon Land                                         6          6             6     6               6
+     Director, Saskatoon Land                                                           1               1
+     Finance And Sales Manager                           1          1             1     1               1
+     Land Bank Manager                                   1          1             1     0               0
+     Land Development Project Manager                    2          2             2     2               2
+     Property Development And Project Manager            1          1             1     1               1
+     Real Estate Manager                                 1          1             1     1               1
+Recreation And Culture                                   6          6             6     6               6
+  Capital                                                1          0             0     0               0
+     Project Manager                                     1          0             0     0               0
+  Community Partnerships                               0.8        0.8           0.8    0.8             0.8
+     Director, Recreation And Community
+     Development                                       0.25       0.25          0.25   0.25           0.25
+     Special Use Facilities And Capital Planning
+     Manager                                           0.55       0.55          0.55   0.55           0.55
+  Forestry Farm Park & Zoo                             0.1        1.1           1.1    1.1            1.1
+     Director, Recreation And Community
+     Development                                        0.1       0.1            0.1   0.1             0.1
+     Zoo Operations Manager                              0          1             1     1               1
+  Golf Courses                                         0.3        0.3           0.3    0.3             0.3
+     Director, Recreation And Community
+     Development                                        0.1       0.1            0.1   0.1             0.1
+     Special Use Facilities And Capital Planning
+     Manager                                            0.2       0.2            0.2   0.2             0.2
+  Gordon Howe Campground                               0.1        0.1           0.1    0.1             0.1
+     Special Use Facilities And Capital Planning
+     Manager                                            0.1       0.1            0.1   0.1             0.1
+  Indoor Rinks                                         0.2        0.2           0.2    0.2             0.2
+     Director, Recreation And Community
+     Development                                       0.05       0.05          0.05   0.05           0.05
+    Special Use Facilities And Capital Planning
+    Manager                                            0.15       0.15          0.15   0.15           0.15
+  Leisure Centres - Program                            0.7        0.7           0.7    0.7            0.7
+
+                                                                                              Page 39 of 49
+                                Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title       2019       2020          2021    2022           2023
+     Director, Recreation And Community
+     Development                                       0.3       0.3            0.3    0.3            0.3
+     Recreation Programs And Facilities Manager        0.4       0.4            0.4    0.4            0.4
+  Leisure Centres - Rentals                           0.7        0.7           0.7     0.7            0.7
+     Director, Recreation And Community
+     Development                                       0.2       0.2            0.2    0.2           0.2
+     Recreation Programs And Facilities Manager        0.5       0.5            0.5    0.5           0.5
+  Marketing Services                                    1          1             1      1             1
+     Communications Manager (Marketing)                 1          1             1      1             1
+  Outdoor Pools                                       0.1        0.1           0.1     0.1           0.1
+     Recreation Programs And Facilities Manager        0.1       0.1            0.1    0.1           0.1
+  River Landing                                         1          1             1      1             1
+     Project Manager                                    1          1             1      1             1
+Saskatoon Fire                                         10         11            11      12           13
+  Emergency Management                                  1          2             2      3             4
+     Business Continuity Manager                                                        0             1
+     Corporate Security Manager                         0          1             1      1             1
+     Deputy Director Of Emergency Management                                            1             1
+     Director Of Emergency Planning                     1          1             1      1             1
+  Fire Services                                         9          9             9      9             9
+     Assistant Chief                                    3          3             3      3             3
+     Battalion Chief                                    4          4             4      4             4
+     Deputy Fire Chief                                  1          1             1      1             1
+     Fire Marshal                                       1          1             1      1             1
+Transportation                                       28.31      27.51         27.51   27.51         27.51
+  Access Transit                                        1          1             1      1             1
+     Access Transit Manager                             1          1             1      1             1
+  Bridges, Subways, Overpasses                        0.3        0.3           0.3     0.3           0.3
+     Asset Preservation Manager (Capital)             0.25       0.25          0.25    0.25         0.25
+     Roadways Manager (Capital)                       0.05       0.05          0.05    0.05         0.05
+  Capital                                            12.95      12.15         12.15   12.15         12.15
+     Active Transportation Program Manager             0.5       0.5            0.5    0.5           0.5
+     Asset Preservation Manager (Capital)             0.75       0.75          0.75    0.75         0.75
+     Asset Preservation Manager (Capital)               1          1             1      1             1
+     Customer Service Manager                           1          1             1      1             1
+     Customer Services Manager (Capital)               0.1       0.1            0.1    0.1           0.1
+     Director Of Construction And Design
+   (Capital)                                            1          1             1      1              1
+     Director Of Technical Services                     1          1             1      1              1
+     Engineering Manager (Capital)                     0.6       0.6            0.6    0.6            0.6
+     Engineering Manager (Capital)                      1          1             1      1              1
+
+                                                                                             Page 40 of 49
+                                Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title       2019       2020          2021    2022           2023
+    Engineering Manager (Capital)                       1          1             1     1              1
+    Land Development Manager (Capital)                 0.8         0             0     0              0
+    Special Project Manager                             1          1             1     1              1
+    Special Projects Manager (Capital)                  1          1             1     1              1
+    Special Projects Manager (Capital)                  1          1             1     1              1
+    Traffic Operations And Control Manager
+    (Capital)                                          0.2        0.2           0.2    0.2            0.2
+    Vision Zero Project Manager                         1          1             1      1              1
+  Engineering                                         0.51       0.51          0.51   0.51           0.51
+    Engineering Manager (Capital)                     0.31       0.31          0.31   0.31           0.31
+    Land Development Manager                            0         0.2           0.2    0.2            0.2
+    Land Development Manager (Capital)                 0.2         0             0      0              0
+  Impound Lot                                         0.15       0.15          0.15   0.15           0.15
+    Parking Services Manager                          0.15       0.15          0.15   0.15           0.15
+  Parking                                             2.35       2.35          2.35   2.35           2.35
+    Director Of Community Standards                    0.5        0.5           0.5    0.5            0.5
+    Parking Operations Manager                          1          1             1      1              1
+    Parking Services Manager                          0.85       0.85          0.85   0.85           0.85
+  Road Maintenance                                    2.9         2.9          2.9     2.9           2.9
+    Customer Service Manager                            1          1             1      1              1
+    Logistics & Procurement Manager (Capital)         0.45       0.45          0.45   0.45           0.45
+    Roadways Manager (Capital)                        0.45       0.45          0.45   0.45           0.45
+    Support Services Manager                            1          1             1      1              1
+  Snow & Ice Management                               0.45       0.45          0.45   0.45           0.45
+    Logistics & Procurement Manager (Capital)         0.15       0.15          0.15   0.15           0.15
+    Roadways Manager (Capital)                         0.3        0.3           0.3    0.3            0.3
+  Street Cleaning & Sweeping                          0.1         0.1          0.1     0.1           0.1
+    Roadways Manager (Capital)                         0.1        0.1           0.1    0.1            0.1
+  Transit Operations                                    4          4             4      4              4
+    Customer Service Manager                            1          1             1      1              1
+    Director Of Saskatoon Transit                       1          1             1      1              1
+    Maintenance Manager                                 1          1             1      1              1
+    Operations Manager                                  1          1             1      1              1
+  Transportation Services                             3.6         3.6          3.6     3.6           3.6
+    Active Transportation Program Manager              0.5        0.5           0.5    0.5            0.5
+    Customer Services Manager (Capital)                0.9        0.9           0.9    0.9            0.9
+    Engineering Manager (Capital)                      0.4        0.4           0.4    0.4            0.4
+    Traffic Operations And Control Manager
+    (Capital)                                          0.8        0.8           0.8    0.8            0.8
+    Traffic System Program Manager                      1          1             1      1              1
+Urban Planning And Development                        14.5       15.5          15.5   17.5           17.5
+
+                                                                                             Page 41 of 49
+                                 Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title        2019       2020          2021    2022           2023
+  Attainable Housing                                   0.33       0.33          0.33   0.33           0.33
+      Neighbourhood Planning Manager                   0.33       0.33          0.33   0.33           0.33
+  Building & Plumbing Permits & Standards                4          4             4     4               4
+      Building Inspection Manager                        2          2             2     2               2
+      Business Manager                                   0          1             1     1               1
+      Director Of Building Standards                     1          1             1     1               1
+      Special Projects Manager                           1          0             0     0               0
+  Bylaw Compliance                                       2          2             2     2               2
+      Bylaw Compliance Manager                           1          1             1     1               1
+      Environment And Infrastructure Compliance
+      Manager                                            1          1             1      1              1
+  Development Review                                     3          2             2      3              3
+      Customer Service Manager                           1          0             0      1              1
+      Development Review Manager                         1          1             1      1              1
+      Director Of Planning And Development               1          1             1      1              1
+  Licenses & Permits                                   2.5         2.5          2.5     2.5           2.5
+      Director Of Community Standards                   0.5        0.5           0.5    0.5            0.5
+      Licensing And Permitting Manager                   1          1             1      1              1
+      Taxi And Rideshare Manager                         1          1             1      1              1
+  Long Range Planning                                    1          1             1      1              1
+      Manager, Long Range Planning                       1          1             1      1              1
+  Neighbouhood Planning                                0.67       0.67          0.67   0.67           0.67
+      Neighbourhood Planning Manager                   0.67       0.67          0.67   0.67           0.67
+  Planning Project Services                              0          2             2      2              2
+      Planning Project Services Manager                  0          1             1      1              1
+      Project And Facility Manager                       0          1             1      1              1
+  Regional Planning                                      1          1             1      1              1
+      Future Growth Manager                              1          1             1      1              1
+  Urban Design                                                                           1              1
+      Project Manager                                                                    1              1
+Utilities                                             11.75       11.5          11.5    12             12
+  Capital                                              2.3        2.55          2.55   2.55           2.55
+      Capital And Operating Projects Manager
+      (Capital)                                         0.3        0.3           0.3   0.3             0.3
+      Energy Manager                                                                    0               0
+      Engineering And Technical Support Manager
+      (Capital)                                         0.8        0.8           0.8   0.8             0.8
+      Engineering Manager                                1          1             1     1               1
+      Metering And Sustainable Electricity
+      Manager (Capital)                                 0.2        0.2           0.2   0.2             0.2
+
+
+
+                                                                                              Page 42 of 49
+                                Details of Middle Management FTEs (2019 to 2023)
+Business Line, Service Line and Position Title       2019       2020          2021    2022           2023
+    Water And Sewer Engineering Manager
+    (Capital)                                           0        0.25          0.25   0.25           0.25
+  Saskatoon Light & Power                             2.7         2.7          2.7    2.7            2.7
+    Capital And Operating Projects Manager
+    (Capital)                                          0.7        0.7           0.7   0.7             0.7
+    Director Of Saskatoon Light & Power                 1          1             1     1               1
+    Engineering And Technical Support Manager
+    (Capital)                                          0.2        0.2           0.2   0.2             0.2
+    Metering And Sustainable Electricity
+    Manager (Capital)                                  0.8        0.8           0.8    0.8            0.8
+  Storm Water Management                              0.25       0.25          0.25   0.25           0.25
+    Engineering Manager (Capital)                     0.15       0.15          0.15   0.15           0.15
+    Engineering Manager (Capital)                      0.1        0.1           0.1    0.1            0.1
+  Waste Services Utility                                0         0.1          0.1     0.6           0.6
+    Director, Water & Waste Stream                      0         0.1           0.1    0.1            0.1
+    Education And Environmental Performance
+    Manager                                                                           0.2             0.2
+    Environmental Projects And Protection
+    Manager                                                                           0.3             0.3
+  Wastewater Utility                                  3.3          3             3     3               3
+    Engineering Manager (Capital)                      0.3        0.3           0.3   0.3             0.3
+    Engineering Manager (Capital)                      0.1        0.1           0.1   0.1             0.1
+    Manager, Water And Wastewater Treatment            0.5        0.5           0.5   0.5             0.5
+    Plant Manager                                       1          1             1     1               1
+    Water And Sewer Engineering Manager
+    (Capital)                                          0.5        0.2           0.2   0.2             0.2
+    Water And Sewer Manager (Capital)                  0.4        0.4           0.4   0.4             0.4
+    Watershed Protection Manager                       0.5        0.5           0.5   0.5             0.5
+  Water Utility                                       3.2         2.9          2.9    2.9             2.9
+    Engineering Manager (Capital)                      0.2        0.2           0.2   0.2             0.2
+    Engineering Manager (Capital)                      0.1        0.1           0.1   0.1             0.1
+    Manager, Water And Wastewater Treatment            0.5        0.5           0.5   0.5             0.5
+    Plant Manager                                       1          1             1     1               1
+    Water And Sewer Engineering Manager
+    (Capital)                                          0.5        0.2           0.2   0.2            0.2
+    Water And Sewer Manager (Capital)                  0.4        0.4           0.4   0.4            0.4
+    Watershed Protection Manager                       0.5        0.5           0.5   0.5            0.5
+Grand Total                                           150        161           162    175            178
+
+
+
+
+                                                                                             Page 43 of 49
+                                                                                             Appendix C
+                                           Details of Temporary Employees
+                                             with Over 1 Year of Service
+                                                      Length of Service     Annual
+#    Division Name          Department Name             (Over 1 Year)       Salary               Position Title
+
+    Grand Total                                                           6,206,261
+    Community
+    Services Total                                                        196,187
+    Community
+1   Services             Planning and Development     Less than 3 years   72,901      Planner 16
+    Community            Recreation and Community
+2   Services                   Development            Less than 3 years   20,633      Cashier-Receptionist
+    Community            Recreation and Community
+3   Services                   Development            Less than 3 years   27,024      Clerk 10
+    Community            Recreation and Community
+4   Services                   Development            Less than 3 years   53,965      Clerk-Steno 7
+    Community            Recreation and Community
+5   Services                   Development            Less than 5 years   21,664      Cashier-Receptionist
+    Corporate
+    Financial Services
+    Total                                                                 240,003
+    Corporate
+6   Financial Services      Corporate Revenue         Less than 3 years   59,188      Accounting Clerk 12
+    Corporate
+7   Financial Services      Corporate Revenue         Less than 3 years   64,836      Accounting Clerk 12
+    Corporate
+8   Financial Services      Corporate Revenue         Less than 3 years   51,142      Customer Service Cashier
+    Corporate                                                                         Accounting Clerk 12 - IT
+9   Financial Services           Finance              Less than 3 years   64,836      Accounting & Payroll
+    Human Resources
+    Total                                                                 305,341
+
+10 Human Resources            HR Operations           Less than 3 years   61,749      Corporate Payroll Clerk
+                          Occupational Health and
+11 Human Resources                Safety              Less than 3 years   82,000      Injury Prevention Coordinator
+                          Occupational Health and                                     Occupational Health and
+12 Human Resources                Safety              Less than 3 years   84,000      Safety Advisor
+                          Occupational Health and                                     Occupational Health and
+13 Human Resources                Safety              Less than 3 years   77,592      Safety Advisor
+   Mayor and
+   Council Total                                                          114,660
+   Mayor and
+14 Council                  Mayor and Council         Less than 3 years   114,660     Chief of Staff - Mayor's Office
+
+
+
+                                                                                                   Page 44 of 49
+                                        Details of Temporary Employees
+                                          with Over 1 Year of Service
+                                                    Length of Service     Annual
+#      Division Name      Department Name             (Over 1 Year)       Salary            Position Title
+     Strategy and
+     Transformation
+     Total                                                              2,904,340
+     Strategy and      Communications and Public   Between 5 and 10
+15   Transformation         Engagement             years                93,935      Marketing Consultant II
+     Strategy and      Communications and Public
+16   Transformation         Engagement              Less than 3 years   85,000      Communication Consultant II
+     Strategy and      Communications and Public
+17   Transformation         Engagement              Less than 3 years   84,158      Communication Consultant II
+     Strategy and      Communications and Public
+18   Transformation         Engagement              Less than 5 years   93,935      Communication Consultant II
+     Strategy and
+19   Transformation          Fusion Project         Less than 3 years   85,053      ERP Functional Analyst
+     Strategy and
+20   Transformation          Fusion Project         Less than 3 years   79,245      Programmer Analyst
+     Strategy and                                                                   ERP Functional Analyst -
+21   Transformation          Fusion Project         Less than 3 years   84,158      Enterprise Asset Management
+     Strategy and                                                                   Performance Improvement
+22   Transformation          Fusion Project         Less than 3 years   87,150      Coordinator
+     Strategy and                                                                   Performance Improvement
+23   Transformation          Fusion Project         Less than 3 years   87,150      Coordinator
+     Strategy and                                                                   Programmer Analyst
+24   Transformation          Fusion Project         Less than 3 years   83,000      (Integration Analyst)
+     Strategy and
+25   Transformation          Fusion Project         Less than 3 years   99,938      ERP Functional Analyst
+     Strategy and
+26   Transformation          Fusion Project         Less than 3 years   86,212      ERP Basis Coordinator
+     Strategy and                                                                   ERP Portfolio Lead - Human
+27   Transformation          Fusion Project         Less than 5 years   123,796     Resources
+     Strategy and                                  Between 5 and 10
+28   Transformation     Information Technology     years                83,000      Programmer Analyst
+     Strategy and                                                                   Project Manager (Information
+29   Transformation     Information Technology      Less than 3 years   100,003     Technology)
+     Strategy and
+30   Transformation     Information Technology      Less than 3 years   100,003     Project Manager
+     Strategy and
+31   Transformation     Information Technology      Less than 3 years   114,966     Project Manager
+     Strategy and                                                                   Business Relationship
+32   Transformation     Information Technology      Less than 3 years   114,966     Manager
+     Strategy and
+33   Transformation     Information Technology      Less than 3 years   75,490      Programmer Analyst
+
+
+
+                                                                                              Page 45 of 49
+                                       Details of Temporary Employees
+                                         with Over 1 Year of Service
+                                                  Length of Service     Annual
+#      Division Name      Department Name           (Over 1 Year)       Salary            Position Title
+     Strategy and
+34   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and
+35   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and                                                                 Project Manager (Information
+36   Transformation     Information Technology    Less than 3 years   114,966     Technology)
+     Strategy and
+37   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and
+38   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and                                                                 Programmer Analyst
+39   Transformation     Information Technology    Less than 3 years   83,000      (Network)
+     Strategy and
+40   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and
+41   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and
+42   Transformation     Information Technology    Less than 3 years   113,940     Project Manager
+     Strategy and                                                                 Project Manager (Information
+43   Transformation     Information Technology    Less than 3 years   108,089     Technology)
+     Strategy and
+44   Transformation     Information Technology    Less than 3 years   83,000      Programmer Analyst
+     Strategy and
+45   Transformation     Information Technology    Less than 5 years   83,000      Programmer Analyst
+     Strategy and        Organization Strategy
+46   Transformation           Execution           Less than 3 years   59,186      Customer Care Agent
+     Transportation
+     and Construction
+     Total                                                            1,250,079
+     Transportation
+47   and Construction   Construction and Design   Less than 3 years   72,901      Engineering Technologist 15
+     Transportation
+48   and Construction   Construction and Design   Less than 3 years   67,524      Drafting Technologist 13
+     Transportation
+49   and Construction   Construction and Design   Less than 3 years   67,524      Drafting Technologist 13
+     Transportation
+50   and Construction   Construction and Design   Less than 3 years   76,546      Engineering Technologist 15
+     Transportation
+51   and Construction   Construction and Design   Less than 3 years   80,151      Engineer I
+     Transportation
+52   and Construction   Construction and Design   Less than 3 years   67,524      Drafting Technologist 13
+
+
+
+                                                                                               Page 46 of 49
+                                          Details of Temporary Employees
+                                            with Over 1 Year of Service
+                                                       Length of Service     Annual
+#      Division Name        Department Name              (Over 1 Year)       Salary              Position Title
+     Transportation
+53   and Construction     Construction and Design      Less than 3 years   70,901      Drafting Technologist 13
+     Transportation     Roadways, Fleet and Support
+54   and Construction            Services              Less than 5 years   40,643      Police Vehicle Attendant
+     Transportation     Roadways, Fleet and Support                                    Mechanic (Journeyperson -
+55   and Construction            Services              Less than 5 years   71,989      Police Fleet)
+     Transportation     Roadways, Fleet and Support
+56   and Construction            Services              Less than 5 years   80,151      Engineer I (PSG)
+     Transportation
+57   and Construction        Saskatoon Transit         Less than 3 years   51,000      Secretary II
+     Transportation
+58   and Construction        Technical Services        Less than 3 years   74,618      Infrastructure Analyst
+     Transportation
+59   and Construction        Technical Services        Less than 3 years   84,158      Engineer I
+     Transportation
+60   and Construction        Technical Services        Less than 5 years   88,366      Infrastructure Engineer
+     Transportation                                                                    Senior Project Manager
+61   and Construction        Technical Services        Less than 5 years   95,474      (Municipal Projects)
+     Transportation
+62   and Construction        Technical Services        Less than 5 years   76,546      Engineering Technologist 15
+     Transportation                                   Between 5 and 10
+63   and Construction         Transportation          years                84,063      Operations Engineer
+     Utilities and
+     Environment
+     Total                                                                 1,195,651
+     Utilities and
+64   Environment           Facilities Management       Less than 3 years   106,050     Facilities Architect
+     Utilities and
+65   Environment           Facilities Management       Less than 3 years   51,395      Clerk 7
+     Utilities and
+66   Environment           Facilities Management       Less than 3 years   51,395      Clerk 7
+     Utilities and
+67   Environment           Facilities Management       Less than 5 years   51,395      Clerk 7
+     Utilities and                                                                     Senior Project Management
+68   Environment           Facilities Management       Less than 5 years   112,059     Engineer
+     Utilities and                                    Greater than 10
+69   Environment             Saskatoon Water          years                90,582      Engineer I
+     Utilities and
+70   Environment             Saskatoon Water           Less than 3 years   43,848      Meter Installer (AMI)
+     Utilities and
+71   Environment             Saskatoon Water           Less than 3 years   43,848      Meter Installer (AMI)
+
+
+
+                                                                                                    Page 47 of 49
+                                        Details of Temporary Employees
+                                          with Over 1 Year of Service
+                                                   Length of Service     Annual
+#     Division Name       Department Name            (Over 1 Year)       Salary           Position Title
+     Utilities and
+72   Environment           Saskatoon Water         Less than 3 years   88,366     Engineer I
+     Utilities and
+73   Environment           Saskatoon Water         Less than 3 years   43,848     Meter Installer (AMI)
+     Utilities and
+74   Environment           Saskatoon Water         Less than 5 years   54,444     Office Clerk
+     Utilities and                                                                Project Manager (Triple
+75   Environment             Sustainability        Less than 3 years   94,500     Bottom Line)
+     Utilities and                                                                Environmental Coordinator -
+76   Environment             Sustainability        Less than 3 years   78,277     Home Energy Loan Program
+     Utilities and                                                                Project Manager
+77   Environment             Sustainability        Less than 3 years   86,212     (Conservation)
+     Utilities and                                                                Environmental Management
+78   Environment             Sustainability       Less than 5 years    89,250     System Manager
+     Utilities and                               Between 5 and 10                 Senior Project Management
+79   Environment      Water and Waste Operations years                 110,181    Engineer (Waste Utility)
+
+
+
+
+                                                                                               Page 48 of 49
+                                                                                              Appendix D
+                                   List of Temporary Employees – Management Level
+                                                                                              Length of            Annual
+#           Division            Department          Union               Job Title              Service             Salary
+     Corporate Financial                                       Administrative
+1    Services              Corporate Revenue       SCMMA       Coordinator                 Less than 1 year       51,810.72
+     Corporate Financial                                       Accounting Coordinator II
+2    Services              Corporate Revenue       SCMMA       (Revenue)                   Less than 1 year       86,211.84
+                                                   Executive   Chief of Staff - Mayor's      Less than 3
+3    Mayor and Council     Mayor and Council       Contract    Office                            years            114,660.24
+     Strategy and                                              Information Technology        Less than 3
+4    Transformation        Fusion Project          SCMMA       Coordinator                       years            86,211.84
+     Strategy and          Information                         Project Manager               Less than 3
+5    Transformation        Technology              SCMMA       (Information Technology)          years            100,002.72
+     Strategy and          Information                                                       Less than 3
+6    Transformation        Technology              SCMMA       Project Manager                   years            100,002.72
+     Strategy and          Information                                                       Less than 3
+7    Transformation        Technology              SCMMA       Project Manager                   years            114,966.48
+     Strategy and          Information                         Business Relationship         Less than 3
+8    Transformation        Technology              SCMMA       Manager                           years            114,966.48
+     Strategy and          Information                         Project Manager               Less than 3
+9    Transformation        Technology              SCMMA       (Information Technology)          years            114,966.48
+     Strategy and          Information                                                       Less than 3
+10   Transformation        Technology              SCMMA       Project Manager                   years            113,940.00
+     Strategy and          Information                         Project Manager               Less than 3
+11   Transformation        Technology              SCMMA       (Information Technology)          years            108,088.56
+     Transportation and                                        Senior Project Manager        Less than 5
+12   Construction          Technical Services      SCMMA       (Municipal Projects)              years            95,473.92
+     Transportation and                                                                    Between 5 and
+13   Construction          Transportation          SCMMA       Operations Engineer         10 years               84,062.64
+     Utilities and                                             Senior Project                Less than 5
+14   Environment           Facilities Management   SCMMA       Management Engineer               years            112,058.64
+     Utilities and                                                                           Less than 3
+15   Environment           Sustainability          SCMMA       Project Manager                   years            94,500.00
+     Utilities and                                                                           Less than 3
+16   Environment           Sustainability          SCMMA       Project Manager                   years            86,211.84
+                                                               Environmental
+   Utilities and                                               Management System            Less than 5
+17 Environment             Sustainability          SCMMA       Manager                         years              89,250.34
+   Utilities and           Water and Waste                     Senior Project              Between 5 and
+18 Environment             Operations              SCMMA       Management Engineer            10 years            110,181.12
+
+
+
+
+                                                                                                  Page 49 of 49
+

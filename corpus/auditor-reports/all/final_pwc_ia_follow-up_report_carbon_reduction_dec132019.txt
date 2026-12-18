@@ -1,0 +1,153 @@
+www.pwc.com/ca
+
+
+
+
+City of Saskatoon
+Internal Audit Follow-Up: Carbon Reduction Initiatives
+
+
+Submitted on:
+January 7, 2020
+
+
+
+
+                                                                 Creating leaders, inspiring people, bringing
+                                                         perspectives together to achieve what matters most.
+January 7, 2020
+
+City of Saskatoon SPC on Finance
+222 Third Avenue North
+Saskatoon, Saskatchewan S7K 0J5
+
+
+Internal Audit Follow-up: Carbon Reduction Initiatives Update
+
+Recommendation:
+
+  That the enclosed Internal Audit Follow-Up Report re: Carbon Reduction Initiatives be received as information.
+
+
+
+Please find enclosed our report and status update on the City’s progress in implementing the internal audit recommendations outlined in
+the aforementioned report, originally presented to this Committee in June of 2018.
+
+Yours truly,
+
+
+
+
+Jesse Radu, CPA, CA
+Partner
+PricewaterhouseCoopers LLP
+
+
+
+
+PricewaterhouseCoopers LLP
+128 4th Avenue South, Suite 600, Saskatoon SK S7K 1M8
+T: +1 306 668, F: +1 306 852 1315, www.pwc.com/ca
+
+“PwC” refers to PricewaterhouseCoopers LLP, an Ontario limited liability partnership, which is a member firm of PricewaterhouseCoopers International Limited, each member firm of which is a separate legal entity.
+1. Background
+This internal audit project, reported to SPC on Finance in June 2018, addressed the risks that “The City’s community education and
+awareness initiatives regarding carbon footprint may not be affecting change in people’s attitudes and behaviours” and that “The City may
+fail to identify and pursue corporate carbon reduction initiatives”.
+The report issued in June of 2018 included analysis on the reasonability of the City’s targets, the achievability of the targets based on
+resourcing in place as of June 2018, and commentary on resources required to further the City’s mitigation efforts. The report contained 8
+overall project observations which were distilled into 2 key themes:
+  1)      Strategy - the process of setting climate goals and the risks identified in the City’s Risk Register were disconnected. The risks
+          identified were not aligned with the commitment of reduction targets and did not support a plan of action or policy designed to
+          achieve the overall aim of deep decarbonization.
+  2)      System approach - the City lacked a management system approach of “plan, do, check, act” to setting greenhouse gas targets,
+          identifying risks associated with these targets, and implementing actions required to achieve deep decarbonization.
+As mentioned, the report contained 8 1
+                                    overall project observations as well as 5 steps to take by 2022. The report concluded by providing 6
+detailed recommendations for City Administration
+
+
+
+2. Update
+Of the 6 recommendations originally made in our report, 2 were completed in accordance with the original timeline for implementation with
+ongoing next steps. The remaining 4 recommendations all have timelines for implementation that will be ongoing into 2020/2021.
+
+Please refer to the attached Administration Response document which contains full details of the original recommendations as well as a
+summary of timelines, actions taken to-date, and remaining actions to implement.
+
+
+
+
+PwC | Operating & Lifecycle Costs Update                                    3                                                       2019 Internal Audit Follow-up
+                    Response to CO2 Reduction Initiatives Audit Recommendations
+   Theme        # Action/Recommendation           Current Status             Next Steps             Owner         Timeline
+Mitigation risk 1 Develop MAC curves           COMPLETE - MAC            Consider further       Not assigned     TBD
+identification    specific to the City's       curve was developed       review of the MAC
+and               circumstances as a           and presented to          curve as new
+measurement       minimum fundamental tool.    Council in August         information is
+                                               2019                      gathered – for
+                                                                         instance as part of
+                                                                         the Water
+                                                                         Conservation
+                                                                         strategy
+               2 Develop a realistic           COMPLETE - the Low        The LEC Plan is        GHG Controls     Ongoing
+                 emission reduction strategy   Emissions Community       complete however,      Specialist
+                 with reasonable targets,      Plan provides a 30-       further engagement
+                 focused on the areas of       year roadmap              and
+                 greatest emission reduction   indicating the 40         communications
+                 potential and employing       actions that the City     with stakeholders is
+                 appropriate levers.           and Community need        required to get
+                                               to take to meet the       community buy-in
+                                               80% reduction target.     and understanding,
+                                               Was presented to          as well as look for
+                                               Council in August of      opportunities for
+                                               2019.                     implementation.
+Mitigation     3 Develop City-specific         ONGOING – A water         Water Conservation     Water            August, 2020
+goal setting     emission reduction goals      conservation strategy     Strategy to include    Conservation
+                 based on a more               and waste reduction       Corporate targets.     PM
+                 sophisticated                 plan will include         Waste Reduction
+                 understanding of the          specific targets, both    Plan to include        Waste            March 2020
+                 inventory and aligned with    are in draft form. New    Corporate targets      Reduction PM
+                 an environmental              capital projects for      (along with ICI
+                 management system.            electric vehicles, high   strategy).             EMS, Solar,      TBD
+                                               performance building      Scoping and project    EV, and
+                                               policy, and the solar     development in         buildings PMs
+                                               strategy will help set    2020 for EV,           to be assigned
+                                               emissions targets for                            in Q1-2020
+                                            buildings and fleet.      buildings, and
+                                            Further work on the       EMS.
+                                            EMS is required.
+             4 Develop an environmental     To start in this budget   Hire a PM to            Climate          2021
+               management system            cycle – Sustainability    develop an EMS          Change
+               (EMS) that includes high-    plans to implement an     system.                 Manager
+               level goals, objectives and  EMS system in
+               targets, including those     collaboration with a
+               related to deep              Climate Change
+               decarbonization.             Adaptation strategy.
+                                            Funding in place.
+Data         5 Implement a more robust,     ONGOING –                 Sustainability will     GHG Controls     2020
+management     automated system that        Sustainability has        work with Process       Specialist
+               extends the entire length of adequate resourcing       improvement
+               the data management cycle for GHG inventory and        coordinator to
+               to ensure quality data       verification. A           improve and
+               control over the GHG         process review has        document
+               inventory and to enable      been initiated in order   processes. Further
+               effective measurement of     to document and           work with IT to look
+               performance.                 improve processes.        for better data
+                                                                      management and
+                                                                      integration with City
+                                                                      systems/processes.
+Resourcing   6 Build out a resourcing plan   ONGOING – 5.3            A What We Do            Sustainability   January 2020
+               that addresses the current    permanent FTE’s          Report outlining the    Director
+               gap of five to six FTE's      were approved in the     Sustainability
+               based on the actions and      2020/2021 budget to      division’s mandate,
+               programs currently in place   work on some parts of    resourcing, and
+               and proposed in the           the Low Emissions        long term plan is
+               internal work plans.          Community Plan and       being drafted.
+                                             other aspects of
+                                             sustainability’s work
+                                             plan. Note, that no
+                                             resourcing was
+                                             identified for
+                                             Corporate Adaptation.
+
