@@ -611,3 +611,41 @@
 - [INFO] **Cary Tarasoff self-funded entirely** ($4,449.31 personal, zero donors)
 
 ---
+
+## Ward 1 Donor Observations (Hill + MacDonald)
+
+*Source: Direct reading of Ward 1 campaign filing images*
+
+### Multi-Candidate Donor Network Expanded
+
+- [HIGH] **Saskatoon Market Corner now donated to 4 candidates:**
+  - Cynthia Block: $1,000
+  - Gordon Wyant: $1,000
+  - Randy Donauer: $250
+  - Darren Hill: $250
+  - **Total: $2,500 across 4 candidates**
+
+- [MEDIUM] **Other multi-candidate donors from Hill's list:**
+  - Enviroway Detergent: $5,000 to Atchison + $1,000 to Hill = $6,000
+  - Arbutus (Meadows Partnership): $10,000 to Wyant + $5,000 to Hill = $15,000
+  - CUPE 859: $500 to Atchison + $500 to Hill = $1,000
+  - Convent Communications: $200 to Donauer + $500 to Hill = $700
+  - ATU Local 615: $500 to Donauer + $500 to Hill = $1,000
+  - Merlis Belsher: $3,500 to Wyant + $300 to Hill = $3,800
+  - Jenny Underhill: $1,000 to Block + $999.99 to Hill = $1,999.99
+  - Rick Schuler (Schuler Holdings): $5,000 to Wyant + $1,000 to Hill = $6,000
+
+### Form Irregularity
+
+- [MEDIUM] **Darren Hill's Schedule C has contradictory checkbox**
+  - Checkbox marked: "No Contributor's Cumulative Campaign Contribution amounted to $100 or more"
+  - BUT 24 donors are listed totaling $13,409.99
+  - The checkbox contradicts the donor list on the same form
+
+### No New Vendor Matches
+
+- Enviroway Detergent, Arbutus, Quadrant Newmedia, Schuler Holdings,
+  Convent Communications, ATU 615 — none appear in city vendor database.
+  These are donors but not city contractors.
+
+---
