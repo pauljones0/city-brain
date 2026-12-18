@@ -545,3 +545,47 @@
 | Emmeline Management | — | $1,000 | — | $250 | $1,250 | ? |
 
 ---
+
+## Additional Wyant Donor Overlaps + Surplus Finding
+
+*Source: Wyant donor list pages 26-29*
+
+### New Multi-Candidate Donors (now 3 candidates each)
+
+- [HIGH] **Emmeline Management: $2,250 across 3 candidates**
+  - Don Atchison: $1,000
+  - Gordon Wyant: $1,000
+  - Randy Donauer: $250
+
+- [HIGH] **Saskatoon Market Corner Ltd.: $2,250 across 3 candidates**
+  - Cynthia Block: $1,000
+  - Gordon Wyant: $1,000
+  - Randy Donauer: $250
+
+- [MEDIUM] **Garden Architecture and Design Ltd.: $2,000 across 2 candidates**
+  - Don Atchison: $1,000
+  - Gordon Wyant: $1,000
+
+- [MEDIUM] **East Dorset Consulting: $700 across 2 candidates**
+  - Don Atchison: $350
+  - Gordon Wyant: $350
+
+### Other Wyant Company Donors (no vendor match found)
+
+- CRB Farms Ltd: $1,000
+- Action Group of Companies: $1,000
+- Great Western: $1,000
+- 101247453 SK Ltd.: $500
+
+### Gordon Wyant Surplus — Personal Use
+
+- [HIGH] **Wyant kept $17,488.20 campaign surplus for PERSONAL USE**
+  - Total contributions: $291,953.00
+  - Total expenses: $274,464.80
+  - Surplus: $17,488.20
+  - On Schedule A, Wyant checked "Personal use" for the surplus
+  - He raised $291,953 but the spending limit was $277,809.40
+  - He raised $14,143.60 MORE than the spending limit
+  - Auditor: Max Lingard CPA, CA (signed March 12, 2025)
+
+---
