@@ -283,3 +283,25 @@
   addresses increase the risk of fictitious vendors," this vendor should be scrutinized.
 
 ---
+
+## Donor-Vendor Overlaps (2024 Campaign Finance OCR)
+
+*Source: OCR of campaign Filings + bids-tenders + sole-source data*
+
+- [HIGH] **Brunner's Construction donated $5,000 → got $1,239,600 in city contracts**
+  Donated to mayoral candidate (Don Atchison's campaign, 2024).
+  "Brunner's Construction (2011) Ltd." appears in bids&tenders with $1.24M in awards.
+
+- [HIGH] **Suer & Pollon Mechanical Partnership donated $1,000 → got $35,160 in contracts**
+  Donated to mayoral candidate (2024).
+  "Suer & Pollong Mechanical Partnership" (OCR variant) appears in bids&tenders.
+
+- [MEDIUM] **Numbered companies donated → got contracts**
+  "102155136 Saskatchewan Inc." donated $2,000 → "102155136 Saskatchewan Corp" got $2.45M
+  "102214487 SK Ltd." donated $500 → "102214487 SK Ltd." got $2.45M
+  Numbered companies (shell corporations) with large contract values warrant review.
+
+- [INFO] **OCR quality caveat**: Some donor names may be garbled. Manual review recommended.
+  Matches above are based on partial OCR text and should be verified against original PDFs.
+
+---
