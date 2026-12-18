@@ -1,0 +1,352 @@
+{
+  "most_active_movers": [
+    {
+      "name": "Dubois",
+      "count": 625
+    },
+    {
+      "name": "Donauer",
+      "count": 454
+    },
+    {
+      "name": "Pearce",
+      "count": 355
+    },
+    {
+      "name": "Jeffries",
+      "count": 300
+    },
+    {
+      "name": "Block",
+      "count": 298
+    },
+    {
+      "name": "Ford",
+      "count": 283
+    },
+    {
+      "name": "Davies",
+      "count": 256
+    },
+    {
+      "name": "Timon",
+      "count": 230
+    },
+    {
+      "name": "Kelleher",
+      "count": 212
+    },
+    {
+      "name": "MacDonald",
+      "count": 201
+    },
+    {
+      "name": "Gough",
+      "count": 188
+    },
+    {
+      "name": "Parker",
+      "count": 175
+    },
+    {
+      "name": "Loewen",
+      "count": 97
+    },
+    {
+      "name": "Cameron",
+      "count": 72
+    },
+    {
+      "name": "Ong",
+      "count": 71
+    }
+  ],
+  "most_defeated": [
+    {
+      "name": "Donauer",
+      "count": 10
+    },
+    {
+      "name": "Dubois",
+      "count": 7
+    },
+    {
+      "name": "Parker",
+      "count": 7
+    },
+    {
+      "name": "MacDonald",
+      "count": 5
+    },
+    {
+      "name": "Pearce",
+      "count": 5
+    },
+    {
+      "name": "Ford",
+      "count": 4
+    },
+    {
+      "name": "Timon",
+      "count": 4
+    },
+    {
+      "name": "Delainey",
+      "count": 1
+    },
+    {
+      "name": "Block",
+      "count": 1
+    },
+    {
+      "name": "Hendren",
+      "count": 1
+    },
+    {
+      "name": "Davies",
+      "count": 1
+    },
+    {
+      "name": "Anaman",
+      "count": 1
+    },
+    {
+      "name": "Cherneske",
+      "count": 1
+    },
+    {
+      "name": "Kelleher",
+      "count": 1
+    },
+    {
+      "name": "Berglof",
+      "count": 1
+    }
+  ],
+  "mover_consistency": [
+    {
+      "name": "Dubois",
+      "moved": 12,
+      "against_own": 1,
+      "rate": 8.333333333333332
+    },
+    {
+      "name": "Pearce",
+      "moved": 5,
+      "against_own": 1,
+      "rate": 20.0
+    }
+  ],
+  "absenteeism": [
+    {
+      "name": "Davies",
+      "count": 504
+    },
+    {
+      "name": "Donauer",
+      "count": 349
+    },
+    {
+      "name": "Gersher",
+      "count": 342
+    },
+    {
+      "name": "Block",
+      "count": 292
+    },
+    {
+      "name": "Jeffries",
+      "count": 272
+    },
+    {
+      "name": "Kelleher",
+      "count": 236
+    },
+    {
+      "name": "Dubois",
+      "count": 226
+    },
+    {
+      "name": "Parker",
+      "count": 207
+    },
+    {
+      "name": "C. Clark",
+      "count": 191
+    },
+    {
+      "name": "Pearce",
+      "count": 184
+    }
+  ],
+  "dissent_rates": [
+    {
+      "name": "Hill",
+      "against": 40,
+      "for": 710,
+      "rate": 5.333333333333334
+    },
+    {
+      "name": "Pearce",
+      "against": 94,
+      "for": 2025,
+      "rate": 4.436054742803209
+    },
+    {
+      "name": "Donauer",
+      "against": 120,
+      "for": 2728,
+      "rate": 4.213483146067416
+    },
+    {
+      "name": "Dubois",
+      "against": 124,
+      "for": 2843,
+      "rate": 4.179305695989215
+    },
+    {
+      "name": "Davies",
+      "against": 95,
+      "for": 2516,
+      "rate": 3.6384527001148985
+    },
+    {
+      "name": "Parker",
+      "against": 68,
+      "for": 1977,
+      "rate": 3.3251833740831294
+    },
+    {
+      "name": "MacDonald",
+      "against": 64,
+      "for": 2002,
+      "rate": 3.0977734753146176
+    },
+    {
+      "name": "Jeffries",
+      "against": 86,
+      "for": 2842,
+      "rate": 2.9371584699453552
+    },
+    {
+      "name": "Ford",
+      "against": 62,
+      "for": 2219,
+      "rate": 2.7181060938185007
+    },
+    {
+      "name": "Kelleher",
+      "against": 52,
+      "for": 1976,
+      "rate": 2.564102564102564
+    },
+    {
+      "name": "Block",
+      "against": 81,
+      "for": 3208,
+      "rate": 2.46275463666768
+    },
+    {
+      "name": "Timon",
+      "against": 39,
+      "for": 2093,
+      "rate": 1.8292682926829267
+    },
+    {
+      "name": "C. Clark",
+      "against": 9,
+      "for": 647,
+      "rate": 1.3719512195121952
+    },
+    {
+      "name": "Gersher",
+      "against": 6,
+      "for": 495,
+      "rate": 1.1976047904191618
+    },
+    {
+      "name": "Gough",
+      "against": 8,
+      "for": 777,
+      "rate": 1.019108280254777
+    },
+    {
+      "name": "Loewen",
+      "against": 8,
+      "for": 806,
+      "rate": 0.9828009828009828
+    },
+    {
+      "name": "Kirton",
+      "against": 8,
+      "for": 825,
+      "rate": 0.9603841536614646
+    },
+    {
+      "name": "Clark",
+      "against": 0,
+      "for": 155,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Jeffries",
+      "against": 0,
+      "for": 271,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Clark",
+      "against": 0,
+      "for": 96,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Gough",
+      "against": 0,
+      "for": 91,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Penner",
+      "against": 0,
+      "for": 77,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Greyeyes",
+      "against": 0,
+      "for": 204,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Lagimodiere",
+      "against": 0,
+      "for": 281,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Santos Ong",
+      "against": 0,
+      "for": 260,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Block",
+      "against": 0,
+      "for": 167,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Grier",
+      "against": 0,
+      "for": 216,
+      "rate": 0.0
+    },
+    {
+      "name": "Commissioner Timon",
+      "against": 0,
+      "for": 182,
+      "rate": 0.0
+    }
+  ]
+}
