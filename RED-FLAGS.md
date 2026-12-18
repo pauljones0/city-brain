@@ -305,3 +305,43 @@
   Matches above are based on partial OCR text and should be verified against original PDFs.
 
 ---
+
+## Audit Follow-up Status (March 2026)
+
+*Source: Audit_Recommendation_Follow-up_Status_-_as_of_Mar_31_2026.txt*
+
+- [INFO] **82% of audit recommendations fully implemented** (130/158 closed, 28 open)
+  9% partially implemented, 3% not started.
+
+- [HIGH] **Fraud Risk Program Assessment (March 2020) kept entirely IN CAMERA**
+  A fraud risk assessment exists but is not publicly available. Listed as "In Camera"
+  in the follow-up status report.
+
+- [HIGH] **Fleet Services (Fire Department) recommendations still pending**
+  Implement Fusion EAM module: "Partially Implemented", "R: TBD" (to be determined).
+  Asset Manager position "was deferred until the 2025" budget.
+
+- [MEDIUM] **Continuous Assurance audit has public AND in-camera components**
+  Listed as "Continuous Assurance – October 2023 (Public and In Camera)".
+  The in-camera portion is not publicly available.
+
+---
+
+## PwC Fraud Risk Assessment (Public Summary, 2020)
+
+*Source: pwc_fraud_risk_assessment_public_report.txt*
+
+- [HIGH] **60+ potential fraud scenarios identified, detailed register NOT public**
+  PwC assessed the City's fraud risk program and identified:
+  - 16 scenarios in Corporate revenue, receivables and cash management
+  - 25 scenarios in Procurement, expenses and payables (including inventory)
+  - 17 scenarios in Payroll and HR activities
+  - 2 scenarios in General IT
+  
+  The detailed Fraud Risk Register (specific scenarios and controls) was provided
+  to Administration but is NOT publicly available. The public report is only a summary.
+
+- [INFO] **52% of fraud perpetrators are internal actors** (per PwC Global Economic Crime Survey)
+  The city's fraud risk is primarily from insiders, not external attackers.
+
+---
