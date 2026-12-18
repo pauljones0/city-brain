@@ -1,0 +1,134 @@
+[
+  {
+    "year": 2015,
+    "file": "ccra_expenses_2015.txt",
+    "members": {
+      "Clark": 250.0,
+      "Davies": 2155.05,
+      "Donauer": 31.5,
+      "Hill": 1170.65,
+      "Loewen": 200.0,
+      "Jeffries": 187.5
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2016,
+    "file": "ccra_expenses_2016.txt",
+    "members": {
+      "Block": 225.0,
+      "Davies": 500.0,
+      "Donauer": 8333.12,
+      "Dubois": 5463.89,
+      "Hill": 15.85,
+      "Jeffries": 75.0,
+      "Loewen": 0.0,
+      "Clark": 30.0
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2017,
+    "file": "ccra_expenses_2017.txt",
+    "members": {
+      "Dubois": 75.0,
+      "Gersher": 100.0,
+      "Hill": 30.0,
+      "Jeffries": 115.5,
+      "Block": 238.5
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2018,
+    "file": "ccra_expenses_2018.txt",
+    "members": {
+      "Davies": 141.75,
+      "Donauer": 141.75,
+      "Dubois": 10.0,
+      "Hill": 33.6,
+      "Jeffries": 40.0
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2019,
+    "file": "ccra_expenses_2019.txt",
+    "members": {
+      "Davies": 61.95,
+      "Hill": 12.95,
+      "Jeffries": 12.95
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2020,
+    "file": "ccra_expenses_2020.txt",
+    "members": {
+      "Block": 8333.33,
+      "Davies": 8333.33,
+      "Donauer": 8333.33,
+      "Dubois": 8333.33,
+      "Gersher": 8333.33,
+      "Gough": 8333.33,
+      "Hill": 8333.33,
+      "Jeffries": 8333.33,
+      "Kirton": 1666.66,
+      "Loewen": 8333.33
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2021,
+    "file": "ccra_expenses_2021.txt",
+    "members": {
+      "Block": 0.0,
+      "Gersher": 16.79
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2022,
+    "file": "ccra_expenses_2022.txt",
+    "members": {
+      "Clark": 42.0,
+      "Hill": 42.0,
+      "Jeffries": 42.0,
+      "Kirton": 1517.2,
+      "Loewen": 0.0
+    },
+    "total_spent": 0
+  },
+  {
+    "year": 2023,
+    "file": "ccra_expenses_2023.txt",
+    "members": {},
+    "total_spent": 0
+  },
+  {
+    "year": 2024,
+    "file": "ccra_expenses_2024.txt",
+    "members": {},
+    "total_spent": 0
+  },
+  {
+    "year": 2025,
+    "file": "ccra_expenses_2025.txt",
+    "members": {},
+    "total_spent": 0
+  },
+  {
+    "year": 2026,
+    "file": "ccra_expenses_2026_jan-mar.txt",
+    "members": {},
+    "total_spent": 0,
+    "suffix": "_jan-mar"
+  },
+  {
+    "year": 2026,
+    "file": "ccra_expenses_2026_jan-sep.txt",
+    "members": {},
+    "total_spent": 0,
+    "suffix": "_jan-sep"
+  }
+]
