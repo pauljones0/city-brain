@@ -649,3 +649,45 @@
   These are donors but not city contractors.
 
 ---
+
+## Ward 2 + Ward 6 Donor Observations
+
+*Source: Direct reading of Ward 2 and Ward 6 campaign filing images*
+
+### ICR Donations Expand to 3 Candidates
+
+- [HIGH] **ICR donated to Karen Kobussen (Ward 2): $500**
+  - Previous: Atchison $1,000 (ICR Property Management) + Donauer $500 (ICR Brokerage)
+  - **Total ICR donations: $2,000 across 3 candidates**
+  - **Total ICR contracts: ~$583K (all sole-source)**
+
+### North Prairie Developments Now at 4 Candidates
+
+- [HIGH] **North Prairie Developments donated to Karen Kobussen (Ward 2): $300**
+  - Previous: Wyant $2,000 + Block $2,000 + Donauer $300
+  - **Total: $4,600 across 4 candidates**
+
+### Other Multi-Candidate Donors (Ward 2 + Ward 6)
+
+- United Steelworkers Local 2014: $500 to Block (mayor) + $250 to Ward 6 candidate
+- Heather Kleiner: $100 to Block (mayor) + $100 to Ward 6 candidate
+- Ehrenburg Homes: $1,000 to Kobussen (Ward 2) — no vendor match
+- Edgewater Homes: $1,000 to Kobussen (Ward 2) — no vendor match
+
+### Updated Multi-Candidate Donor Summary
+
+| Donor | Candidates | Total Donated | Vendor Contracts |
+|---|---|---|---|
+| Saskatoon Market Corner | Block, Wyant, Donauer, Hill | $2,500 | None found |
+| North Prairie Developments | Wyant, Block, Donauer, Kobussen | $4,600 | None found |
+| ICR entities | Atchison, Donauer, Kobussen | $2,000 | ~$583K (sole-source) |
+| Suer & Pollon | Block, Donauer | $2,000 | $5.29M |
+| Brunner's Construction | Wyant, Atchison | $10,000 | $1.24M |
+| Emmeline Management | Atchison, Wyant, Donauer | $2,250 | None found |
+| Loraas family | Wyant | $8,000 | $8.54M |
+| Jubilee Ford | Wyant | $25,000 | $2.13M |
+| Waste Connections | Wyant, Donauer | $11,000 | Industry overlap |
+| Enviroway Detergent | Atchison, Hill | $6,000 | None found |
+| Arbutus | Wyant, Hill | $15,000 | None found |
+
+---
