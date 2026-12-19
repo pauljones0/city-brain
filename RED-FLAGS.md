@@ -738,3 +738,37 @@ Donors giving to 2+ candidates simultaneously (hedging strategy):
 - Donor recipients never publicly voted on donor contracts
 
 ---
+
+## Additional Potential Donor-Vendor Matches (Fuzzy Matching)
+
+*Source: Fuzzy word-overlap matching of all unmatched donors against 998 vendors*
+
+### Potential Matches Requiring Verification
+
+- [MEDIUM] **CRB Farms ($1,000 to Wyant) → Lafrentz Road Marking a Div of CRB**
+  - NS 25-0450: Supply of Roadsaver 522 — $40,005 (sole-source)
+  - "a Div of CRB" suggests CRB is the parent company
+  - Needs corporate registry verification
+
+- [MEDIUM] **Dream Developments ($500 to Donauer) → Dream Asset Management Corporation**
+  - 24-0484: Berm Construction and Seeding — $3,513,147 (sole-source)
+  - Shared name "Dream" but could be unrelated companies
+  - Needs corporate registry verification
+
+- [LOW] **Astro Toning ($500 to Donauer) → Astro Towing Ltd / Astro Towing (1988) Ltd**
+  - RFQ 26-0406: Towing Services — $70,000
+  - 22-0181: Towing Services for Parking and Police — $750,000
+  - "Toning" vs "Towing" — likely different businesses
+
+- [LOW] **Edgewater Homes ($1,000 to Kobussen) → Edgewater Tech Inc.**
+  - 24-0388: SAP SCM Services — $87,400 (sole-source)
+  - Different business types (homes vs tech) — likely unrelated
+
+### Confirmed Non-Matches
+
+- Clark's Trenching → Klark's Trenching Ltd.: $0 in contracts
+- All "Holdings" companies (MPD, TCL, Xeniun, GMAG, Grayhawk, Schuler): matched only on
+  generic word "Holdings" — different legal entities
+- All "Management" companies: matched only on generic word "Management"
+
+---
